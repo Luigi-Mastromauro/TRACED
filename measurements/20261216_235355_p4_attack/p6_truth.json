@@ -1,0 +1,53 @@
+{
+ "phase": 2,
+ "ptype": "collusion",
+ "attack_seed": 4,
+ "attackers": [
+  {
+   "board": 21,
+   "type": "collusion",
+   "partner": 27,
+   "cls": "strong"
+  },
+  {
+   "board": 27,
+   "type": "collusion",
+   "partner": 21,
+   "cls": "medium"
+  },
+  {
+   "board": 31,
+   "type": "collusion",
+   "partner": 22,
+   "cls": "weak"
+  },
+  {
+   "board": 22,
+   "type": "collusion",
+   "partner": 31,
+   "cls": "medium"
+  }
+ ],
+ "class_of": {
+  "13": "strong",
+  "15": "strong",
+  "16": "strong",
+  "17": "strong",
+  "18": "strong",
+  "19": "strong",
+  "20": "strong",
+  "21": "strong",
+  "22": "medium",
+  "24": "medium",
+  "25": "medium",
+  "26": "medium",
+  "27": "medium",
+  "28": "medium",
+  "29": "medium",
+  "30": "medium",
+  "31": "weak",
+  "32": "weak",
+  "33": "weak",
+  "34": "weak"
+ }
+}

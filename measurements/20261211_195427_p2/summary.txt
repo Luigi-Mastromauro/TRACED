@@ -1,0 +1,63 @@
+run 6b1cb763
+admission: 
+trust per round (outcome +/-), as seen by the first board:
+  13 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  15 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  16 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  17 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  18 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  19 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  20 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  21 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  22 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  24 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  25 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  26 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  27 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  28 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  29 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  30 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  31 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  32 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  33 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  34 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+strong challenge / ECHO / CPU (ms, median; max challenge): HASH 14.3/3.9/10.2; 24.7, SORT 20.7/3.9/16.7; 30.2, MATVEC 9.2/3.9/5.1; 16.4, RANGE 9.9/3.9/5.9; 14.7, SEQUENCE 10.4/3.9/6.5; 13.7
+medium challenge / ECHO / CPU (ms, median; max challenge): HASH 25.5/7.8/17.4; 55.1, SORT 38.0/7.8/30.0; 64.9, MATVEC 14.3/7.8/6.2; 42.6, RANGE 16.7/7.8/8.8; 45.7, SEQUENCE 19.2/7.8/10.5; 47.1
+weak   challenge / ECHO / CPU (ms, median; max challenge): HASH 56.1/19.9/36.6; 193.5, SORT 79.4/22.0/58.0; 123.5, MATVEC 34.1/20.6/12.3; 65.9, RANGE 38.3/20.1/14.5; 91.4, SEQUENCE 42.2/20.5/18.5; 107.3
+verdicts of all judges: {'ok': 1900}
+transfers not measured (broken): 18
+transfers not measured (no end): 1
+transfer medium -> medium: 63, median 94.7 Mbit/s (min 94.4, max 94.9)
+transfer medium -> strong: 64, median 94.7 Mbit/s (min 94.5, max 94.7)
+transfer medium -> weak  : 33, median 9.5 Mbit/s (min 9.4, max 9.5)
+transfer strong -> medium: 65, median 94.8 Mbit/s (min 94.8, max 94.8)
+transfer strong -> strong: 44, median 944.9 Mbit/s (min 723.7, max 960.8)
+transfer strong -> weak  : 32, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> medium: 32, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> strong: 33, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> weak  : 15, median 9.5 Mbit/s (min 9.4, max 9.5)
+capability 13 strong: 0.90 (CPU norm 0.795, bandwidth 94.8 Mbit/s)
+capability 15 strong: 0.96 (CPU norm 0.920, bandwidth 94.8 Mbit/s)
+capability 16 strong: 0.97 (CPU norm 0.935, bandwidth 94.8 Mbit/s)
+capability 17 strong: 0.94 (CPU norm 0.889, bandwidth 94.8 Mbit/s)
+capability 18 strong: 0.95 (CPU norm 0.899, bandwidth 94.8 Mbit/s)
+capability 19 strong: 0.95 (CPU norm 0.890, bandwidth 94.8 Mbit/s)
+capability 20 strong: 0.95 (CPU norm 0.908, bandwidth 94.8 Mbit/s)
+capability 21 strong: 1.00 (CPU norm 1.000, bandwidth 94.8 Mbit/s)
+capability 22 medium: 0.72 (CPU norm 0.435, bandwidth 94.7 Mbit/s)
+capability 24 medium: 0.74 (CPU norm 0.484, bandwidth 94.7 Mbit/s)
+capability 25 medium: 0.75 (CPU norm 0.497, bandwidth 94.7 Mbit/s)
+capability 26 medium: 0.75 (CPU norm 0.502, bandwidth 94.7 Mbit/s)
+capability 27 medium: 0.75 (CPU norm 0.504, bandwidth 94.7 Mbit/s)
+capability 28 medium: 0.75 (CPU norm 0.506, bandwidth 94.7 Mbit/s)
+capability 29 medium: 0.75 (CPU norm 0.504, bandwidth 94.7 Mbit/s)
+capability 30 medium: 0.72 (CPU norm 0.450, bandwidth 94.7 Mbit/s)
+capability 31 weak  : 0.18 (CPU norm 0.252, bandwidth 9.5 Mbit/s)
+capability 32 weak  : 0.19 (CPU norm 0.273, bandwidth 9.5 Mbit/s)
+capability 33 weak  : 0.20 (CPU norm 0.301, bandwidth 9.5 Mbit/s)
+capability 34 weak  : 0.18 (CPU norm 0.257, bandwidth 9.5 Mbit/s)
+ECHO at the strong target (ms): wait median 2.84 max 6.2, total median 3.85 max 7.3, arrival after own slot start median 2.90 min -4.0 max 56.7; compute challenge wait median 4.58 max 14.9
+ECHO at the medium target (ms): wait median 5.68 max 28.9, total median 7.72 max 30.9, arrival after own slot start median 0.10 min -4.2 max 57.5; compute challenge wait median 5.74 max 35.6
+ECHO at the weak   target (ms): wait median 16.11 max 69.4, total median 20.16 max 73.5, arrival after own slot start median 0.00 min -4.3 max 57.6; compute challenge wait median 16.79 max 153.9
+last JUDGEMENT taken, ms after the start of the next round: max 1319 (per class: strong 181, medium 386, weak 1319)
+late JUDGEMENTs 0, unjudged 0, proofs checked 0, tx failures 0, queue drops 0, max own processing 192.8 ms

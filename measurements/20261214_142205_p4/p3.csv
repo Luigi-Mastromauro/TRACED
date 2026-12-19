@@ -1,0 +1,11 @@
+board,class,attack,el_state,lists,votes,adopted_other,role,cluster,ra_ok,ra_bad,ra_coords_ok,t_list_sent_ms,t_list_done_ms,t_log_ms
+13,strong,0,adopted,10,10,0,coordinator,0,3,0,4,2002,4002,6002
+16,strong,0,adopted,10,10,0,coordinator,3,3,0,4,2004,4006,6006
+18,strong,0,adopted,10,10,0,coordinator,1,3,0,4,2002,4005,6005
+20,strong,0,adopted,10,10,0,coordinator,2,3,0,4,2005,4007,6007
+22,medium,0,adopted,10,10,0,worker,3,4,0,4,2010,4011,6011
+25,medium,0,adopted,10,10,0,worker,2,4,0,4,2010,4011,6011
+27,medium,0,adopted,10,10,0,worker,2,4,0,4,2010,4011,6011
+29,medium,0,adopted,10,10,0,worker,1,4,0,4,2010,4011,6011
+31,weak,0,adopted,10,10,0,worker,2,4,0,4,2021,4028,6028
+33,weak,0,adopted,10,10,0,worker,1,4,0,4,2021,4028,6028

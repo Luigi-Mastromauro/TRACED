@@ -1,0 +1,122 @@
+[
+ {
+  "board": 15,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "15:stop@4+1000",
+  "t_launch": 1797284557.4683867,
+  "t_end": 1797284557.780246,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 15 core 0 stopped at 1797284557780 ms\n"
+ },
+ {
+  "board": 17,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "17:stop@4+1000",
+  "t_launch": 1797284557.7802806,
+  "t_end": 1797284557.947667,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 17 core 0 stopped at 1797284557947 ms\n"
+ },
+ {
+  "board": 19,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "19:stop@4+1000",
+  "t_launch": 1797284557.9476938,
+  "t_end": 1797284558.1446269,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 19 core 0 stopped at 1797284558144 ms\n"
+ },
+ {
+  "board": 21,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "21:stop@4+1000",
+  "t_launch": 1797284558.144655,
+  "t_end": 1797284558.2920847,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 21 core 0 stopped at 1797284558291 ms\n"
+ },
+ {
+  "board": 24,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "24:stop@4+1000",
+  "t_launch": 1797284558.2921152,
+  "t_end": 1797284558.4925325,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 24 core 0 stopped at 1797284558492 ms\n"
+ },
+ {
+  "board": 26,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "26:stop@4+1000",
+  "t_launch": 1797284558.4925594,
+  "t_end": 1797284558.6474547,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 26 core 0 stopped at 1797284558647 ms\n"
+ },
+ {
+  "board": 28,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "28:stop@4+1000",
+  "t_launch": 1797284558.647476,
+  "t_end": 1797284558.8302429,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 28 core 0 stopped at 1797284558830 ms\n"
+ },
+ {
+  "board": 30,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "30:stop@4+1000",
+  "t_launch": 1797284558.8302844,
+  "t_end": 1797284558.9718974,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 30 core 0 stopped at 1797284558971 ms\n"
+ },
+ {
+  "board": 32,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "32:stop@4+1000",
+  "t_launch": 1797284558.9719148,
+  "t_end": 1797284559.1302128,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 32 core 0 stopped at 1797284559130 ms\n"
+ },
+ {
+  "board": 34,
+  "action": "stop",
+  "round": 4,
+  "offset_ms": 1000,
+  "spec": "34:stop@4+1000",
+  "t_launch": 1797284559.1302326,
+  "t_end": 1797284559.2794726,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 34 core 0 stopped at 1797284559279 ms\n"
+ }
+]

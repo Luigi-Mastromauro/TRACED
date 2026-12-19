@@ -1,0 +1,1 @@
+P5j in-run test, first firmware: the banned worker 30 was also declared FAILED (its HBs dropped as banned) before its deactivation. Fixed (no FAILED for a banned board). Superseded by 20261214_134204_p4_attack.

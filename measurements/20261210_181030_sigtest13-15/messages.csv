@@ -1,0 +1,7 @@
+test,receiver_cpu_mhz,packets_sent,ok,bad_sig,unknown,replay,malformed,sign_min_us_on_A,verify_min_us_on_B,verify_max_us_on_B
+honest,666.7,50,50,0,0,0,0,1004.0,2769.9,2868.2
+tampered,666.7,20,0,20,0,0,0,1004.6,,
+spoofed_sender_36,666.7,20,0,20,0,0,0,1004.6,,
+unknown_sender_99,666.7,20,0,0,20,0,0,1004.4,,
+replay,666.7,40,20,0,0,20,0,1004.3,2789.2,3109.6
+honest_receiver_weak_cpu,166.7,20,20,0,0,0,0,1003.9,11011.3,11584.5

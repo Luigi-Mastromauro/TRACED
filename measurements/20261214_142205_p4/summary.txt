@@ -1,0 +1,203 @@
+run 6b205dfd
+round 4: NO LOG from [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]
+round 5: NO LOG from [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]
+admission: 
+trust per round (outcome +/-), as seen by the first board:
+  13 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  15 strong att 0: +0.650 +0.755 +0.829 -0.820 -0.754
+  16 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  17 strong att 0: +0.650 +0.755 +0.829 -0.820 -0.754
+  18 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  19 strong att 0: +0.650 +0.755 +0.829 -0.820 -0.754
+  20 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  21 strong att 0: +0.650 +0.755 +0.829 +0.880 -0.856
+  22 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  24 medium att 0: +0.650 +0.755 +0.829 +0.880 -0.856
+  25 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  26 medium att 0: +0.650 +0.755 +0.829 +0.880 -0.856
+  27 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  28 medium att 0: +0.650 +0.755 +0.829 +0.880 -0.856
+  29 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  30 medium att 0: +0.650 +0.755 +0.829 +0.880 -0.856
+  31 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  32 weak   att 0: +0.650 +0.755 +0.829 +0.880 -0.856
+  33 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  34 weak   att 0: +0.650 +0.755 +0.829 +0.880 -0.856
+strong challenge / ECHO / CPU (ms, median; max challenge): HASH 12.6/3.9/8.6; 13.0, SORT 18.8/3.9/14.9; 20.2, MATVEC 7.0/3.9/3.0; 7.3, RANGE 8.2/3.9/4.2; 8.7, SEQUENCE 8.8/3.9/4.9; 9.2
+medium challenge / ECHO / CPU (ms, median; max challenge): HASH 25.3/7.8/17.4; 25.7, SORT 37.7/7.8/29.8; 38.4, MATVEC 13.9/7.8/6.1; 14.3, RANGE 16.2/7.8/8.3; 17.2, SEQUENCE 17.7/7.8/9.8; 18.0
+weak   challenge / ECHO / CPU (ms, median; max challenge): HASH 50.8/16.0/34.5; 51.3, SORT 75.5/16.0/59.4; 77.0, MATVEC 28.1/15.9/12.2; 28.5, RANGE 32.3/16.0/16.0; 33.9, SEQUENCE 35.6/16.0/19.6; 36.7
+verdicts of all judges: {'ok': 1377, 'missing': 143}
+transfer medium -> medium: 34, median 94.7 Mbit/s (min 94.7, max 94.8)
+transfer medium -> strong: 34, median 94.7 Mbit/s (min 94.7, max 94.8)
+transfer medium -> weak  : 32, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer strong -> medium: 59, median 94.8 Mbit/s (min 94.8, max 94.8)
+transfer strong -> strong: 32, median 521.9 Mbit/s (min 520.8, max 524.0)
+transfer strong -> weak  : 15, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> medium: 15, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> strong: 28, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> weak  : 7, median 9.5 Mbit/s (min 9.5, max 9.5)
+capability 13 strong: 1.00 (CPU norm 0.993, bandwidth 94.8 Mbit/s)
+capability 15 strong: 2.12 (CPU norm 0.991, bandwidth 307.8 Mbit/s)
+capability 16 strong: 1.00 (CPU norm 0.997, bandwidth 94.8 Mbit/s)
+capability 17 strong: 1.00 (CPU norm 0.993, bandwidth 94.8 Mbit/s)
+capability 18 strong: 1.00 (CPU norm 0.995, bandwidth 94.8 Mbit/s)
+capability 19 strong: 1.00 (CPU norm 0.998, bandwidth 94.8 Mbit/s)
+capability 20 strong: 1.00 (CPU norm 0.994, bandwidth 94.8 Mbit/s)
+capability 21 strong: 1.00 (CPU norm 0.994, bandwidth 94.8 Mbit/s)
+capability 22 medium: 0.75 (CPU norm 0.498, bandwidth 94.7 Mbit/s)
+capability 24 medium: 0.75 (CPU norm 0.496, bandwidth 94.7 Mbit/s)
+capability 25 medium: 0.75 (CPU norm 0.498, bandwidth 94.7 Mbit/s)
+capability 26 medium: 0.75 (CPU norm 0.498, bandwidth 94.7 Mbit/s)
+capability 27 medium: 0.75 (CPU norm 0.497, bandwidth 94.7 Mbit/s)
+capability 28 medium: 0.75 (CPU norm 0.492, bandwidth 94.7 Mbit/s)
+capability 29 medium: 0.75 (CPU norm 0.498, bandwidth 94.7 Mbit/s)
+capability 30 medium: 0.75 (CPU norm 0.497, bandwidth 94.7 Mbit/s)
+capability 31 weak  : 0.17 (CPU norm 0.249, bandwidth 9.5 Mbit/s)
+capability 32 weak  : 0.17 (CPU norm 0.249, bandwidth 9.5 Mbit/s)
+capability 33 weak  : 0.17 (CPU norm 0.249, bandwidth 9.5 Mbit/s)
+capability 34 weak  : 0.17 (CPU norm 0.248, bandwidth 9.5 Mbit/s)
+parser drops at round 5, sum over boards: {'malformed': 0, 'run': 0, 'dest': 0, 'type': 0, 'sender': 0, 'round': 0, 'duplicate': 5444, 'replay': 0, 'bad_sig': 0}; JUDGEMENTs accepted by the parser: 3470
+P2i: JUDGEMENTs collected at max 2010 ms after the next round start; proofs skipped (X already proven) 0; jobs that waited for a free window 27; forced outcomes 0; own longest job per class (ms): strong 15.1, medium 30.5, weak 60.6
+P2j: proofs skipped (judge already caught with a false accusation) 0; judges caught, per board at round 5: [0]
+transfer packets with a wrong per-packet checksum (cumulative, max over boards at round 5): 0; hash mismatches with bad packets: 0, with all packets good: 0
+outcome taken, ms after the start of the next round: max 2010 (per class: strong 2000, medium 2004, weak 2010); proofs not queued (overflow): 0
+XFER_END codes of transfers without end (0 never seen, 2 before data, 3 wrong sender, 4 packet count, 5 bytes, 6 hash): []; XFER_END arrived after the round changed: 0
+GEM receive errors during the transfer turns, strong boards: resource 0, overrun 0 (board-rounds with errors: 0 of 32)
+GEM receive errors during the transfer turns, medium boards: resource 0, overrun 0 (board-rounds with errors: 0 of 32)
+GEM receive errors during the transfer turns, weak   boards: resource 0, overrun 0 (board-rounds with errors: 0 of 16)
+ECHO at the strong target (ms): wait median 2.84 max 6.2, total median 3.86 max 7.3, arrival after own slot start median 2.50 min -3.0 max 62.5; compute challenge wait median 2.83 max 2.9
+ECHO at the medium target (ms): wait median 5.70 max 28.1, total median 7.73 max 30.1, arrival after own slot start median 0.10 min -4.2 max 30.0; compute challenge wait median 5.66 max 5.8
+ECHO at the weak   target (ms): wait median 11.43 max 71.1, total median 15.51 max 75.2, arrival after own slot start median 0.00 min -4.3 max 36.1; compute challenge wait median 11.34 max 11.6
+last JUDGEMENT taken, ms after the start of the next round: max 566 (per class: strong 132, medium 199, weak 566)
+late JUDGEMENTs 0, unjudged 0, proofs checked 0, tx failures 0, queue drops 0, max own processing 76.3 ms
+run: op_rounds 15, draw_seed 1 (P5a-2), role hooks none
+P3: NO election LOG from [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]
+P3: all 10 boards adopted the same ELECTION_LIST
+P3: election state per board: {'adopted': [13, 16, 18, 20, 22, 25, 27, 29, 31, 33]}
+P3: coordinators [13, 18, 20, 16]; excluded [15, 17, 19]
+P3: list redone on the PC with the P5a rule (class, trust, draw seed 1): same
+  cluster 1: coordinator 13 strong | workers 21 strong cap 1.00, 24 medium cap 0.75, 30 medium cap 0.75, 34 weak cap 0.17
+  cluster 2: coordinator 18 strong | workers 26 medium cap 0.75, 29 medium cap 0.75, 33 weak cap 0.17
+  cluster 3: coordinator 20 strong | workers 25 medium cap 0.75, 27 medium cap 0.75, 31 weak cap 0.17
+  cluster 4: coordinator 16 strong | workers 22 medium cap 0.75, 28 medium cap 0.75, 32 weak cap 0.17
+  not in any cluster: 15 (DEACTIVATED, bad rounds 5), 17 (DEACTIVATED, bad rounds 5), 19 (DEACTIVATED, bad rounds 5)
+P3: bad rounds in a row at the election: 15:5, 17:5, 19:5, 21:4, 24:4, 26:4, 28:4, 30:4, 32:4, 34:4
+P3: lists: received max 10 / active 17, votes for the adopted list min 10, boards that adopted another list than their own none, late lists 0
+P3: ROLE_ANNOUNCE valid 36, bad 0 (sum over boards); boards that checked all coordinators: 10 of 10
+P3: list sent max 2021 ms, adopted max 4028 ms, LOG max 6028 ms after the start of round 16
+P3: own role as the adopted list says: all boards
+P5k: elections repeated [5], last all-against-all round [15]; extra boot-round LOG lines 50 (rounds [7, 9, 11, 13, 15])
+  boot round 7: LOG from 10 boards [13, 16, 18, 20, 22, 25, 27, 29, 31, 33]; outcome per node (union over the boards) {'positive': [13, 16, 18, 20, 22, 25, 27, 29, 31, 33], 'negative': [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]}
+  boot round 9: LOG from 10 boards [13, 16, 18, 20, 22, 25, 27, 29, 31, 33]; outcome per node (union over the boards) {'positive': [13, 16, 18, 20, 22, 25, 27, 29, 31, 33], 'negative': [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]}
+  boot round 11: LOG from 10 boards [13, 16, 18, 20, 22, 25, 27, 29, 31, 33]; outcome per node (union over the boards) {'positive': [13, 16, 18, 20, 22, 25, 27, 29, 31, 33], 'negative': [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]}
+  boot round 13: LOG from 10 boards [13, 16, 18, 20, 22, 25, 27, 29, 31, 33]; outcome per node (union over the boards) {'positive': [13, 16, 18, 20, 22, 25, 27, 29, 31, 33], 'negative': [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]}
+  boot round 15: LOG from 10 boards [13, 16, 18, 20, 22, 25, 27, 29, 31, 33]; outcome per node (union over the boards) {'positive': [13, 16, 18, 20, 22, 25, 27, 29, 31, 33], 'negative': [15, 17, 19, 21, 24, 26, 28, 30, 32, 34]}
+P4: work-round LOG lines 150 of 300, missing [(15, 16), (17, 16), (19, 16), (21, 16), (24, 16), (26, 16), (28, 16), (30, 16), (32, 16), (34, 16), (15, 17), (17, 17), (19, 17), (21, 17), (24, 17), (26, 17), (28, 17), (30, 17), (32, 17), (34, 17)]
+P4: pairs as the public hash rule (P4b), redone on the PC: all 60 coordinator-rounds match
+P4: per worker (its coordinator's view): trust per round (task/challenge outcome +/-/=), excluded at round
+  21 strong att 0: --0.000    -       -       -       -       -       -       -       -       -       -       -       -       -       -     EXCLUDED at round 16
+  22 medium att 0: ++0.990 =+0.993 =+0.995 =+0.997 =+0.998 =+0.998 =+0.999 =+0.999 =+0.999 =+1.000 =+1.000 =+1.000 =+1.000 =+1.000 =+1.000
+  24 medium att 0: --0.000    -       -       -       -       -       -       -       -       -       -       -       -       -       -     EXCLUDED at round 16
+  25 medium att 0: ++0.990 ++0.993 ++0.995 ++0.997 ++0.998 ++0.998 ++0.999 ++0.999 ++0.999 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000
+  26 medium att 0: --0.000    -       -       -       -       -       -       -       -       -       -       -       -       -       -     EXCLUDED at round 16
+  27 medium att 0: ++0.990 ++0.993 ++0.995 ++0.997 ++0.998 ++0.998 ++0.999 ++0.999 ++0.999 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000
+  28 medium att 0: --0.000    -       -       -       -       -       -       -       -       -       -       -       -       -       -     EXCLUDED at round 16
+  29 medium att 0: ++0.990 ++0.993 ++0.995 ++0.997 ++0.998 ++0.998 ++0.999 ++0.999 ++0.999 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000
+  30 medium att 0: --0.000    -       -       -       -       -       -       -       -       -       -       -       -       -       -     EXCLUDED at round 16
+  31 weak   att 0: ++0.990 ++0.993 ++0.995 ++0.997 ++0.998 ++0.998 ++0.999 ++0.999 ++0.999 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000 ++1.000
+  32 weak   att 0: --0.000    -       -       -       -       -       -       -       -       -       -       -       -       -       -     EXCLUDED at round 16
+  33 weak   att 0: -+0.930 ++0.921 +-0.885 ++0.889 ++0.923 +-0.886 ++0.890 ++0.923 +-0.886 ++0.890 ++0.923 +-0.886 ++0.890 ++0.923 +-0.886
+  34 weak   att 0: --0.000    -       -       -       -       -       -       -       -       -       -       -       -       -       -     EXCLUDED at round 16
+P4: strong honest workers: quota [8], items per round 9-9, tasks valid 0 negative 8, challenges {'missing': 1}, response max 0.0 ms
+P4: medium honest workers: quota [5], items per round 1-7, tasks valid 188 negative 21, challenges {'missing': 4, 'ok': 60}, response max 169.7 ms
+P4: weak   honest workers: quota [2], items per round 3-7, tasks valid 63 negative 9, challenges {'missing': 2, 'ok': 30}, response max 194.6 ms
+P4: tasks 140, third workers 9, computed by the coordinator 5, anomalies 0, unresolved 12; assignment time max 50.1 ms
+P4: workers: items received 341, computed 341, WORK from a wrong sender 0, longest computation 64.5 ms
+P4: heartbeats per round: worker -> coordinator min 0 max 5, coordinator -> worker min 5 max 5; missed in a row max 3 / 0
+P4: CHECK ECHO        rounds [16, 19, 22, 25, 28]: honest workers {'missing': 7, 'ok': 30}, attackers {}; round trip max strong 0.0 / medium 8.7 / weak 19.0 ms
+P4: CHECK TIMESTAMP   rounds [17, 20, 23, 26, 29]: honest workers {'ok': 30}, attackers {}; round trip max strong 0.0 / medium 7.8 / weak 15.8 ms, honest rate error max 86 ppm
+P4: CHECK SELF-REPORT rounds [18, 21, 24, 27, 30]: honest workers {'failed': 5, 'ok': 25}, attackers {}; round trip max strong 0.0 / medium 7.8 / weak 15.9 ms
+  CHECK not ok, worker 21 att 0: r16 ECHO missing
+  CHECK not ok, worker 24 att 0: r16 ECHO missing
+  CHECK not ok, worker 26 att 0: r16 ECHO missing
+  CHECK not ok, worker 28 att 0: r16 ECHO missing
+  CHECK not ok, worker 30 att 0: r16 ECHO missing
+  CHECK not ok, worker 32 att 0: r16 ECHO missing
+  CHECK not ok, worker 33 att 0: r18 SELF-REPORT failed (data, 0), r21 SELF-REPORT failed (data, 0), r24 SELF-REPORT failed (data, 0), r27 SELF-REPORT failed (data, 0), r30 SELF-REPORT failed (data, 0)
+  CHECK not ok, worker 34 att 0: r16 ECHO missing
+P4: refusals: workers that refused none; refused by the overload estimate (P4-2b), all workers: 0
+P4: CHECKs answered by the workers (sum over the run, last round's counter): 90
+P4-3: coordinators per round: r16 [13, 16, 18, 20]  r17 [13, 16, 18, 20]  r18 [13, 16, 18, 20]  r19 [13, 16, 18, 20]  r20 [13, 16, 18, 20]  r21 [13, 16, 18, 20]  r22 [13, 16, 18, 20]  r23 [13, 16, 18, 20]  r24 [13, 16, 18, 20]  r25 [13, 16, 18, 20]  r26 [13, 16, 18, 20]  r27 [13, 16, 18, 20]  r28 [13, 16, 18, 20]  r29 [13, 16, 18, 20]  r30 [13, 16, 18, 20]
+P4-3: coordinator trust = median of its judges (P4-3b), per round, as computed by the other coordinators (min-max); judge outcomes +/- (all judges)
+  13 strong att  0: +++   -   --- 0.990 +++ 0.933 +++ 0.923 +++ 0.946 +++ 0.962 +++ 0.974 +++ 0.982 +++ 0.987 +++ 0.991 +++ 0.994 +++ 0.996 +++ 0.997 +++ 0.998 +++ 0.998
+  16 strong att  0: +++   -   --- 0.990 +++ 0.933 +++ 0.923 +++ 0.946 +++ 0.962 +++ 0.974 +++ 0.982 +++ 0.987 +++ 0.991 +++ 0.994 +++ 0.996 +++ 0.997 +++ 0.998 +++ 0.998
+  18 strong att  0: +++   -   --- 0.990 +++ 0.933 +++ 0.923 +++ 0.946 +++ 0.962 +++ 0.974 +++ 0.982 +++ 0.987 +++ 0.991 +++ 0.994 +++ 0.996 +++ 0.997 +++ 0.998 +++ 0.998
+  20 strong att  0: +++   -   +++ 0.990 +++ 0.993 +++ 0.995 +++ 0.997 +++ 0.998 +++ 0.998 +++ 0.999 +++ 0.999 +++ 0.999 +++ 1.000 +++ 1.000 +++ 1.000 +++ 1.000 +++ 1.000
+P4-3: PEER_CHALLENGE honest targets {'ok': 180}, round trip max 72.7 ms; attacking targets {}
+P4-3: SYNC checks: {'failed': 9, 'ok': 159}
+  round 17: 13 judged the SYNC of 18 (att 0) failed row
+  round 17: 13 judged the SYNC of 16 (att 0) failed row
+  round 17: 16 judged the SYNC of 13 (att 0) failed row
+  round 17: 16 judged the SYNC of 18 (att 0) failed row
+  round 17: 18 judged the SYNC of 13 (att 0) failed row
+  round 17: 18 judged the SYNC of 16 (att 0) failed row
+  round 17: 20 judged the SYNC of 13 (att 0) failed row
+  round 17: 20 judged the SYNC of 18 (att 0) failed row
+  round 17: 20 judged the SYNC of 16 (att 0) failed row
+P4-3: PEER_HB per round min 5 max 5, missed in a row max 0
+P4-3: candidate list (P4-3d) at the last round: {13: (4, [25, 29, 27, 22]), 16: (4, [25, 29, 27, 22]), 18: (4, [25, 29, 27, 22]), 20: (4, [25, 29, 27, 22])}; hash compared in SYNCs 168, mismatches 0; SYNC late 0, unchecked (after a promotion) 0
+  r16 candidates (first 4) [()]
+  r17 candidates (first 4) [()]
+  r18 candidates (first 4) [(25, 29, 27, 22)]
+  r19 candidates (first 4) [(25, 29, 27, 22)]
+  r20 candidates (first 4) [(25, 29, 27, 22)]
+  r21 candidates (first 4) [(25, 29, 27, 22)]
+  r22 candidates (first 4) [(25, 29, 27, 22)]
+  r23 candidates (first 4) [(25, 29, 27, 22)]
+  r24 candidates (first 4) [(25, 29, 27, 22)]
+  r25 candidates (first 4) [(25, 29, 27, 22)]
+  r26 candidates (first 4) [(25, 29, 27, 22)]
+  r27 candidates (first 4) [(25, 29, 27, 22)]
+  r28 candidates (first 4) [(25, 29, 27, 22)]
+  r29 candidates (first 4) [(25, 29, 27, 22)]
+  r30 candidates (first 4) [(25, 29, 27, 22)]
+P4-3: changes applied (round, cluster, old, new): [()]; boards that applied them 0 of 10; announcements sent 0, rejected 0; promoted waited for the last SYNC [] ms
+P4-3: worker lists vs the workers' own role and cluster: all consistent
+P5: LOG gaps (rounds with no LOG line): {15: '16-30', 17: '16-30', 19: '16-30', 21: '16-30', 24: '16-30', 26: '16-30', 28: '16-30', 30: '16-30', 32: '16-30', 34: '16-30'}
+P5: workers FAILED (first round, by coordinator, trust after the penalty, HB missed in a row): none
+P5: board 15: join state per round -; role per round 
+P5: board 17: join state per round -; role per round 
+P5: board 19: join state per round -; role per round 
+P5: board 21: join state per round -; role per round 
+P5: board 24: join state per round -; role per round 
+P5: board 26: join state per round -; role per round 
+P5: board 28: join state per round -; role per round 
+P5: board 30: join state per round -; role per round 
+P5: board 32: join state per round -; role per round 
+P5: board 34: join state per round -; role per round 
+P5: rounds closed early (P5h; round, board, times, ms): none
+P5: a single coordinator ahead, ignored (count per coordinator at the last round): none
+P5: coordinator deaths seen at the deadline (round, by): none
+P5: bans: none
+P5: messages whose source IP/MAC differs from the sender's PARAMS entry (sum over boards, must be 0): 0
+P5: JOIN_REQ received by the coordinators 0, ignored 0
+fault 15:stop@4+1000: launched round 4 +1033 ms, action at round 4 +1248 ms, done round 4 +1249 ms, rc 0
+fault 17:stop@4+1000: launched round 4 +1249 ms, action at round 4 +1444 ms, done round 4 +1444 ms, rc 0
+fault 19:stop@4+1000: launched round 4 +1444 ms, action at round 4 +1655 ms, done round 4 +1655 ms, rc 0
+fault 21:stop@4+1000: launched round 4 +1655 ms, action at round 4 +1818 ms, done round 4 +1818 ms, rc 0
+fault 24:stop@4+1000: launched round 4 +1818 ms, action at round 4 +2103 ms, done round 4 +2104 ms, rc 0
+fault 26:stop@4+1000: launched round 4 +2104 ms, action at round 4 +2291 ms, done round 4 +2291 ms, rc 0
+fault 28:stop@4+1000: launched round 4 +2291 ms, action at round 4 +2471 ms, done round 4 +2471 ms, rc 0
+fault 30:stop@4+1000: launched round 4 +2471 ms, action at round 4 +2734 ms, done round 4 +2735 ms, rc 0
+fault 32:stop@4+1000: launched round 4 +2735 ms, action at round 4 +2904 ms, done round 4 +2904 ms, rc 0
+fault 34:stop@4+1000: launched round 4 +2904 ms, action at round 4 +3034 ms, done round 4 +3034 ms, rc 0
+after the run: board 15 deployed again (board 15 programmed (try 1, boot epoch 66))
+after the run: board 17 deployed again (board 17 programmed (try 1, boot epoch 49))
+after the run: board 19 deployed again (board 19 programmed (try 1, boot epoch 48))
+after the run: board 21 deployed again (board 21 programmed (try 1, boot epoch 48))
+after the run: board 24 deployed again (board 24 programmed (try 1, boot epoch 52))
+after the run: board 26 deployed again (board 26 programmed (try 1, boot epoch 48))
+after the run: board 28 deployed again (board 28 programmed (try 1, boot epoch 48))
+after the run: board 30 deployed again (board 30 programmed (try 1, boot epoch 49))
+after the run: board 32 deployed again (board 32 programmed (try 1, boot epoch 48))
+after the run: board 34 deployed again (board 34 programmed (try 1, boot epoch 50))

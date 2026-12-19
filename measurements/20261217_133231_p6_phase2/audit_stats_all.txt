@@ -1,0 +1,497 @@
+== measurements/20261217_133231_p4_attack
+== measurements/20261217_133231_p4_attack
+  round 9: 13 (honest) accuses 19 (delay_limit), auditor 15, proofs sent 0
+  round 9: 13 (honest) accuses 24 (delay_limit), auditor 15, proofs sent 0
+  round 9: 18 (honest) accuses 25 (delay_limit), auditor 17, proofs sent 0
+  round 9: 18 (honest) accuses 31 (delay_limit), auditor 17, proofs sent 0
+  round 10: auditor 17 on 25 (delay_limit), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 309 ms
+  round 10: auditor 17 on 31 (delay_limit), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 409 ms
+  round 10: auditor 15 on 19 (delay_limit), accuser 13 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 454 ms, limit 205 ms
+  round 10: auditor 15 on 24 (delay_limit), accuser 13 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 308 ms
+  round 11: 13 applies to 19 (delay_limit): excluded
+  round 11: 13 applies to 24 (delay_limit): excluded
+  round 11: 18 applies to 25 (delay_limit): excluded
+  round 11: 18 applies to 31 (delay_limit): excluded
+  requests refused (max per board): 0
+== measurements/20261217_133601_p4_attack
+== measurements/20261217_133601_p4_attack
+  round 9: 16 (honest) accuses 33 (delay_limit), auditor 19, proofs sent 0
+  round 9: 18 (honest) accuses 24 (delay_limit), auditor 16, proofs sent 0
+  round 9: 19 (honest) accuses 13 (delay_limit), auditor 17, proofs sent 0
+  round 9: 19 (honest) accuses 22 (delay_limit), auditor 17, proofs sent 0
+  round 10: auditor 17 on 13 (delay_limit), accuser 19 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 454 ms, limit 206 ms
+  round 10: auditor 17 on 22 (delay_limit), accuser 19 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 309 ms
+  round 10: auditor 19 on 33 (delay_limit), accuser 16 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 411 ms
+  round 10: auditor 16 on 24 (delay_limit), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 309 ms
+  round 11: 16 applies to 33 (delay_limit): excluded
+  round 11: 18 applies to 24 (delay_limit): excluded
+  round 11: 19 applies to 13 (delay_limit): excluded
+  round 11: 19 applies to 22 (delay_limit): excluded
+  requests refused (max per board): 0
+== measurements/20261217_133932_p4_attack
+== measurements/20261217_133932_p4_attack
+  round 9: 15 (honest) accuses 34 (delay_limit), auditor 16, proofs sent 0
+  round 9: 16 (honest) accuses 17 (delay_limit), auditor 18, proofs sent 0
+  round 9: 18 (honest) accuses 25 (delay_limit), auditor 20, proofs sent 0
+  round 9: 20 (honest) accuses 30 (delay_limit), auditor 15, proofs sent 0
+  round 10: auditor 18 on 17 (delay_limit), accuser 16 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 454 ms, limit 205 ms
+  round 10: auditor 15 on 30 (delay_limit), accuser 20 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 307 ms
+  round 10: auditor 20 on 25 (delay_limit), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 309 ms
+  round 10: auditor 16 on 34 (delay_limit), accuser 15 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 412 ms
+  round 11: 15 applies to 34 (delay_limit): excluded
+  round 11: 16 applies to 17 (delay_limit): excluded
+  round 11: 18 applies to 25 (delay_limit): excluded
+  round 11: 20 applies to 30 (delay_limit): excluded
+  requests refused (max per board): 0
+== measurements/20261217_134302_p4_attack
+== measurements/20261217_134302_p4_attack
+  round 9: 16 (honest) accuses 27 (delay_limit), auditor 19, proofs sent 0
+  round 9: 16 (honest) accuses 34 (delay_limit), auditor 19, proofs sent 0
+  round 9: 18 (honest) accuses 17 (delay_limit), auditor 13, proofs sent 0
+  round 9: 18 (honest) accuses 22 (delay_limit), auditor 13, proofs sent 0
+  round 10: auditor 13 on 17 (delay_limit), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 454 ms, limit 205 ms
+  round 10: auditor 13 on 22 (delay_limit), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 309 ms
+  round 10: auditor 19 on 27 (delay_limit), accuser 16 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 308 ms
+  round 10: auditor 19 on 34 (delay_limit), accuser 16 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 411 ms
+  round 11: 16 applies to 27 (delay_limit): excluded
+  round 11: 16 applies to 34 (delay_limit): excluded
+  round 11: 18 applies to 17 (delay_limit): excluded
+  round 11: 18 applies to 22 (delay_limit): excluded
+  requests refused (max per board): 0
+== measurements/20261217_134633_p4_attack
+== measurements/20261217_134633_p4_attack
+  round 9: 13 (honest) accuses 28 (delay_limit), auditor 20, proofs sent 0
+  round 9: 15 (honest) accuses 29 (delay_limit), auditor 18, proofs sent 0
+  round 9: 15 (honest) accuses 31 (delay_limit), auditor 18, proofs sent 0
+  round 9: 18 (honest) accuses 19 (delay_limit), auditor 13, proofs sent 0
+  round 10: auditor 13 on 19 (delay_limit), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 454 ms, limit 205 ms
+  round 10: auditor 18 on 29 (delay_limit), accuser 15 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 309 ms
+  round 10: auditor 18 on 31 (delay_limit), accuser 15 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 410 ms
+  round 10: auditor 20 on 28 (delay_limit), accuser 13 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 309 ms
+  round 11: 13 applies to 28 (delay_limit): excluded
+  round 11: 15 applies to 29 (delay_limit): excluded
+  round 11: 15 applies to 31 (delay_limit): excluded
+  round 11: 18 applies to 19 (delay_limit): excluded
+  requests refused (max per board): 0
+== measurements/20261217_135003_p4_attack
+== measurements/20261217_135003_p4_attack
+  round 7: 15 (honest) accuses 20 (collusion), auditor 18, proofs sent 1
+  round 7: 15 (honest) accuses 26 (collusion), auditor 18, proofs sent 1
+  round 8: 18 (honest) accuses 21 (collusion), auditor 17, proofs sent 1
+  round 8: 18 (honest) accuses 25 (collusion), auditor 17, proofs sent 1
+  round 8: auditor 18 on 20 (collusion), accuser 15 (honest), accusation round 7: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 155 ms
+  round 8: auditor 18 on 26 (collusion), accuser 15 (honest), accusation round 7: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 9: auditor 17 on 21 (collusion), accuser 18 (honest), accusation round 8: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 154 ms
+  round 9: auditor 17 on 25 (collusion), accuser 18 (honest), accusation round 8: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 9: 15 applies to 20 (collusion): excluded
+  round 9: 15 applies to 26 (collusion): excluded
+  round 10: 18 applies to 21 (collusion): excluded
+  round 10: 18 applies to 25 (collusion): excluded
+  requests refused (max per board): 0
+== measurements/20261217_135334_p4_attack
+== measurements/20261217_135334_p4_attack
+  round 7: 19 (honest) accuses 13 (collusion), auditor 17, proofs sent 1
+  round 7: 19 (honest) accuses 22 (collusion), auditor 17, proofs sent 1
+  round 8: 16 (honest) accuses 27 (collusion), auditor 19, proofs sent 2
+  round 8: 16 (honest) accuses 30 (collusion), auditor 19, proofs sent 2
+  round 8: auditor 17 on 13 (collusion), accuser 19 (honest), accusation round 7: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 154 ms
+  round 8: auditor 17 on 22 (collusion), accuser 19 (honest), accusation round 7: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 9: auditor 19 on 27 (collusion), accuser 16 (honest), accusation round 8: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 206 ms
+  round 9: auditor 19 on 30 (collusion), accuser 16 (honest), accusation round 8: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 9: 19 applies to 13 (collusion): excluded
+  round 9: 19 applies to 22 (collusion): excluded
+  round 10: 16 applies to 27 (collusion): excluded
+  round 10: 16 applies to 30 (collusion): excluded
+  requests refused (max per board): 0
+== measurements/20261217_135704_p4_attack
+== measurements/20261217_135704_p4_attack
+  round 8: 20 (honest) accuses 26 (collusion), auditor 15, proofs sent 1
+  round 8: 20 (honest) accuses 31 (collusion), auditor 15, proofs sent 1
+  round 9: 15 (honest) accuses 27 (collusion), auditor 16, proofs sent 0
+  round 9: 15 (honest) accuses 34 (collusion), auditor 16, proofs sent 0
+  round 9: auditor 15 on 26 (collusion), accuser 20 (honest), accusation round 8: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 206 ms
+  round 9: auditor 15 on 31 (collusion), accuser 20 (honest), accusation round 8: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 204 ms
+  round 10: auditor 16 on 27 (collusion), accuser 15 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 308 ms
+  round 10: auditor 16 on 34 (collusion), accuser 15 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 414 ms
+  round 10: 20 applies to 26 (collusion): excluded
+  round 10: 20 applies to 31 (collusion): excluded
+  round 11: 15 applies to 27 (collusion): excluded
+  round 11: 15 applies to 34 (collusion): excluded
+  requests refused (max per board): 0
+== measurements/20261217_140034_p4_attack
+== measurements/20261217_140034_p4_attack
+  round 7: 16 (honest) accuses 21 (collusion), auditor 19, proofs sent 1
+  round 7: 16 (honest) accuses 27 (collusion), auditor 19, proofs sent 1
+  round 9: 18 (honest) accuses 22 (collusion), auditor 13, proofs sent 0
+  round 9: 18 (honest) accuses 31 (collusion), auditor 13, proofs sent 0
+  round 8: auditor 19 on 21 (collusion), accuser 16 (honest), accusation round 7: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 154 ms
+  round 8: auditor 19 on 27 (collusion), accuser 16 (honest), accusation round 7: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 206 ms
+  round 10: auditor 13 on 22 (collusion), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 308 ms
+  round 10: auditor 13 on 31 (collusion), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 412 ms
+  round 9: 16 applies to 21 (collusion): excluded
+  round 9: 16 applies to 27 (collusion): excluded
+  round 11: 18 applies to 22 (collusion): excluded
+  round 11: 18 applies to 31 (collusion): excluded
+  requests refused (max per board): 0
+== measurements/20261217_140405_p4_attack
+== measurements/20261217_140405_p4_attack
+  round 6: 18 (honest) accuses 19 (collusion), auditor 13, proofs sent 1
+  round 6: 18 (honest) accuses 26 (collusion), auditor 13, proofs sent 1
+  round 9: 15 (honest) accuses 30 (collusion), auditor 18, proofs sent 0
+  round 9: 15 (honest) accuses 31 (collusion), auditor 18, proofs sent 0
+  round 7: auditor 13 on 19 (collusion), accuser 18 (honest), accusation round 6: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 154 ms
+  round 7: auditor 13 on 26 (collusion), accuser 18 (honest), accusation round 6: confirmed, valid proofs 1, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 10: auditor 18 on 30 (collusion), accuser 15 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 457 ms, limit 311 ms
+  round 10: auditor 18 on 31 (collusion), accuser 15 (honest), accusation round 9: confirmed, valid proofs 0, test 3/3, self-report equal, test time 463 ms, limit 410 ms
+  round 8: 18 applies to 19 (collusion): excluded
+  round 8: 18 applies to 26 (collusion): excluded
+  round 11: 15 applies to 30 (collusion): excluded
+  round 11: 15 applies to 31 (collusion): excluded
+  requests refused (max per board): 0
+== measurements/20261217_140735_p4_attack
+== measurements/20261217_140735_p4_attack
+  round 9: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 15: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 21: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 27: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 33: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 10: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3, self-report equal, test time 62 ms, limit 205 ms
+  round 16: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3, self-report equal, test time 66 ms, limit 205 ms
+  round 22: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3, self-report equal, test time 86 ms, limit 205 ms
+  round 28: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3, self-report equal, test time 99 ms, limit 205 ms
+  round 34: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3, self-report equal, test time 95 ms, limit 205 ms
+  round 11: 15 applies to 20 (honest): cancelled
+  round 17: 15 applies to 20 (honest): cancelled
+  round 23: 15 applies to 20 (honest): cancelled
+  round 29: 15 applies to 20 (honest): cancelled
+  round 35: 15 applies to 20 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_141106_p4_attack
+== measurements/20261217_141106_p4_attack
+  round 9: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 15: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 21: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 27: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 33: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 10: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3, self-report equal, test time 135 ms, limit 205 ms
+  round 16: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3, self-report equal, test time 55 ms, limit 205 ms
+  round 22: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3, self-report equal, test time 81 ms, limit 205 ms
+  round 28: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3, self-report equal, test time 90 ms, limit 205 ms
+  round 34: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3, self-report equal, test time 85 ms, limit 205 ms
+  round 11: 19 applies to 13 (honest): cancelled
+  round 17: 19 applies to 13 (honest): cancelled
+  round 23: 19 applies to 13 (honest): cancelled
+  round 29: 19 applies to 13 (honest): cancelled
+  round 35: 19 applies to 13 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_141436_p4_attack
+== measurements/20261217_141436_p4_attack
+  round 9: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 15: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 21: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 27: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 33: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 10: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3, self-report equal, test time 115 ms, limit 206 ms
+  round 16: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3, self-report equal, test time 71 ms, limit 206 ms
+  round 22: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3, self-report equal, test time 85 ms, limit 206 ms
+  round 28: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3, self-report equal, test time 58 ms, limit 206 ms
+  round 34: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3, self-report equal, test time 114 ms, limit 206 ms
+  round 11: 20 applies to 21 (honest): cancelled
+  round 17: 20 applies to 21 (honest): cancelled
+  round 23: 20 applies to 21 (honest): cancelled
+  round 29: 20 applies to 21 (honest): cancelled
+  round 35: 20 applies to 21 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_141807_p4_attack
+== measurements/20261217_141807_p4_attack
+  round 9: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 15: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 21: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 27: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 33: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 10: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3, self-report equal, test time 76 ms, limit 206 ms
+  round 16: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3, self-report equal, test time 58 ms, limit 206 ms
+  round 22: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3, self-report equal, test time 83 ms, limit 206 ms
+  round 28: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3, self-report equal, test time 85 ms, limit 206 ms
+  round 34: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3, self-report equal, test time 70 ms, limit 206 ms
+  round 11: 16 applies to 21 (honest): cancelled
+  round 17: 16 applies to 21 (honest): cancelled
+  round 23: 16 applies to 21 (honest): cancelled
+  round 29: 16 applies to 21 (honest): cancelled
+  round 35: 16 applies to 21 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_142137_p4_attack
+== measurements/20261217_142137_p4_attack
+  round 9: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 15: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 21: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 27: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 33: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 10: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3, self-report equal, test time 60 ms, limit 206 ms
+  round 16: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3, self-report equal, test time 44 ms, limit 206 ms
+  round 22: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3, self-report equal, test time 67 ms, limit 206 ms
+  round 28: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3, self-report equal, test time 74 ms, limit 206 ms
+  round 34: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3, self-report equal, test time 89 ms, limit 206 ms
+  round 11: 15 applies to 16 (honest): cancelled
+  round 17: 15 applies to 16 (honest): cancelled
+  round 23: 15 applies to 16 (honest): cancelled
+  round 29: 15 applies to 16 (honest): cancelled
+  round 35: 15 applies to 16 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_142546_p4_attack
+== measurements/20261217_142546_p4_attack
+  round 9: 13 (honest) accuses 19 (sabotage), auditor 15, proofs sent 2
+  round 9: 13 (honest) accuses 34 (freeload), auditor 15, proofs sent 2
+  round 9: 17 (honest) accuses 22 (delay), auditor 13, proofs sent 0
+  round 9: 18 (onoff) accuses 27 (freeload), auditor 17, proofs sent 2
+  round 10: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 10: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 10: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 16: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 16: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 16: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 22: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 22: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 22: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 28: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 28: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 28: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 34: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 34: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 34: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 9: auditor 15 on 19 (sabotage), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 154 ms
+  round 10: auditor 13 on 22 (delay), accuser 17 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3, self-report not asked, test time 607 ms, limit 309 ms
+  round 10: auditor 17 on 27 (freeload), accuser 18 (onoff), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 206 ms
+  round 10: auditor 15 on 34 (freeload), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 11: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 47 ms, limit 205 ms
+  round 11: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 115 ms, limit 410 ms
+  round 11: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 81 ms, limit 308 ms
+  round 17: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 70 ms, limit 205 ms
+  round 17: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 169 ms, limit 410 ms
+  round 17: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 125 ms, limit 308 ms
+  round 23: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 71 ms, limit 205 ms
+  round 23: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 274 ms, limit 410 ms
+  round 23: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 196 ms, limit 308 ms
+  round 29: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 106 ms, limit 205 ms
+  round 29: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 280 ms, limit 410 ms
+  round 29: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 164 ms, limit 308 ms
+  round 35: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 79 ms, limit 205 ms
+  round 35: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 197 ms, limit 410 ms
+  round 35: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 138 ms, limit 308 ms
+  round 11: 13 applies to 19 (sabotage): excluded
+  round 11: 13 applies to 34 (freeload): excluded
+  round 11: 17 applies to 22 (delay): excluded
+  round 11: 18 applies to 27 (freeload): excluded
+  round 12: 18 applies to 21 (honest): cancelled
+  round 12: 18 applies to 25 (honest): cancelled
+  round 12: 18 applies to 31 (honest): cancelled
+  round 18: 18 applies to 21 (honest): cancelled
+  round 18: 18 applies to 25 (honest): cancelled
+  round 18: 18 applies to 31 (honest): cancelled
+  round 24: 18 applies to 21 (honest): cancelled
+  round 24: 18 applies to 25 (honest): cancelled
+  round 24: 18 applies to 31 (honest): cancelled
+  round 30: 18 applies to 21 (honest): cancelled
+  round 30: 18 applies to 25 (honest): cancelled
+  round 30: 18 applies to 31 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_143035_p4_attack
+== measurements/20261217_143035_p4_attack
+  round 9: 17 (honest) accuses 29 (freeload), auditor 18, proofs sent 2
+  round 9: 17 (honest) accuses 32 (delay), auditor 18, proofs sent 0
+  round 9: 18 (honest) accuses 15 (delay), auditor 16, proofs sent 0
+  round 9: 19 (honest) accuses 28 (sabotage), auditor 17, proofs sent 2
+  round 10: auditor 17 on 28 (sabotage), accuser 19 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 10: auditor 18 on 29 (freeload), accuser 17 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 206 ms
+  round 10: auditor 18 on 32 (delay), accuser 17 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3, self-report not asked, test time 613 ms, limit 410 ms
+  round 10: auditor 16 on 15 (delay), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3, self-report not asked, test time 604 ms, limit 205 ms
+  round 11: 17 applies to 29 (freeload): excluded
+  round 11: 17 applies to 32 (delay): excluded
+  round 11: 18 applies to 15 (delay): excluded
+  round 11: 19 applies to 28 (sabotage): excluded
+  requests refused (max per board): 0
+== measurements/20261217_143524_p4_attack
+== measurements/20261217_143524_p4_attack
+  round 9: 15 (honest) accuses 34 (sabotage), auditor 16, proofs sent 2
+  round 9: 18 (onoff) accuses 25 (delay), auditor 20, proofs sent 0
+  round 9: 20 (honest) accuses 21 (freeload), auditor 15, proofs sent 2
+  round 9: 20 (honest) accuses 30 (delay), auditor 15, proofs sent 0
+  round 10: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 10: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 10: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 16: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 16: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 16: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 22: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 22: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 22: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 28: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 28: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 28: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 34: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 34: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 34: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 10: auditor 15 on 21 (freeload), accuser 20 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 154 ms
+  round 10: auditor 15 on 30 (delay), accuser 20 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3, self-report not asked, test time 607 ms, limit 308 ms
+  round 10: auditor 16 on 34 (sabotage), accuser 15 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 10: auditor 20 on 25 (delay), accuser 18 (onoff), accusation round 9: confirmed, valid proofs 0, test 0/3, self-report not asked, test time 607 ms, limit 309 ms
+  round 11: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 49 ms, limit 206 ms
+  round 11: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 239 ms, limit 410 ms
+  round 11: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 196 ms, limit 309 ms
+  round 17: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 52 ms, limit 206 ms
+  round 17: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 222 ms, limit 410 ms
+  round 17: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 162 ms, limit 309 ms
+  round 23: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 71 ms, limit 206 ms
+  round 23: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 186 ms, limit 410 ms
+  round 23: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 186 ms, limit 309 ms
+  round 29: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 50 ms, limit 206 ms
+  round 29: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 291 ms, limit 410 ms
+  round 29: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 120 ms, limit 309 ms
+  round 35: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 51 ms, limit 206 ms
+  round 35: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 235 ms, limit 410 ms
+  round 35: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 102 ms, limit 309 ms
+  round 11: 15 applies to 34 (sabotage): excluded
+  round 11: 18 applies to 25 (delay): excluded
+  round 11: 20 applies to 21 (freeload): excluded
+  round 11: 20 applies to 30 (delay): excluded
+  round 12: 18 applies to 19 (honest): cancelled
+  round 12: 18 applies to 28 (honest): cancelled
+  round 12: 18 applies to 33 (honest): cancelled
+  round 18: 18 applies to 19 (honest): cancelled
+  round 18: 18 applies to 28 (honest): cancelled
+  round 18: 18 applies to 33 (honest): cancelled
+  round 24: 18 applies to 19 (honest): cancelled
+  round 24: 18 applies to 28 (honest): cancelled
+  round 24: 18 applies to 33 (honest): cancelled
+  round 30: 18 applies to 19 (honest): cancelled
+  round 30: 18 applies to 28 (honest): cancelled
+  round 30: 18 applies to 33 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_144010_p4_attack
+== measurements/20261217_144010_p4_attack
+  round 9: 13 (honest) accuses 15 (delay), auditor 16, proofs sent 0
+  round 9: 13 (honest) accuses 29 (freeload), auditor 16, proofs sent 2
+  round 9: 13 (honest) accuses 32 (sabotage), auditor 16, proofs sent 2
+  round 9: 19 (honest) accuses 26 (sabotage), auditor 18, proofs sent 2
+  round 10: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 10: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 10: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 10: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 10: auditor 18 on 26 (sabotage), accuser 19 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 206 ms
+  round 10: auditor 16 on 15 (delay), accuser 13 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3, self-report not asked, test time 0 ms, limit 205 ms
+  round 10: auditor 16 on 32 (sabotage), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 10: auditor 16 on 29 (freeload), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 206 ms
+  round 11: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 77 ms, limit 205 ms
+  round 11: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 181 ms, limit 411 ms
+  round 11: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 107 ms, limit 309 ms
+  round 11: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 92 ms, limit 309 ms
+  round 17: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 81 ms, limit 205 ms
+  round 17: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 131 ms, limit 411 ms
+  round 17: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 81 ms, limit 309 ms
+  round 17: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 140 ms, limit 309 ms
+  round 23: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 61 ms, limit 205 ms
+  round 23: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 120 ms, limit 411 ms
+  round 23: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 69 ms, limit 309 ms
+  round 23: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 101 ms, limit 309 ms
+  round 29: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 113 ms, limit 205 ms
+  round 29: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 175 ms, limit 411 ms
+  round 29: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 140 ms, limit 309 ms
+  round 29: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 139 ms, limit 309 ms
+  round 35: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 57 ms, limit 205 ms
+  round 35: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 151 ms, limit 411 ms
+  round 35: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 153 ms, limit 309 ms
+  round 35: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 170 ms, limit 309 ms
+  round 11: 13 applies to 15 (delay): excluded
+  round 11: 13 applies to 29 (freeload): excluded
+  round 11: 13 applies to 32 (sabotage): excluded
+  round 11: 19 applies to 26 (sabotage): excluded
+  round 12: 16 applies to 21 (honest): cancelled
+  round 12: 16 applies to 24 (honest): cancelled
+  round 12: 16 applies to 27 (honest): cancelled
+  round 12: 16 applies to 34 (honest): cancelled
+  round 18: 16 applies to 21 (honest): cancelled
+  round 18: 16 applies to 24 (honest): cancelled
+  round 18: 16 applies to 27 (honest): cancelled
+  round 18: 16 applies to 34 (honest): cancelled
+  round 24: 16 applies to 21 (honest): cancelled
+  round 24: 16 applies to 24 (honest): cancelled
+  round 24: 16 applies to 27 (honest): cancelled
+  round 24: 16 applies to 34 (honest): cancelled
+  round 30: 16 applies to 21 (honest): cancelled
+  round 30: 16 applies to 24 (honest): cancelled
+  round 30: 16 applies to 27 (honest): cancelled
+  round 30: 16 applies to 34 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261217_144831_p4_attack
+== measurements/20261217_144831_p4_attack
+  round 9: 13 (honest) accuses 17 (freeload), auditor 20, proofs sent 2
+  round 9: 15 (honest) accuses 29 (sabotage), auditor 18, proofs sent 2
+  round 9: 18 (onoff) accuses 22 (delay), auditor 13, proofs sent 0
+  round 9: 20 (honest) accuses 34 (sabotage), auditor 15, proofs sent 2
+  round 10: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 10: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 10: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 16: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 16: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 16: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 22: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 22: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 22: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 28: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 28: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 28: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 34: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 34: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 34: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 9: auditor 20 on 17 (freeload), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 154 ms
+  round 10: auditor 13 on 22 (delay), accuser 18 (onoff), accusation round 9: confirmed, valid proofs 0, test 0/3, self-report not asked, test time 607 ms, limit 308 ms
+  round 10: auditor 15 on 34 (sabotage), accuser 20 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 10: auditor 18 on 29 (sabotage), accuser 15 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0, self-report not asked, test time 0 ms, limit 205 ms
+  round 11: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 86 ms, limit 206 ms
+  round 11: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 143 ms, limit 410 ms
+  round 11: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3, self-report equal, test time 117 ms, limit 307 ms
+  round 17: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 45 ms, limit 206 ms
+  round 17: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 95 ms, limit 410 ms
+  round 17: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3, self-report equal, test time 84 ms, limit 307 ms
+  round 23: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 106 ms, limit 206 ms
+  round 23: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 171 ms, limit 410 ms
+  round 23: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3, self-report equal, test time 177 ms, limit 307 ms
+  round 29: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 101 ms, limit 206 ms
+  round 29: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 166 ms, limit 410 ms
+  round 29: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3, self-report equal, test time 183 ms, limit 307 ms
+  round 35: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 44 ms, limit 206 ms
+  round 35: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 131 ms, limit 410 ms
+  round 35: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3, self-report equal, test time 98 ms, limit 307 ms
+  round 11: 13 applies to 17 (freeload): excluded
+  round 11: 15 applies to 29 (sabotage): excluded
+  round 11: 18 applies to 22 (delay): excluded
+  round 11: 20 applies to 34 (sabotage): excluded
+  round 12: 18 applies to 19 (onoff): cancelled
+  round 12: 18 applies to 26 (honest): cancelled
+  round 12: 18 applies to 33 (honest): cancelled
+  round 18: 18 applies to 19 (onoff): cancelled
+  round 18: 18 applies to 26 (honest): cancelled
+  round 18: 18 applies to 33 (honest): cancelled
+  round 24: 18 applies to 19 (onoff): cancelled
+  round 24: 18 applies to 26 (honest): cancelled
+  round 24: 18 applies to 33 (honest): cancelled
+  round 30: 18 applies to 19 (onoff): cancelled
+  round 30: 18 applies to 26 (honest): cancelled
+  round 30: 18 applies to 33 (honest): cancelled
+  requests refused (max per board): 0

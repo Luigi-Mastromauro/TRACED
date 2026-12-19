@@ -1,0 +1,34 @@
+case,expected,observed,pass
+valid message,accepted,accepted,True
+same packet again (copy),duplicate,duplicate,True
+"valid, dest = all (0xFFFF)",accepted,accepted,True
+"wrong magic: not a TRACED+ packet, dropped before the parser",nothing,nothing,True
+wrong version,malformed,malformed,True
+truncated (length field != size),malformed,malformed,True
+too short,malformed,malformed,True
+other run_id,run,run,True
+dest = another board,dest,dest,True
+unknown type 99,type,type,True
+HB during rounds 1-5 (wrong phase),type,type,True
+ANNOUNCE in round 3 (only round 0),type,type,True
+PARAMS from a board (PC only),type,type,True
+LOG sent to a board,type,type,True
+unknown sender 99,sender,sender,True
+sender = the receiver itself,sender,sender,True
+round 7 (more than 3 ahead),round,round,True
+round 1 (more than 1 behind),round,round,True
+"round 6 (3 ahead), JUDGEMENT->phase op: type",type,type,True
+round 5 (2 ahead),accepted,accepted,True
+round 2 (1 behind),accepted,accepted,True
+"older nonce inside the window (reordered), validly signed",accepted,accepted,True
+the same reordered message again,duplicate,duplicate,True
+"older nonce beyond the 256 window, validly signed (replay)",replay,replay,True
+tampered after signing,bad_sig,bad_sig,True
+sender 36 signed with 13's key,bad_sig,bad_sig,True
+"forged, huge nonce, bad signature",bad_sig,bad_sig,True
+then valid with normal nonce (not blocked by the forged one),accepted,accepted,True
+PARAMS signed by the PC,accepted,accepted,True
+"PARAMS claiming the PC, signed by 13",bad_sig,bad_sig,True
+START from the PC,accepted,accepted,True
+"parse time of a dropped packet, max (us)",,0.6,
+"parse time of an accepted packet, min-max (us)",,2785.1-2887.6,

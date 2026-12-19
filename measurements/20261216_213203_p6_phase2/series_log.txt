@@ -1,0 +1,15 @@
+21:32:03 parameters for every run: neg_exclude=4, phase3_audit=1, phase3_pair_challenge=1
+21:32:03 plan: 2 honest + 5 phase-2 runs (5 per type: collusion), seeds from 1, 30 work rounds
+21:35:34 honest seed 1: measurements/20261216_213203_p4, coordinators [13, 15, 18, 17], honest excluded none, attackers none
+21:39:04 honest seed 2: measurements/20261216_213534_p4, coordinators [19, 17, 18, 16], honest excluded none, attackers none
+21:42:35 phase2:collusion seed 1: measurements/20261216_213904_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(20, 'collusion', 8), (21, 'collusion', 10), (25, 'collusion', 10), (26, 'collusion', 8)]
+21:46:05 phase2:collusion seed 2: measurements/20261216_214235_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'collusion', 8), (22, 'collusion', 8), (27, 'collusion', 8), (30, 'collusion', 8)]
+21:49:35 phase2:collusion seed 3: measurements/20261216_214605_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(26, 'collusion', 13), (27, 'collusion', 11), (31, 'collusion', 13), (34, 'collusion', 11)]
+21:53:06 phase2:collusion seed 4: measurements/20261216_214935_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(21, 'collusion', 8), (22, 'collusion', 12), (27, 'collusion', 8), (31, 'collusion', 12)]
+21:56:36 phase2:collusion seed 5: measurements/20261216_215306_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'collusion', 8), (26, 'collusion', 8), (30, 'collusion', 12), (31, 'collusion', 12)]
+21:56:36 SUMMARY
+21:56:36 honest runs 2: honest workers excluded (false positives) 0
+21:56:36 collusion: 20 attackers (10 pairs), excluded 20; tasks paired with the partner 78, wrong tasks accepted 54; match lag max 86..252 ms; negative rounds 40
+21:56:36 phase runs: honest workers excluded 0 (by an attacking coordinator, on-off or slanderer, 0, otherwise 0)
+21:56:36 saved in /home/lmastrom/TRACED_PLUS/measurements/20261216_213203_p6_phase2
+ALL DONE

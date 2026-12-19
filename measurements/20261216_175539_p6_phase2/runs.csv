@@ -1,0 +1,23 @@
+kind,seed,folder,minutes,coordinators,sync,log_lines,honest_excluded
+honest,1,measurements/20261216_175539_p4,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+honest,2,measurements/20261216_175909_p4,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:under,1,measurements/20261216_180240_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:under,2,measurements/20261216_180610_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:under,3,measurements/20261216_180941_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:under,4,measurements/20261216_181311_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:under,5,measurements/20261216_181641_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:onoff4,1,measurements/20261216_182012_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:onoff4,2,measurements/20261216_182342_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:onoff4,3,measurements/20261216_182713_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:onoff4,4,measurements/20261216_183043_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:onoff4,5,measurements/20261216_183414_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:liar,1,measurements/20261216_183744_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:liar,2,measurements/20261216_184115_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:liar,3,measurements/20261216_184445_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:liar,4,measurements/20261216_184816_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:liar,5,measurements/20261216_185146_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:slander,1,measurements/20261216_185516_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:slander,2,measurements/20261216_185847_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:slander,3,measurements/20261216_190217_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:slander,4,measurements/20261216_190548_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:slander,5,measurements/20261216_190918_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0

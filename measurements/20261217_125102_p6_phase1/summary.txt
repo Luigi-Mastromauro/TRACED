@@ -1,0 +1,16 @@
+12:51:02 parameters for every run: neg_exclude=4, phase3_audit=1, phase3_pair_challenge=1, slow_factor=2500
+12:51:02 plan: 0 honest + 5 phase-1 runs, seeds from 1, 30 work rounds
+12:55:48 phase1 seed 1: measurements/20261217_125140_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(16, 'onoff', None), (18, 'onoff', None), (19, 'sabotage', 11), (22, 'delay', 11), (27, 'freeload', 11), (34, 'freeload', 11)]
+13:00:35 phase1 seed 2: measurements/20261217_125625_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'onoff', None), (15, 'delay', 11), (21, 'onoff', None), (28, 'sabotage', 11), (29, 'freeload', 11), (32, 'delay', 11)]
+13:05:49 phase1 seed 3: measurements/20261217_130140_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'onoff', None), (18, 'onoff', None), (21, 'freeload', 11), (25, 'delay', 11), (30, 'delay', 11), (34, 'sabotage', 11)]
+13:10:37 phase1 seed 4: measurements/20261217_130629_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(15, 'delay', 11), (16, 'onoff', None), (17, 'onoff', None), (26, 'sabotage', 11), (29, 'freeload', 11), (32, 'sabotage', 11)]
+13:15:24 phase1 seed 5: measurements/20261217_131115_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(17, 'freeload', 11), (18, 'onoff', None), (19, 'onoff', None), (22, 'delay', 11), (29, 'sabotage', 11), (34, 'sabotage', 11)]
+13:15:24 SUMMARY
+13:15:24 honest runs 0: honest workers excluded (false positives) 0
+13:15:24 delay: 7 draws, excluded 7, rounds attacked until the exclusion [6, 6, 6, 6, 6, 6, 6] (mean 6), tasks accepted on attackers' results 0, elected coordinator 0
+13:15:24 freeload: 6 draws, excluded 6, rounds attacked until the exclusion [6, 6, 6, 6, 6, 6] (mean 6), tasks accepted on attackers' results 0, elected coordinator 0
+13:15:24 on-off: 10 draws; became coordinator {'elected': 4, 'promoted': 0, 'never': 6}; rounds attacking as coordinator [29, 29, 29, 29]; demoted 0 of 4 that attacked
+13:15:24 sabotage: 7 draws, excluded 7, rounds attacked until the exclusion [6, 6, 6, 6, 6, 6, 6] (mean 6), tasks accepted on attackers' results 0, elected coordinator 0
+13:15:24 phase runs: honest workers excluded 0 (by an attacking coordinator, on-off or slanderer, 0, otherwise 0)
+13:15:24 second ID: 5 asks, banned by [19, 19, 19, 19, 19] boards
+13:15:24 saved in /home/lmastrom/TRACED_PLUS/measurements/20261217_125102_p6_phase1

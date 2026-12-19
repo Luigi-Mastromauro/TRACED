@@ -1,0 +1,22 @@
+21:33:28 plan: 0 honest + 10 phase-2 runs (10 per type: mixed), seeds from 1, 30 work rounds
+21:36:59 phase2:mixed seed 1: measurements/20261215_213328_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(15, 'slander', None), (19, 'collusion', None), (20, 'liar', 12), (29, 'replay', None), (30, 'collusion', None), (34, 'under', None)]
+21:40:29 phase2:mixed seed 2: measurements/20261215_213659_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'collusion', 12), (15, 'delay_limit', None), (19, 'slander', None), (22, 'collusion', 12), (29, 'onoff4', None), (33, 'replay', None)]
+21:44:00 phase2:mixed seed 3: measurements/20261215_214029_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(20, 'slander', None), (21, 'under', 12), (28, 'replay', None), (30, 'collusion', None), (31, 'collusion', 12), (34, 'onoff4', None)]
+21:47:30 phase2:mixed seed 4: measurements/20261215_214400_p4_attack, coordinators [13, 16, 19, 18], honest excluded [(21, 12, 16)], attackers [(16, 'slander', None), (17, 'under', None), (20, 'collusion', None), (25, 'collusion', None), (27, 'replay', None), (32, 'liar', None)]
+21:51:01 phase2:mixed seed 5: measurements/20261215_214730_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(15, 'slander', None), (16, 'collusion', 12), (17, 'onoff4', None), (28, 'under', None), (29, 'collusion', 12), (31, 'replay', None)]
+21:54:31 phase2:mixed seed 6: measurements/20261215_215101_p4_attack, coordinators [18, 16, 19, 17], honest excluded none, attackers [(13, 'delay_limit', 12), (18, 'slander', None), (21, 'collusion', None), (24, 'replay', None), (27, 'collusion', None), (34, 'under', None)]
+21:58:02 phase2:mixed seed 7: measurements/20261215_215431_p4_attack, coordinators [16, 13, 19, 15], honest excluded none, attackers [(17, 'under', 12), (19, 'slander', None), (22, 'delay_limit', None), (28, 'collusion', None), (32, 'collusion', None), (34, 'liar', None)]
+22:01:32 phase2:mixed seed 8: measurements/20261215_215802_p4_attack, coordinators [16, 15, 20, 13], honest excluded [(21, 12, 15)], attackers [(15, 'slander', None), (17, 'onoff4', None), (19, 'collusion', None), (22, 'replay', None), (31, 'collusion', None), (32, 'delay_limit', None)]
+22:05:02 phase2:mixed seed 9: measurements/20261215_220132_p4_attack, coordinators [19, 18, 20, 13], honest excluded [(16, 12, 13)], attackers [(13, 'slander', None), (15, 'delay_limit', None), (17, 'collusion', None), (24, 'collusion', None), (30, 'liar', None), (31, 'replay', None)]
+22:08:33 phase2:mixed seed 10: measurements/20261215_220502_p4_attack, coordinators [18, 20, 15, 16], honest excluded [(19, 12, 18)], attackers [(13, 'liar', None), (18, 'slander', None), (24, 'delay_limit', None), (25, 'collusion', None), (32, 'replay', None), (34, 'collusion', None)]
+22:08:33 SUMMARY
+22:08:33 honest runs 0: honest workers excluded (false positives) 0
+22:08:33 collusion: 20 attackers (10 pairs), excluded 5; tasks paired with the partner 537, wrong tasks accepted 490; match lag max 89..312 ms; negative rounds 39
+22:08:33 delay_limit: 6 attackers, excluded 1; slowest answer per round 451.1..455.4 ms; negative rounds 7; min trust 0.183..0.941
+22:08:33 liar: 5 attackers, excluded 1; SELF-REPORTs 42, lies caught 42; min trust 0.183..0.886
+22:08:33 onoff4: 4 attackers, excluded 0; rounds with attack 12..12; negatives in a row max 4..4; bad rounds in a row max 4..4; negatives in any 10 max 4..4; bad rounds in any 10 max 4..4; min trust 0.434..0.434; wrong tasks accepted 0
+22:08:33 replay: 9 attackers, excluded 0; copies sent 4534, not sent 0; dropped by round window 1084, duplicate 3137, anti-replay window 0; negative rounds 0; min trust 0.941..0.941
+22:08:33 slander: 10 runs, elected 10; victims ['20(strong)', '13(strong)', '21(strong)', '21(strong)', '16(strong)', '13(strong)', '17(strong)', '21(strong)', '16(strong)', '19(strong)']; victim excluded 10, rounds to exclusion 7..7; demoted 0; victim was an attacker 6
+22:08:33 under: 6 attackers, excluded 2; rounds with attack 4..11; negatives in a row max 2..7; bad rounds in a row max 0..5; negatives in any 10 max 5..7; bad rounds in any 10 max 0..5; min trust 0.183..0.612; wrong tasks accepted 0
+22:08:33 phase runs: honest workers excluded 4 (by an attacking coordinator, on-off or slanderer, 4, otherwise 0)
+22:08:33 saved in /home/lmastrom/TRACED_PLUS/measurements/20261215_213328_p6_phase2

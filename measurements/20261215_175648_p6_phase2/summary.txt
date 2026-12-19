@@ -1,0 +1,8 @@
+17:56:48 plan: 0 honest + 1 phase-2 runs (1 per type: slander), seeds from 2, 30 work rounds
+18:00:19 phase2:slander seed 2: measurements/20261215_175648_p4_attack, coordinators [19, 17, 18, 16], honest excluded [(13, 12, 19)], attackers [(19, 'slander', None)]
+18:00:19 SUMMARY
+18:00:19 honest runs 0: honest workers excluded (false positives) 0
+18:00:19 slander: 1 runs, elected 1; victims ['13(strong)']; victim excluded 1, rounds to exclusion 7..7; demoted 0
+18:00:19 phase runs: honest workers excluded 1 (by an on-off coordinator 1, otherwise 0)
+18:00:19 second ID: 0 asks, banned by [] boards
+18:00:19 saved in /home/lmastrom/TRACED_PLUS/measurements/20261215_175648_p6_phase2

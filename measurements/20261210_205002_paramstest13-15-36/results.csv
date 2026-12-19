@@ -1,0 +1,14 @@
+test,what,result
+"no PARAMS (no static ARP), 20 msgs right after boot, no warm-up",received R1/R2,3/3
+boards ready after deploy (answer INFO),seconds after the 8 s wait,13: 0.0 / 15: 0.0 / 36: 0.5
+PARAMS sends needed per board,,"{13: 1, 15: 1, 36: 1}"
+PARAMS on board 13,status/hash/nodes/static ARP/class/cpu MHz/eth,OK / same / 3 / 3 / strong / 666.7 / 1000
+PARAMS on board 15,status/hash/nodes/static ARP/class/cpu MHz/eth,OK / same / 3 / 3 / medium / 333.3 / 100
+PARAMS on board 36,status/hash/nodes/static ARP/class/cpu MHz/eth,OK / same / 3 / 3 / weak / 166.7 / 10
+START,started on S/R1/R2,1/1/1
+"with PARAMS (static ARP), 20 msgs, no warm-up",received R1/R2,20/20
+"same PARAMS packet again, after START (whose nonce is newer)",R1 replay +,1
+old PARAMS replayed to R1 after its reboot (new boot epoch),status/rejected,WRONG_EPOCH / 1
+LOG from 13,type/sender/signature/params hash/build/accepted msgs,LOG / 13 / valid / same / Dec 10 2026 20:33:21 / 2
+LOG from 15,LOG_NOW result / received,-1 / none
+LOG from 36,type/sender/signature/params hash/build/accepted msgs,LOG / 36 / valid / same / Dec 10 2026 20:33:21 / 22

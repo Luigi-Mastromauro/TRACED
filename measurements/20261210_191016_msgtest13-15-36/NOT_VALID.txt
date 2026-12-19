@@ -1,0 +1,1 @@
+NOT VALID: test-script bug (the tampered packet was built before the other cases, so its nonce was already old: counted as replay; the wrong-magic case expected a parser counter, but non-TRACED+ packets never reach the parser). Fixed in pc/msgtest.py; valid run: 20261210_191459_msgtest13-15-36.

@@ -1,0 +1,23 @@
+15:43:54 plan: 0 honest + 10 phase-1 runs, seeds from 1, 30 work rounds
+  (board 34 cmd 19: no reply, resending)
+15:43:55 silent before the run: [34] -> deployed again
+15:44:12   board 34 programmed (try 1, boot epoch 63)
+15:49:15 phase1 seed 1: measurements/20261215_154506_p4_attack, coordinators [13, 15, 18, 17], honest excluded [(21, 13, 18), (25, 13, 18), (31, 13, 18)], attackers [(16, 'onoff', None), (18, 'onoff', None), (19, 'sabotage', 12), (22, 'delay', 12), (27, 'freeload', 12), (34, 'freeload', 12)]
+15:54:01 phase1 seed 2: measurements/20261215_154953_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'onoff', None), (15, 'delay', 12), (21, 'onoff', None), (28, 'sabotage', 12), (29, 'freeload', 12), (32, 'delay', 12)]
+15:58:47 phase1 seed 3: measurements/20261215_155440_p4_attack, coordinators [18, 20, 15, 16], honest excluded [(19, 13, 18), (28, 13, 18), (33, 13, 18)], attackers [(17, 'onoff', None), (18, 'onoff', None), (21, 'freeload', 12), (25, 'delay', 12), (30, 'delay', 12), (34, 'sabotage', 12)]
+16:03:35 phase1 seed 4: measurements/20261215_155926_p4_attack, coordinators [13, 16, 19, 18], honest excluded [(21, 13, 16), (24, 13, 16), (27, 13, 16), (34, 13, 16)], attackers [(15, 'delay', 12), (16, 'onoff', None), (17, 'onoff', None), (26, 'sabotage', 12), (29, 'freeload', 12), (32, 'sabotage', 12)]
+16:08:23 phase1 seed 5: measurements/20261215_160414_p4_attack, coordinators [13, 20, 15, 18], honest excluded [(26, 13, 18), (33, 13, 18)], attackers [(17, 'freeload', 12), (18, 'onoff', None), (19, 'onoff', 13), (22, 'delay', 12), (29, 'sabotage', 12), (34, 'sabotage', 12)]
+16:13:11 phase1 seed 6: measurements/20261215_160901_p4_attack, coordinators [18, 16, 19, 17], honest excluded [(21, 13, 17), (26, 13, 17), (27, 13, 17), (34, 13, 17)], attackers [(15, 'onoff', None), (17, 'onoff', None), (20, 'sabotage', 12), (22, 'freeload', 12), (30, 'delay', 12), (32, 'delay', 12)]
+16:17:59 phase1 seed 7: measurements/20261215_161349_p4_attack, coordinators [16, 13, 19, 15], honest excluded [(17, 13, 19), (24, 13, 19), (26, 13, 19), (29, 13, 15), (33, 13, 15)], attackers [(15, 'onoff', None), (19, 'onoff', None), (21, 'freeload', 12), (22, 'freeload', 12), (30, 'delay', 12), (31, 'sabotage', 12)]
+16:22:46 phase1 seed 8: measurements/20261215_161838_p4_attack, coordinators [16, 15, 20, 13], honest excluded [(28, 13, 16), (34, 13, 16)], attackers [(16, 'onoff', None), (17, 'onoff', 13), (19, 'sabotage', 12), (24, 'sabotage', 12), (25, 'delay', 12), (31, 'freeload', 12)]
+16:27:59 phase1 seed 9: measurements/20261215_162349_p4_attack, coordinators [19, 18, 20, 13], honest excluded [(22, 13, 18), (29, 13, 18), (31, 13, 18)], attackers [(16, 'delay', 12), (18, 'onoff', None), (21, 'onoff', 13), (24, 'freeload', 12), (27, 'delay', 12), (32, 'sabotage', 12)]
+16:32:48 phase1 seed 10: measurements/20261215_162838_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(13, 'onoff', None), (17, 'onoff', None), (21, 'freeload', 12), (22, 'sabotage', 12), (24, 'freeload', 12), (34, 'delay', 12)]
+16:32:48 SUMMARY
+16:32:48 honest runs 0: honest workers excluded (false positives) 0
+16:32:48 delay: 14 draws, excluded 14, rounds attacked until the exclusion [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7] (mean 7), tasks accepted on attackers' results 0, elected coordinator 0
+16:32:48 freeload: 13 draws, excluded 13, rounds attacked until the exclusion [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7] (mean 7), tasks accepted on attackers' results 0, elected coordinator 0
+16:32:48 on-off: 20 draws; became coordinator {'elected': 9, 'promoted': 0, 'never': 11}; rounds attacking as coordinator [29, 29, 29, 29, 29, 29, 29, 29, 29]; demoted 0 of 9 that attacked
+16:32:48 sabotage: 13 draws, excluded 13, rounds attacked until the exclusion [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7] (mean 7), tasks accepted on attackers' results 0, elected coordinator 0
+16:32:48 phase runs: honest workers excluded 26 (by an on-off coordinator 26, otherwise 0)
+16:32:48 second ID: 10 asks, banned by [19, 19, 19, 19, 19, 19, 19, 19, 19, 19] boards
+16:32:48 saved in /home/lmastrom/TRACED_PLUS/measurements/20261215_154354_p6_phase1

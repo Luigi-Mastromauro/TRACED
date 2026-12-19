@@ -1,0 +1,16 @@
+kind,seed,folder,minutes,coordinators,sync,log_lines,honest_excluded
+phase2:delay_limit,1,measurements/20261217_115825_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:delay_limit,2,measurements/20261217_120155_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:delay_limit,3,measurements/20261217_120526_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:delay_limit,4,measurements/20261217_120856_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:delay_limit,5,measurements/20261217_121227_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:collusion,1,measurements/20261217_121557_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:collusion,2,measurements/20261217_121928_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:collusion,3,measurements/20261217_122258_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:collusion,4,measurements/20261217_122629_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:collusion,5,measurements/20261217_122959_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:slander,1,measurements/20261217_123329_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:slander,2,measurements/20261217_123700_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:slander,3,measurements/20261217_124030_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:slander,4,measurements/20261217_124401_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:slander,5,measurements/20261217_124731_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0

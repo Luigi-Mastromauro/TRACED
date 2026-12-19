@@ -1,0 +1,1 @@
+Lab power-off run stopped by hand before anything was done (the author asked to wait). Not a measurement.

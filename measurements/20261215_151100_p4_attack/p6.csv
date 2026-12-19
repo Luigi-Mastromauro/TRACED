@@ -1,0 +1,7 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,coordinator_rounds,became_coordinator,attack_from_round,rounds_attacking_as_coordinator,demoted_round,results_dropped,elected_coordinator,second_id_banned_by,rounds_attacked,tasks_accepted_on_attackers_results,second_id_round
+15,onoff,strong,0,,,,0,never,,0,,0,,,,,
+17,onoff,strong,168,7,,,30,elected,7,29,,168,,,,,
+20,sabotage,strong,65,6,12,16,,,,,,,False,,7,0,
+22,freeload,medium,42,6,12,18,,,,,,,False,,7,0,
+30,delay,medium,42,6,12,19,,,,,,,False,2,7,0,20
+32,delay,weak,45,6,12,16,,,,,,,False,,7,0,

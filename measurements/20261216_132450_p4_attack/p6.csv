@@ -1,0 +1,5 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,rounds_attacked,tasks_accepted_on_attackers_results,elected_coordinator,rounds_with_attack,attack_rounds,negative_rounds,max_bad_rounds_in_a_row,max_negative_in_a_row,min_trust,max_negative_in_any_10,max_bad_rounds_in_any_10
+19,onoff4,strong,113,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4
+24,onoff4,medium,101,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4
+25,onoff4,medium,80,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4
+31,onoff4,weak,58,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4

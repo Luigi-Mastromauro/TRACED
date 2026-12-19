@@ -1,0 +1,14 @@
+[
+ {
+  "board": 26,
+  "action": "deploy",
+  "round": 20,
+  "offset_ms": 0,
+  "spec": "26:deploy@20",
+  "t_launch": 1797292627.0410123,
+  "t_end": 1797292701.1689675,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 26 programmed (try 3, boot epoch 54)\n\nrejoin sent at 1797292701168 ms"
+ }
+]

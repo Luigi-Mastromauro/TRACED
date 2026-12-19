@@ -1,0 +1,1 @@
+Firmware superseded: JUDGEMENT buffer bug (false accuser's JUDGEMENT of round 4 never sent) and P3 LOG taken before the false ROLE_ANNOUNCE of hook 7 arrived. Results valid only as a first P3 check (same adopted list on all boards); see DECISIONS row 'P3 first runs'.

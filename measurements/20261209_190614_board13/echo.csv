@@ -1,0 +1,5 @@
+payload_bytes,n,lost,min_us,median_us,p99_us,max_us,note
+16,50,0,79.4,80.4,171.0,171.0,"head node <-> board, timed on the head node (Linux)"
+256,50,0,94.0,94.9,109.4,109.4,"head node <-> board, timed on the head node (Linux)"
+1024,50,0,134.4,137.4,186.8,186.8,"head node <-> board, timed on the head node (Linux)"
+1400,50,0,158.6,163.1,173.4,173.4,"head node <-> board, timed on the head node (Linux)"

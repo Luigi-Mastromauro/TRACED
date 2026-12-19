@@ -1,0 +1,13 @@
+{
+  "board13": {
+    "counts_per_second": 333333343,
+    "cpu_hz_from_bsp": 666666687,
+    "dip_switch": 13
+  },
+  "board15": {
+    "counts_per_second": 333333343,
+    "cpu_hz_from_bsp": 666666687,
+    "dip_switch": 15
+  },
+  "date": "2026-12-09T19:27:20.322548"
+}

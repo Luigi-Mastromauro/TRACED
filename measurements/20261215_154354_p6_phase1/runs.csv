@@ -1,0 +1,11 @@
+kind,seed,folder,minutes,coordinators,sync,log_lines,honest_excluded
+phase1,1,measurements/20261215_154506_p4_attack,4.8,"13, 15, 18, 17",{'ok': 348},740/740,3
+phase1,2,measurements/20261215_154953_p4_attack,4.8,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase1,3,measurements/20261215_155440_p4_attack,4.8,"18, 20, 15, 16",{'ok': 348},740/740,3
+phase1,4,measurements/20261215_155926_p4_attack,4.8,"13, 16, 19, 18",{'ok': 348},740/740,4
+phase1,5,measurements/20261215_160414_p4_attack,4.8,"13, 20, 15, 18",{'ok': 348},740/740,2
+phase1,6,measurements/20261215_160901_p4_attack,4.8,"18, 16, 19, 17",{'ok': 348},740/740,4
+phase1,7,measurements/20261215_161349_p4_attack,4.8,"16, 13, 19, 15",{'ok': 348},740/740,5
+phase1,8,measurements/20261215_161838_p4_attack,4.8,"16, 15, 20, 13",{'ok': 348},740/740,2
+phase1,9,measurements/20261215_162349_p4_attack,5.2,"19, 18, 20, 13",{'ok': 348},740/740,3
+phase1,10,measurements/20261215_162838_p4_attack,4.8,"18, 20, 15, 16",{'ok': 348},740/740,0

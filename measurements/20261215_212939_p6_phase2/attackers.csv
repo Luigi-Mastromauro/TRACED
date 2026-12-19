@@ -1,0 +1,7 @@
+kind,seed,board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,coordinator_rounds,elected_coordinator,victim,victim_cls,attack_from_round,victim_is_attacker,victim_excluded_round,victim_rounds_to_exclusion,results_dropped,demoted_round,rounds_attacked,tasks_accepted_on_attackers_results,partner,tasks_paired_with_partner,wrong_tasks_accepted,corrupted_sent,max_match_lag_ms,negative_rounds,min_trust,selfreports,lies_caught,honest_baseline_round,honest_baseline_duplicate,honest_baseline_replay,copies_sent,copies_not_sent,dropped_round,dropped_duplicate,dropped_replay,rounds_with_attack,attack_rounds,max_bad_rounds_in_a_row,max_negative_in_a_row,max_negative_in_any_10,max_bad_rounds_in_any_10
+phase2:mixed,1,15,slander,strong,63,6,,,30,True,20,strong,6,True,12,7,63,,,,,,,,,,,,,,,,,,,,,,,,,,
+phase2:mixed,1,19,collusion,strong,104,6,,,,False,,,,,,,,,30,,30,100,100,104,136,0,0.941,,,,,,,,,,,,,,,,
+phase2:mixed,1,20,liar,strong,2,8,12,15,,False,,,,,,,,,5,,,,,,,7,0.183,2,2,,,,,,,,,,,,,,
+phase2:mixed,1,29,replay,medium,598,6,,,,False,,,,,,,,,30,,,,,,,0,0.941,,,0,9,0,598,0,155,443,0,,,,,,
+phase2:mixed,1,30,collusion,medium,102,6,,,,False,,,,,,,,,30,,19,100,100,102,257,1,0.923,,,,,,,,,,,,,,,,
+phase2:mixed,1,34,under,weak,34,6,,,,False,,,,,,,,,11,0,,,,,,11,0.612,,,,,,,,,,,11,6 7 9 12 15 18 21 24 27 30 33,0,2,5,0

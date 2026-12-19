@@ -1,0 +1,4 @@
+NOT VALID for the bandwidth columns: bw_R_to_T and bw_T_to_R were converted with the wrong counts_per_second (script bug, fixed).
+Compute times, RTT and losses are valid.
+eth.csv: the speed went back to 1000 because of the lwIP link detection (fixed in the firmware).
+Valid run: 20261210_163820_hw36

@@ -1,0 +1,27 @@
+# Output of the Ethernet runs (2026-12-10, board 36 = T, board 13 = R, 1400 B payload, CPU 666 MHz)
+# Script: firmware session scratchpad eth_only.py / eth_paced.py (functions from pc/explore_hw.py and pc/baseline.py)
+# eth_only.py
+SET 100 -> eth 100, eth_result 100, phy17 27720 (0x6c48) after 8.2s
+  rtt16 med 44.88 p99 45.44 lost 0 ; rtt1400 med 329.96 p99 330.80 lost 0
+  R->T unpaced 5000: 95.66 Mbit/s, lost 4327 ; T->R unpaced 5000: 94.29 Mbit/s, lost 4672
+SET 10 -> eth 10, eth_result 10, phy17 11272 (0x2c08) after 8.2s
+  rtt16 med 194.43 p99 195.68 lost 0 ; rtt1400 med 2470.30 p99 2471.50 lost 0
+  unpaced blast: command timed out (sender stuck)
+SET 1000 -> eth 1000, eth_result 1000, phy17 44040 after 8.2s
+  rtt16 med 30.27 p99 31.00 ; rtt1400 med 116.91 p99 117.47 ; R->T 955.26 Mbit/s lost 0 ; T->R 955.08 lost 0
+# eth_paced.py
+ETH 100
+  R->T n 2000 gap 0: sent 2000 err 0 recv 367 rate 95.78 Mbit/s
+  T->R n 2000 gap 0: sent 2000 err 0 recv 144 rate 94.80 Mbit/s
+  R->T n 2000 gap 125: sent 2000 err 0 recv 2000 rate 89.66 Mbit/s
+  T->R n 2000 gap 125: sent 2000 err 0 recv 2000 rate 89.64 Mbit/s
+  R->T n 2000 gap 120: sent 2000 err 0 recv 2000 rate 93.39 Mbit/s
+  T->R n 2000 gap 120: sent 2000 err 0 recv 2000 rate 93.37 Mbit/s
+ETH 10
+  R->T n 300 gap 0: sent 300 err 0 recv 175 rate 9.61 Mbit/s
+  T->R n 300 gap 0: ERROR timed out
+  R->T n 300 gap 1250: sent 300 err 0 recv 300 rate 8.99 Mbit/s
+  T->R n 300 gap 1250: sent 300 err 0 recv 300 rate 8.99 Mbit/s
+  R->T n 300 gap 1200: sent 300 err 0 recv 300 rate 9.37 Mbit/s
+  T->R n 300 gap 1200: sent 300 err 0 recv 300 rate 9.36 Mbit/s
+restored 1000

@@ -1,0 +1,40 @@
+{
+ "phase": 1,
+ "attack_seed": 2,
+ "attackers": [
+  {
+   "board": 13,
+   "type": "onoff",
+   "cls": "strong"
+  },
+  {
+   "board": 21,
+   "type": "onoff",
+   "cls": "strong"
+  },
+  {
+   "board": 15,
+   "type": "delay",
+   "second_id_work_round": 15,
+   "cls": "strong"
+  },
+  {
+   "board": 28,
+   "type": "sabotage",
+   "second_id_work_round": null,
+   "cls": "medium"
+  },
+  {
+   "board": 29,
+   "type": "freeload",
+   "second_id_work_round": null,
+   "cls": "medium"
+  },
+  {
+   "board": 32,
+   "type": "delay",
+   "second_id_work_round": null,
+   "cls": "weak"
+  }
+ ]
+}

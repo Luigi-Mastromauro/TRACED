@@ -1,0 +1,42 @@
+13:32:31 parameters for every run: neg_exclude=4, phase3_audit=1, phase3_pair_challenge=1, slow_factor=2500
+13:32:31 plan: 0 honest + 15 phase-2 runs (5 per type: delay_limit, collusion, slander), seeds from 1, 30 work rounds
+13:36:01 phase2:delay_limit seed 1: measurements/20261217_133231_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'delay_limit', 11), (24, 'delay_limit', 11), (25, 'delay_limit', 11), (31, 'delay_limit', 11)]
+13:39:32 phase2:delay_limit seed 2: measurements/20261217_133601_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'delay_limit', 11), (22, 'delay_limit', 11), (24, 'delay_limit', 11), (33, 'delay_limit', 11)]
+13:43:02 phase2:delay_limit seed 3: measurements/20261217_133932_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'delay_limit', 11), (25, 'delay_limit', 11), (30, 'delay_limit', 11), (34, 'delay_limit', 11)]
+13:46:33 phase2:delay_limit seed 4: measurements/20261217_134302_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'delay_limit', 11), (22, 'delay_limit', 11), (27, 'delay_limit', 11), (34, 'delay_limit', 11)]
+13:50:03 phase2:delay_limit seed 5: measurements/20261217_134633_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'delay_limit', 11), (28, 'delay_limit', 11), (29, 'delay_limit', 11), (31, 'delay_limit', 11)]
+13:53:34 phase2:collusion seed 1: measurements/20261217_135003_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(20, 'collusion', 9), (21, 'collusion', 10), (25, 'collusion', 10), (26, 'collusion', 9)]
+13:57:04 phase2:collusion seed 2: measurements/20261217_135334_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'collusion', 9), (22, 'collusion', 9), (27, 'collusion', 10), (30, 'collusion', 10)]
+14:00:34 phase2:collusion seed 3: measurements/20261217_135704_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(26, 'collusion', 10), (27, 'collusion', 11), (31, 'collusion', 10), (34, 'collusion', 11)]
+14:04:05 phase2:collusion seed 4: measurements/20261217_140034_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(21, 'collusion', 9), (22, 'collusion', 11), (27, 'collusion', 9), (31, 'collusion', 11)]
+14:07:35 phase2:collusion seed 5: measurements/20261217_140405_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'collusion', 8), (26, 'collusion', 8), (30, 'collusion', 11), (31, 'collusion', 11)]
+14:11:06 phase2:slander seed 1: measurements/20261217_140735_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(15, 'slander', None)]
+14:14:36 phase2:slander seed 2: measurements/20261217_141106_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(19, 'slander', None)]
+14:18:07 phase2:slander seed 3: measurements/20261217_141436_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(20, 'slander', None)]
+14:21:37 phase2:slander seed 4: measurements/20261217_141807_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(16, 'slander', None)]
+14:25:08 phase2:slander seed 5: measurements/20261217_142137_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(15, 'slander', None)]
+14:25:08 SUMMARY
+14:25:08 honest runs 0: honest workers excluded (false positives) 0
+14:25:08 collusion: 20 attackers (10 pairs), excluded 20; tasks paired with the partner 89, wrong tasks accepted 71; match lag max 78..251 ms; negative rounds 96
+14:25:08 delay_limit: 20 attackers, excluded 20; slowest answer per round 451.1..458.2 ms; negative rounds 120; min trust 0.262..0.262
+14:25:08 slander: 5 runs, elected 5; victims ['20(strong)', '13(strong)', '21(strong)', '21(strong)', '16(strong)']; victim excluded 0, rounds to exclusion -; demoted 0
+14:25:08 phase runs: honest workers excluded 0 (by an attacking coordinator, on-off or slanderer, 0, otherwise 0)
+14:25:08 saved in /home/lmastrom/TRACED_PLUS/measurements/20261217_133231_p6_phase2
+PHASE2 DONE
+14:25:08 parameters for every run: neg_exclude=4, phase3_audit=1, phase3_pair_challenge=1, slow_factor=2500
+14:25:08 plan: 0 honest + 5 phase-1 runs, seeds from 1, 30 work rounds
+14:29:56 phase1 seed 1: measurements/20261217_142546_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(16, 'onoff', None), (18, 'onoff', None), (19, 'sabotage', 11), (22, 'delay', 11), (27, 'freeload', 11), (34, 'freeload', 11)]
+14:34:44 phase1 seed 2: measurements/20261217_143035_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'onoff', None), (15, 'delay', 11), (21, 'onoff', None), (28, 'sabotage', 11), (29, 'freeload', 11), (32, 'delay', 11)]
+14:39:31 phase1 seed 3: measurements/20261217_143524_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'onoff', None), (18, 'onoff', None), (21, 'freeload', 11), (25, 'delay', 11), (30, 'delay', 11), (34, 'sabotage', 11)]
+14:44:19 phase1 seed 4: measurements/20261217_144010_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(15, 'delay', 11), (16, 'onoff', None), (17, 'onoff', None), (26, 'sabotage', 11), (29, 'freeload', 11), (32, 'sabotage', 11)]
+14:44:59 run --draw-seed 5 --attack-seed 5 --op-rounds 30 --param neg_exclude=4 --param phase3_audit=1 --param phase3_pair_challenge=1 --param slow_factor=2500 --p6 1 failed (attempt 1): ['deploy of the second-ID board failed']
+14:45:28 run --draw-seed 5 --attack-seed 5 --op-rounds 30 --param neg_exclude=4 --param phase3_audit=1 --param phase3_pair_challenge=1 --param slow_factor=2500 --p6 1 failed (attempt 2): ['deploy of the second-ID board failed']
+Traceback (most recent call last):
+  File "pc/p6_experiments.py", line 218, in <module>
+    main()
+  File "pc/p6_experiments.py", line 167, in main
+    folder, text = one_run(args, log)
+  File "pc/p6_experiments.py", line 62, in one_run
+    raise RuntimeError("run failed twice: %s" % args)
+RuntimeError: run failed twice: ['--draw-seed', '5', '--attack-seed', '5', '--op-rounds', '30', '--param', 'neg_exclude=4', '--param', 'phase3_audit=1', '--param', 'phase3_pair_challenge=1', '--param', 'slow_factor=2500', '--p6', '1']
+ALL DONE

@@ -1,0 +1,1 @@
+NOT VALID: the board-to-board part was written for the old blocking MSG_SEND and stopped with an error; three parser cases failed because of the new receive queue (fixed). Valid run: 20261211_155147_msgtest13-15-36.

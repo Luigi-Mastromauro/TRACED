@@ -1,0 +1,10 @@
+scenario,rep,class,boards,expected,accepted_min,accepted_total,lost_total,rx_resource_err_total,done_s_max
+burst,0,strong,8,3040,380,3040,0,0,4.4
+burst,0,medium,8,3040,380,3040,0,0,4.42
+burst,0,weak,4,1520,380,1520,0,0,4.53
+spread_4s,0,strong,8,3040,380,3040,0,0,4.4
+spread_4s,0,medium,8,3040,380,3040,0,0,4.39
+spread_4s,0,weak,4,1520,380,1520,0,0,4.32
+spread_10s,0,strong,8,3040,380,3040,0,0,9.7
+spread_10s,0,medium,8,3040,380,3040,0,0,9.69
+spread_10s,0,weak,4,1520,380,1520,0,0,9.63

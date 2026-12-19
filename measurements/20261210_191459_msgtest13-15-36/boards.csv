@@ -1,0 +1,11 @@
+test,sender,sender_epoch,receiver,built,sent_packets,accepted,duplicate,replay,other_drops,sign_max_us
+unicast S->R,13,4,15,20,20,20,0,0,0,1024
+unicast S->R,13,4,36,20,20,0,0,0,0,1024
+"to all, signed once, 2 copies to R and R2",13,4,15,10,40,10,10,0,0,1023
+"to all, signed once, 2 copies to R and R2",13,4,36,10,40,10,10,0,0,1023
+"after reboot, new epoch",13,5,15,10,10,10,0,0,0,1027
+"after reboot, new epoch",13,5,36,10,10,0,0,0,0,1027
+"after reboot, same epoch",13,5,15,10,10,0,1,9,0,1026
+"after reboot, same epoch",13,5,36,10,10,0,0,0,0,1026
+key=DIP: board 36 with blob of 35,,,36,,,NOT_MY_ID
+key=DIP: board 36 with its own blob,,,36,,,OK

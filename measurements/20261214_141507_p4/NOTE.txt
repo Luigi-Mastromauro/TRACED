@@ -1,0 +1,1 @@
+P5k test with decision B: coordinators [13, 18, 20, 16] elected at round 15 (excluded 15, 17, 19; 10 of 17 active). The PC report stopped on a coordinator with no worker (fixed in run_p4.py); the stopped boards were deployed again by hand. Superseded by the next run.

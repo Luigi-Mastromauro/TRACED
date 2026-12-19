@@ -1,0 +1,5 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,rounds_attacked,tasks_accepted_on_attackers_results,elected_coordinator,partner,tasks_paired_with_partner,wrong_tasks_accepted,corrupted_sent,max_match_lag_ms,negative_rounds,min_trust
+20,collusion,strong,107,6,,,30,,False,26,107,107,107,121,0,0.941
+21,collusion,strong,98,6,,,30,,False,25,98,98,98,126,0,0.941
+25,collusion,medium,98,6,,,30,,False,21,98,98,98,214,0,0.941
+26,collusion,medium,107,6,,,30,,False,20,107,107,107,224,0,0.941

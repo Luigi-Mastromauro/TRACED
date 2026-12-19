@@ -1,0 +1,21 @@
+board,class,attack,"verdicts (status, median) as seen by the boards",same on all
+13,strong,0,"[('ADMITTED', 10.0)]",True
+15,strong,0,"[('ADMITTED', 10.0)]",True
+16,strong,0,"[('ADMITTED', 10.0)]",True
+17,strong,0,"[('ADMITTED', 10.0)]",True
+18,strong,0,"[('ADMITTED', 10.0)]",True
+19,strong,0,"[('ADMITTED', 10.0)]",True
+20,strong,0,"[('ADMITTED', 10.0)]",True
+21,strong,0,"[('ADMITTED', 10.0)]",True
+22,medium,0,"[('ADMITTED', 10.0)]",True
+24,medium,0,"[('ADMITTED', 10.0)]",True
+25,medium,0,"[('ADMITTED', 10.0)]",True
+26,medium,0,"[('ADMITTED', 10.0)]",True
+27,medium,0,"[('ADMITTED', 10.0)]",True
+28,medium,1,"[('REJECTED', 1.0)]",True
+29,medium,0,"[('ADMITTED', 10.0)]",True
+30,medium,0,"[('ADMITTED', 10.0)]",True
+31,weak,0,"[('ADMITTED', 10.0)]",True
+32,weak,0,"[('ADMITTED', 10.0)]",True
+33,weak,2,"[('ADMITTED', 8.0)]",True
+34,weak,0,"[('ADMITTED', 10.0)]",True

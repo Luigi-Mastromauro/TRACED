@@ -1,0 +1,1 @@
+Test of the experiment script (1 honest + 1 phase-1 run, seed 2): works; not part of the P6-5 series.

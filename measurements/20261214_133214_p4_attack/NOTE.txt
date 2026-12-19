@@ -1,0 +1,1 @@
+P5j in-run test, second firmware: 9 SYNC failed (rounds 15-17, SYNC of 13): the SYNC row of the ban round (status 1, correct) put 30 back to status 1 in the other coordinators' copies. Fixed (a ban already applied stays). Superseded by 20261214_134204_p4_attack.

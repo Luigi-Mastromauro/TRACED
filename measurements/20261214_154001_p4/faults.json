@@ -1,0 +1,14 @@
+[
+ {
+  "board": 35,
+  "action": "join",
+  "round": 8,
+  "offset_ms": 0,
+  "spec": "35:join@8",
+  "t_launch": 1797288071.6943462,
+  "t_end": 1797288084.2205627,
+  "rc": 0,
+  "attempts": 1,
+  "out": "join sent at 1797288084220 ms"
+ }
+]

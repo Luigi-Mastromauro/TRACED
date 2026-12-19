@@ -1,0 +1,26 @@
+[
+ {
+  "board": 24,
+  "action": "stop",
+  "round": 8,
+  "offset_ms": 1000,
+  "spec": "24:stop@8+1000",
+  "t_launch": 1797285022.3498003,
+  "t_end": 1797285022.69195,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 24 core 0 stopped at 1797285022691 ms\n"
+ },
+ {
+  "board": 24,
+  "action": "deploy",
+  "round": 10,
+  "offset_ms": 0,
+  "spec": "24:deploy@10",
+  "t_launch": 1797285031.3023252,
+  "t_end": 1797285077.6719346,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 24 programmed (try 1, boot epoch 55)\n\nrejoin sent at 1797285077671 ms"
+ }
+]

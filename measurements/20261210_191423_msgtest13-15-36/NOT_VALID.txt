@@ -1,0 +1,1 @@
+NOT VALID: run interrupted in part 2 after the unicast test (the error message was not kept; the rerun 20261210_191459_msgtest13-15-36 with the same firmware and script completed).

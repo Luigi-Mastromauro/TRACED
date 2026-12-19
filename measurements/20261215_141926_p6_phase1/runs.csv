@@ -1,0 +1,3 @@
+kind,seed,folder,minutes,coordinators,sync,log_lines,honest_excluded
+honest,2,measurements/20261215_142001_p4,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase1,2,measurements/20261215_142409_p4_attack,4.8,"19, 17, 18, 16",{'ok': 348},740/740,0

@@ -1,0 +1,8 @@
+kind,seed,folder,minutes,coordinators,sync,log_lines,honest_excluded
+honest,1,measurements/20261216_220924_p4,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+honest,2,measurements/20261216_221255_p4,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:delay_limit,1,measurements/20261216_221625_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:delay_limit,2,measurements/20261216_221956_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:delay_limit,3,measurements/20261216_222326_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:delay_limit,4,measurements/20261216_222656_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:delay_limit,5,measurements/20261216_223027_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0

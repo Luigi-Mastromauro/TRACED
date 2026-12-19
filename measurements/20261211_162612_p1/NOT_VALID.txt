@@ -1,0 +1,1 @@
+NOT VALID for the admission results: board-to-board sends were not paced (decision 7g missing in the protocol send path); frames handed to the driver with ERR_OK never left the board (GEM Tx counter, e.g. board 33: 513 handed, 334 sent). Kept for the diagnosis (codes, Tx counters).

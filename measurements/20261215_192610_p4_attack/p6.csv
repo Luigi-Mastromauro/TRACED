@@ -1,0 +1,5 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,rounds_attacked,tasks_accepted_on_attackers_results,elected_coordinator,resp_max_ms_min,resp_max_ms_max,negative_rounds,min_trust
+19,delay_limit,strong,270,6,,,30,,False,451.1,451.1,0,0.941
+24,delay_limit,medium,180,6,,,30,,False,452.1,452.2,0,0.941
+25,delay_limit,medium,180,6,,,30,,False,452.1,452.2,0,0.941
+31,delay_limit,weak,90,6,,,30,,False,454.6,454.7,0,0.941

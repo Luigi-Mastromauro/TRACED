@@ -1,0 +1,2 @@
+kind,seed,folder,board,copies_sent,copies_from_earlier_run,copies_of_this_run,dropped_round,dropped_duplicate,dropped_replay,this_run_minus_dropped
+phase2:mixed,1,measurements/20261215_212939_p4_attack,29,598,1,597,155,443,0,-1

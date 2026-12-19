@@ -1,0 +1,23 @@
+kind,seed,folder,minutes,coordinators,sync,log_lines,honest_excluded
+honest,1,measurements/20261217_173643_p4,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+honest,2,measurements/20261217_174014_p4,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:under,1,measurements/20261217_174344_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:under,2,measurements/20261217_174715_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:under,3,measurements/20261217_175045_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:under,4,measurements/20261217_175416_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:under,5,measurements/20261217_175746_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:onoff4,1,measurements/20261217_180117_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:onoff4,2,measurements/20261217_180447_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:onoff4,3,measurements/20261217_180817_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:onoff4,4,measurements/20261217_181148_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:onoff4,5,measurements/20261217_181518_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:liar,1,measurements/20261217_181849_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:liar,2,measurements/20261217_182219_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:liar,3,measurements/20261217_182550_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:liar,4,measurements/20261217_182920_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:liar,5,measurements/20261217_183251_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0
+phase2:replay,1,measurements/20261217_183621_p4_attack,3.5,"13, 15, 18, 17",{'ok': 348},740/740,0
+phase2:replay,2,measurements/20261217_183952_p4_attack,3.5,"19, 17, 18, 16",{'ok': 348},740/740,0
+phase2:replay,3,measurements/20261217_184322_p4_attack,3.5,"18, 20, 15, 16",{'ok': 348},740/740,0
+phase2:replay,4,measurements/20261217_184652_p4_attack,3.5,"13, 16, 19, 18",{'ok': 348},740/740,0
+phase2:replay,5,measurements/20261217_185023_p4_attack,3.5,"13, 20, 15, 18",{'ok': 348},740/740,0

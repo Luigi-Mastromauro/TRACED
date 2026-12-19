@@ -1,0 +1,11 @@
+21:29:39 plan: 0 honest + 1 phase-2 runs (1 per type: mixed), seeds from 1, 30 work rounds
+21:33:10 phase2:mixed seed 1: measurements/20261215_212939_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(15, 'slander', None), (19, 'collusion', None), (20, 'liar', 12), (29, 'replay', None), (30, 'collusion', None), (34, 'under', None)]
+21:33:10 SUMMARY
+21:33:10 honest runs 0: honest workers excluded (false positives) 0
+21:33:10 collusion: 2 attackers (1 pairs), excluded 0; tasks paired with the partner 100, wrong tasks accepted 100; match lag max 136..257 ms; negative rounds 1
+21:33:10 liar: 1 attackers, excluded 1; SELF-REPORTs 2, lies caught 2; min trust 0.183..0.183
+21:33:10 replay: 1 attackers, excluded 0; copies sent 598, not sent 0; dropped by round window 155, duplicate 443, anti-replay window 0; negative rounds 0; min trust 0.941..0.941
+21:33:10 slander: 1 runs, elected 1; victims ['20(strong)']; victim excluded 1, rounds to exclusion 7..7; demoted 0; victim was an attacker 1
+21:33:10 under: 1 attackers, excluded 0; rounds with attack 11..11; negatives in a row max 2..2; bad rounds in a row max 0..0; negatives in any 10 max 5..5; bad rounds in any 10 max 0..0; min trust 0.612..0.612; wrong tasks accepted 0
+21:33:10 phase runs: honest workers excluded 0 (by an attacking coordinator, on-off or slanderer, 0, otherwise 0)
+21:33:10 saved in /home/lmastrom/TRACED_PLUS/measurements/20261215_212939_p6_phase2

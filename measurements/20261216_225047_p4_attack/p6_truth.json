@@ -1,0 +1,49 @@
+{
+ "phase": 2,
+ "ptype": "under",
+ "attack_seed": 1,
+ "attackers": [
+  {
+   "board": 19,
+   "type": "under",
+   "cls": "strong"
+  },
+  {
+   "board": 24,
+   "type": "under",
+   "cls": "medium"
+  },
+  {
+   "board": 25,
+   "type": "under",
+   "cls": "medium"
+  },
+  {
+   "board": 31,
+   "type": "under",
+   "cls": "weak"
+  }
+ ],
+ "class_of": {
+  "13": "strong",
+  "15": "strong",
+  "16": "strong",
+  "17": "strong",
+  "18": "strong",
+  "19": "strong",
+  "20": "strong",
+  "21": "strong",
+  "22": "medium",
+  "24": "medium",
+  "25": "medium",
+  "26": "medium",
+  "27": "medium",
+  "28": "medium",
+  "29": "medium",
+  "30": "medium",
+  "31": "weak",
+  "32": "weak",
+  "33": "weak",
+  "34": "weak"
+ }
+}

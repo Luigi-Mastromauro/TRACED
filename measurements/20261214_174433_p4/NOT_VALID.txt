@@ -1,0 +1,1 @@
+Lab power-off run stopped before the author acted (my 'go' came too late: stdout of the run was buffered, I could not see the START). Not a measurement.

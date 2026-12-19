@@ -1,0 +1,1 @@
+Test run of the mixed series (1 run, seed 1) before the 10-run series; firmware of 17:45 unchanged.

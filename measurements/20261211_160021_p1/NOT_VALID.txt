@@ -1,0 +1,1 @@
+NOT VALID for the admission results: 12 admission challenges missing at every observer (challengers mostly weak boards, slots 0-2), honest board 33 rejected with 7/10. Suspected cause: the Tx ring is full and udp_sendto fails silently. Same list and same verdict on all boards. Next run counts Tx failures.

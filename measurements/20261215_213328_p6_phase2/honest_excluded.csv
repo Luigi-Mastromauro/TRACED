@@ -1,0 +1,5 @@
+kind,seed,board,excluded_round,excluded_by,by_onoff
+phase2:mixed,4,21,12,16,True
+phase2:mixed,8,21,12,15,True
+phase2:mixed,9,16,12,13,True
+phase2:mixed,10,19,12,18,True

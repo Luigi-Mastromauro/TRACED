@@ -1,0 +1,4 @@
+interval_ms,n,drift_ppm,resid_min_us,resid_p50_abs_us,resid_p99_abs_us,resid_max_abs_us,interarrival_jitter_dedrift_p50_us,p99_us,max_us
+100,300,-24.406,-0.41,0.11,0.44,0.58,0.17,0.62,0.91
+500,60,-24.409,-0.36,0.13,0.36,0.52,0.19,0.58,0.63
+1000,120,-24.469,-1.18,0.29,0.89,1.18,0.19,0.58,0.81

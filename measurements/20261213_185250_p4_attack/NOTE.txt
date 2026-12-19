@@ -1,0 +1,7 @@
+P4-3 attack run 1 on the firmware of 18:4x (promoted waits for the previous coordinator's SYNC only).
+17 (hook 12) demoted, 19 coordinator from round 12 (waited 3.9 ms), applied by 20/20; the other
+coordinators judge 19 positive. Left: 19 started before 18's SYNC of round 11 arrived, applied it later
+unchecked, and its snapshot of round 13 still had 28/33 as active: 19 judged 18's SYNCs of rounds 13-14
+failed (workers, row). Median unaffected (0.997). Fixed next: the promoted waits for the SYNCs of every
+coordinator (max timeout_ms) and the unlisted-members fix also patches the round snapshot.
+Note: election noise: coordinators here 15,16,17,18 (13 measured 0.99), in 20261213_185043_p4 13,16,17,18.

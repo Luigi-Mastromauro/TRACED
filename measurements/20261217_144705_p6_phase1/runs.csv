@@ -1,0 +1,2 @@
+kind,seed,folder,minutes,coordinators,sync,log_lines,honest_excluded
+phase1,5,measurements/20261217_144831_p4_attack,5.2,"13, 20, 15, 18",{'ok': 348},740/740,0

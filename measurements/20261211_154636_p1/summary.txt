@@ -1,0 +1,49 @@
+run 6b1c7d4c
+participant list hash: d238d331fe4dcfdd (1 different)
+params hash in LOG = PC: True
+board 13 strong attack 0: [('ADMITTED', 9.0)]
+board 15 strong attack 0: [('ADMITTED', 8.0), ('ADMITTED', 9.0)]  <-- DIFFERENT
+board 16 strong attack 0: [('ADMITTED', 9.0)]
+board 17 strong attack 0: [('ADMITTED', 9.0)]
+board 18 strong attack 0: [('ADMITTED', 10.0)]
+board 19 strong attack 0: [('ADMITTED', 9.0)]
+board 20 strong attack 0: [('ADMITTED', 9.0)]
+board 21 strong attack 0: [('ADMITTED', 10.0)]
+board 22 medium attack 0: [('ADMITTED', 10.0)]
+board 24 medium attack 0: [('ADMITTED', 9.0)]
+board 25 medium attack 0: [('ADMITTED', 10.0)]
+board 26 medium attack 0: [('ADMITTED', 10.0)]
+board 27 medium attack 0: [('ADMITTED', 10.0)]
+board 28 medium attack 0: [('ADMITTED', 10.0)]
+board 29 medium attack 0: [('ADMITTED', 9.0)]
+board 30 medium attack 0: [('ADMITTED', 10.0)]
+board 31 weak   attack 0: [('ADMITTED', 9.0)]
+board 32 weak   attack 0: [('ADMITTED', 8.0)]
+board 33 weak   attack 0: [('REJECTED', 7.0)]
+board 34 weak   attack 0: [('ADMITTED', 8.0)]
+strong: backlog done 13500-13502 ms, JUDGEMENT at 13501-13509 ms, own answer processing max 16.7 ms, unjudged 0, bad challenger 0, queue drops 0
+medium: backlog done 13500-13505 ms, JUDGEMENT at 13516-13532 ms, own answer processing max 46.9 ms, unjudged 0, bad challenger 0, queue drops 0
+weak  : backlog done 13500-13509 ms, JUDGEMENT at 13649-13656 ms, own answer processing max 64.7 ms, unjudged 0, bad challenger 0, queue drops 0
+strong answers (ms, median / max): HASH 12.4/16.6, SEQUENCE 8.7/12.4, RANGE 8.0/15.2, MATVEC 6.9/12.2, ECHO 4.2/10.8, TIMESTAMP 3.8/7.8, SELF-REPORT 3.8/4.6
+medium answers (ms, median / max): HASH 26.9/47.0, SEQUENCE 18.8/46.2, RANGE 17.5/28.4, MATVEC 18.6/45.7, ECHO 9.8/26.3, TIMESTAMP 9.3/33.0, SELF-REPORT 7.9/28.5
+weak   answers (ms, median / max): HASH 58.6/67.6, SEQUENCE 40.0/47.7, RANGE 35.5/41.9, MATVEC 31.9/39.5, ECHO 34.0/49.7, TIMESTAMP 31.1/33.2, SELF-REPORT 20.9/57.0
+board 13: TIMESTAMP rate error 0..102 ppm, SELF-REPORT measured/expected 0.00..0.99
+board 15: TIMESTAMP rate error 0..0 ppm, SELF-REPORT measured/expected 0.00..0.99
+board 16: TIMESTAMP rate error -41..61 ppm, SELF-REPORT measured/expected 0.00..1.01
+board 17: TIMESTAMP rate error 0..103 ppm, SELF-REPORT measured/expected 0.00..1.00
+board 18: TIMESTAMP rate error -14..88 ppm, SELF-REPORT measured/expected 0.98..1.00
+board 19: TIMESTAMP rate error -7..95 ppm, SELF-REPORT measured/expected 0.98..1.00
+board 20: TIMESTAMP rate error -29..72 ppm, SELF-REPORT measured/expected 0.97..1.00
+board 21: TIMESTAMP rate error -102..0 ppm, SELF-REPORT measured/expected 0.00..1.01
+board 22: TIMESTAMP rate error -98..4 ppm, SELF-REPORT measured/expected 1.00..1.34
+board 24: TIMESTAMP rate error -92..10 ppm, SELF-REPORT measured/expected 0.00..0.00
+board 25: TIMESTAMP rate error -99..1 ppm, SELF-REPORT measured/expected 0.00..1.07
+board 26: TIMESTAMP rate error -100..2 ppm, SELF-REPORT measured/expected 0.00..1.16
+board 27: TIMESTAMP rate error -99..2 ppm, SELF-REPORT measured/expected 1.11..1.24
+board 28: TIMESTAMP rate error -102..0 ppm, SELF-REPORT measured/expected 0.00..1.09
+board 29: TIMESTAMP rate error -100..2 ppm, SELF-REPORT measured/expected 0.00..1.34
+board 30: TIMESTAMP rate error -100..2 ppm, SELF-REPORT measured/expected 1.01..1.18
+board 31: TIMESTAMP rate error -102..0 ppm, SELF-REPORT measured/expected 1.09..1.19
+board 32: TIMESTAMP rate error -102..1 ppm, SELF-REPORT measured/expected 0.00..1.18
+board 33: TIMESTAMP rate error 0..0 ppm, SELF-REPORT measured/expected 0.00..1.28
+board 34: TIMESTAMP rate error 0..0 ppm, SELF-REPORT measured/expected 1.05..1.13

@@ -1,0 +1,11 @@
+alg,msg_bytes,reps,first_us,min_us,mean_us,max_us,check
+monocypher_ed25519_sign,64,10,1005.3,1003.5,1004.0,1005.3,OK
+monocypher_ed25519_sign,256,10,1047.4,1046.8,1047.1,1047.4,OK
+monocypher_ed25519_verify,64,10,2840.7,2828.1,2830.9,2840.7,OK
+monocypher_ed25519_verify,256,10,2806.0,2803.6,2805.9,2808.2,OK
+tweetnacl_ed25519_sign,64,3,49921.7,49921.7,49922.9,49923.6,OK
+tweetnacl_ed25519_sign,256,3,49999.0,49998.5,50086.6,50262.2,OK
+tweetnacl_ed25519_verify,64,3,99784.6,99781.6,99782.8,99784.6,OK
+tweetnacl_ed25519_verify,256,3,99753.7,99743.2,99748.6,99753.7,OK
+hmac_sha256,64,10,22.2,20.6,20.8,22.2,OK
+hmac_sha256,256,10,30.3,29.7,29.8,30.3,OK

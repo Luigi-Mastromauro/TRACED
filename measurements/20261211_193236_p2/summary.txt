@@ -1,0 +1,59 @@
+run 6b1cb244
+admission: 
+trust per round (outcome +/-), as seen by the first board:
+  13 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  15 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  16 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  17 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  18 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  19 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  20 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  21 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  22 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  24 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  25 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  26 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  27 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  28 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  29 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  30 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  31 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  32 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  33 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  34 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+strong challenge / ECHO / CPU (ms, median; max challenge): HASH 12.7/3.9/8.7; 27.4, SORT 19.2/3.9/15.1; 33.5, MATVEC 7.0/3.9/3.1; 20.5, RANGE 8.2/3.9/4.2; 22.8, SEQUENCE 9.1/3.9/4.9; 23.5
+medium challenge / ECHO / CPU (ms, median; max challenge): HASH 25.3/7.8/17.5; 43.1, SORT 38.1/7.8/30.2; 66.1, MATVEC 14.2/7.8/6.2; 41.9, RANGE 16.4/7.8/8.5; 44.2, SEQUENCE 17.7/7.8/9.9; 38.9
+weak   challenge / ECHO / CPU (ms, median; max challenge): HASH 50.8/21.0/30.9; 109.8, SORT 75.6/19.7/57.3; 120.6, MATVEC 28.1/22.1/8.2; 54.2, RANGE 32.7/20.8/11.9; 98.8, SEQUENCE 35.5/23.5/12.9; 54.8
+verdicts of all judges: {'ok': 1900}
+transfers not measured (broken): 3
+transfers not measured (no end): 1
+transfer medium -> medium: 63, median 94.7 Mbit/s (min 94.5, max 94.9)
+transfer medium -> strong: 63, median 94.7 Mbit/s (min 94.5, max 94.8)
+transfer medium -> weak  : 33, median 9.5 Mbit/s (min 9.4, max 9.5)
+transfer strong -> medium: 65, median 94.8 Mbit/s (min 94.6, max 94.8)
+transfer strong -> strong: 60, median 944.9 Mbit/s (min 808.0, max 946.7)
+transfer strong -> weak  : 32, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> medium: 32, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> strong: 33, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> weak  : 15, median 9.5 Mbit/s (min 9.4, max 9.5)
+capability 13 strong: 0.59 (CPU norm 0.996, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.59, 0.996, 94788), (1.0, 0.991, 94788), (1.0, 0.993, 94788), (1.0, 0.996, 94788)]
+capability 15 strong: 0.59 (CPU norm 0.993, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.59, 0.993, 94788), (1.0, 0.992, 94788), (1.0, 0.993, 94788), (1.0, 0.994, 94788)]
+capability 16 strong: 0.59 (CPU norm 0.997, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.59, 0.997, 94788), (1.0, 0.995, 94788), (1.0, 0.996, 94788)]
+capability 17 strong: 0.59 (CPU norm 0.995, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.59, 0.995, 94788), (1.0, 0.994, 94788)]
+capability 18 strong: 0.59 (CPU norm 0.988, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.59, 0.988, 94788), (0.99, 0.988, 94788)]
+capability 19 strong: 0.59 (CPU norm 0.991, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.59, 0.991, 94788), (0.99, 0.979, 94788), (1.0, 0.991, 94788)]
+capability 20 strong: 0.97 (CPU norm 0.930, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.97, 0.93, 94788), (0.97, 0.933, 94788), (0.97, 0.933, 518982), (0.97, 0.934, 94788)]
+capability 21 strong: 0.59 (CPU norm 0.993, bandwidth 94.8 Mbit/s)  <-- boards DISAGREE [(0.59, 0.993, 94788), (0.99, 0.987, 94788), (0.99, 0.989, 94788)]
+capability 22 medium: 0.33 (CPU norm 0.484, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.33, 0.484, 94691), (0.73, 0.469, 94683), (0.74, 0.475, 94683), (0.74, 0.478, 94700)]
+capability 24 medium: 0.34 (CPU norm 0.495, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.34, 0.495, 94700), (0.73, 0.469, 94700), (0.74, 0.473, 94700), (0.74, 0.484, 94700)]
+capability 25 medium: 0.34 (CPU norm 0.496, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.34, 0.496, 94700), (0.75, 0.496, 94700)]
+capability 26 medium: 0.34 (CPU norm 0.493, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.34, 0.493, 94683), (0.74, 0.49, 94691), (0.75, 0.491, 94683)]
+capability 27 medium: 0.34 (CPU norm 0.497, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.34, 0.497, 94700), (0.75, 0.496, 94691), (0.75, 0.496, 94700), (0.75, 0.497, 94691)]
+capability 28 medium: 0.34 (CPU norm 0.495, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.34, 0.495, 94718), (0.75, 0.493, 94718), (0.75, 0.494, 94700), (0.75, 0.494, 94709)]
+capability 29 medium: 0.34 (CPU norm 0.495, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.34, 0.495, 94718), (0.75, 0.495, 94718)]
+capability 30 medium: 0.34 (CPU norm 0.497, bandwidth 94.7 Mbit/s)  <-- boards DISAGREE [(0.34, 0.497, 94718), (0.75, 0.496, 94718)]
+capability 31 weak  : 0.16 (CPU norm 0.300, bandwidth 9.5 Mbit/s)  <-- boards DISAGREE [(0.16, 0.3, 9470), (0.2, 0.3, 9470), (0.21, 0.32, 9470), (0.22, 0.332, 9470)]
+capability 32 weak  : 0.18 (CPU norm 0.340, bandwidth 9.5 Mbit/s)  <-- boards DISAGREE [(0.18, 0.34, 9469), (0.22, 0.34, 9469)]
+capability 33 weak  : 0.17 (CPU norm 0.322, bandwidth 9.5 Mbit/s)  <-- boards DISAGREE [(0.17, 0.322, 9470), (0.19, 0.28, 9470), (0.19, 0.285, 9470)]
+capability 34 weak  : 0.17 (CPU norm 0.314, bandwidth 9.5 Mbit/s)  <-- boards DISAGREE [(0.17, 0.314, 9469), (0.19, 0.274, 9469), (0.19, 0.286, 9469), (0.19, 0.287, 9469)]
+late JUDGEMENTs 41, unjudged 0, proofs checked 0, tx failures 0, queue drops 0, max own processing 114.2 ms

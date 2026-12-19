@@ -1,0 +1,61 @@
+{
+ "phase": 2,
+ "ptype": "mixed",
+ "attack_seed": 8,
+ "attackers": [
+  {
+   "board": 15,
+   "type": "slander",
+   "cls": "strong"
+  },
+  {
+   "board": 31,
+   "type": "collusion",
+   "partner": 19,
+   "cls": "weak"
+  },
+  {
+   "board": 19,
+   "type": "collusion",
+   "partner": 31,
+   "cls": "strong"
+  },
+  {
+   "board": 17,
+   "type": "onoff4",
+   "cls": "strong"
+  },
+  {
+   "board": 22,
+   "type": "replay",
+   "cls": "medium"
+  },
+  {
+   "board": 32,
+   "type": "delay_limit",
+   "cls": "weak"
+  }
+ ],
+ "class_of": {
+  "13": "strong",
+  "15": "strong",
+  "16": "strong",
+  "17": "strong",
+  "18": "strong",
+  "19": "strong",
+  "20": "strong",
+  "21": "strong",
+  "22": "medium",
+  "24": "medium",
+  "25": "medium",
+  "26": "medium",
+  "27": "medium",
+  "28": "medium",
+  "29": "medium",
+  "30": "medium",
+  "31": "weak",
+  "32": "weak",
+  "33": "weak",
+  "34": "weak"
+ }
+}

@@ -1,0 +1,1 @@
+SUPERSEDED by 20261210_181543_sigtest13-15. The firmware of this run reported a wrong own-key entry when the key blob failed to load (fixed). The results of this run (keys OK, all message tests) are the same as in the valid run.

@@ -1,0 +1,1 @@
+NOT VALID for the admission results: same 12 challenges missing as in 20261211_160021_p1. Tx counters show the Tx ring is not the cause (weak boards never found it full; 0 failures). Kept for the Tx counter figures.

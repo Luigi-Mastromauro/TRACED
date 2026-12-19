@@ -1,0 +1,4 @@
+NOT VALID for the P4-3 report: the boards ran the firmware of 18:29 (before the promotion fix),
+the PC decoder already expected the LOG tail of the next firmware (promoted_wait_us), so the
+work-round lines are mis-decoded. Seen anyway: 16 (hook 13) demoted, 18 coordinator from round 13,
+and the same SYNC row failures of the promoted 18 as in 20261213_183747_p4_attack (fixed next).

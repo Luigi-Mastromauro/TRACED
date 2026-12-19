@@ -1,0 +1,3 @@
+P4-3 attack run 2 (16:13) on the same firmware as 20261213_185250_p4_attack. 16 caught by all three judges
+every round from round 7 (pairs), demoted, 19 coordinator from round 13, applied by 20/20. Left: the
+candidate-list hash of the promoted 19 differed at rounds 14-15 (same first 4): same stale-copy cause, fixed next.

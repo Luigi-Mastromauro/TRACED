@@ -1,0 +1,1 @@
+NOT VALID: PC decoder bug (node entry read as 13 bytes instead of 11), LOG lines not decoded. Firmware run was fine; rerun in 20261211_181245_p2.

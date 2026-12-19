@@ -1,0 +1,1 @@
+NOT VALID: an ANNOUNCE received before the own START was dropped (START reaches the boards a few ms apart): every board closed a different participant list, nobody was admitted. Fixed (ANNOUNCE waits in the queue).

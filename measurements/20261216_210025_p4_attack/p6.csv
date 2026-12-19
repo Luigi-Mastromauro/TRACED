@@ -1,0 +1,2 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,coordinator_rounds,elected_coordinator,victim,victim_cls,attack_from_round,victim_is_attacker,victim_excluded_round,victim_rounds_to_exclusion,results_dropped,demoted_round
+19,slander,strong,270,6,,,30,True,13,strong,6,False,,,270,

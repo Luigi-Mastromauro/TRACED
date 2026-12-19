@@ -1,0 +1,61 @@
+kind,seed,board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,rounds_attacked,tasks_accepted_on_attackers_results,elected_coordinator,rounds_with_attack,attack_rounds,negative_rounds,max_bad_rounds_in_a_row,max_negative_in_a_row,min_trust,max_negative_in_any_10,max_bad_rounds_in_any_10,selfreports,lies_caught
+phase2:under,1,19,under,strong,103,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,1,24,under,medium,93,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,1,25,under,medium,73,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,1,31,under,weak,54,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,2,13,under,strong,105,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,2,22,under,medium,91,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,2,24,under,medium,66,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,2,33,under,weak,33,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,3,17,under,strong,99,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,3,25,under,medium,66,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,3,30,under,medium,66,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,3,34,under,weak,33,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,4,17,under,strong,112,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,4,22,under,medium,100,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,4,27,under,medium,72,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,4,34,under,weak,59,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,5,19,under,strong,99,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,5,28,under,medium,67,6,,,12,0,False,12,6 7 9 12 15 18 21 24 27 30 33 34,12,2,2,0.547,5,2,,
+phase2:under,5,29,under,medium,70,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:under,5,31,under,weak,61,6,,,11,0,False,11,6 7 9 12 15 18 21 24 27 30 33,11,0,2,0.612,5,0,,
+phase2:onoff4,1,19,onoff4,strong,113,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,1,24,onoff4,medium,101,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,1,25,onoff4,medium,80,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,1,31,onoff4,weak,58,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,2,13,onoff4,strong,116,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,2,22,onoff4,medium,100,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,2,24,onoff4,medium,72,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,2,33,onoff4,weak,36,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,3,17,onoff4,strong,108,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,3,25,onoff4,medium,72,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,3,30,onoff4,medium,72,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,3,34,onoff4,weak,36,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,4,17,onoff4,strong,119,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,4,22,onoff4,medium,104,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,4,27,onoff4,medium,81,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,4,34,onoff4,weak,61,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,5,19,onoff4,strong,108,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,5,28,onoff4,medium,72,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,5,29,onoff4,medium,78,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:onoff4,5,31,onoff4,weak,69,6,,,12,0,False,12,6 7 8 9 17 18 19 20 28 29 30 31,12,4,4,0.434,4,4,,
+phase2:liar,1,19,liar,strong,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,1,24,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,1,25,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,1,31,liar,weak,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,2,13,liar,strong,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,2,22,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,2,24,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,2,33,liar,weak,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,3,17,liar,strong,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,3,25,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,3,30,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,3,34,liar,weak,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,4,17,liar,strong,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,4,22,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,4,27,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,4,34,liar,weak,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,5,19,liar,strong,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,5,28,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,5,29,liar,medium,10,8,,,10,,False,,,10,,,0.886,,,10,10
+phase2:liar,5,31,liar,weak,10,8,,,10,,False,,,10,,,0.886,,,10,10

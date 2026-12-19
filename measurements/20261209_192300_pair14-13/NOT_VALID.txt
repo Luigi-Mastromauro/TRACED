@@ -1,0 +1,5 @@
+NOT VALID. Measured before BSP patches 2 and 3 (see firmware/BSP_PATCHES.md):
+the receiver Rx ring got corrupted under bursts, so bandwidth and HB data here are not reliable.
+RTT data in this run are not affected by the bug.
+Runs with board 14 are also affected by duplicated frames towards 10.0.0.14.
+Valid run: 20261209_194726_pair13-15

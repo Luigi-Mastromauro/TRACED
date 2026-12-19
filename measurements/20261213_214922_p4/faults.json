@@ -1,0 +1,50 @@
+[
+ {
+  "board": 24,
+  "action": "stop",
+  "round": 8,
+  "offset_ms": 1000,
+  "spec": "24:stop@8+1000",
+  "t_launch": 1797223835.3583841,
+  "t_end": 1797223843.627956,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 24 core 0 stopped at 1797223843620 ms\n"
+ },
+ {
+  "board": 29,
+  "action": "stop",
+  "round": 9,
+  "offset_ms": 1000,
+  "spec": "29:stop@9+1000",
+  "t_launch": 1797223843.628005,
+  "t_end": 1797223845.3720846,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 29 core 0 stopped at 1797223845364 ms\n"
+ },
+ {
+  "board": 24,
+  "action": "deploy",
+  "round": 10,
+  "offset_ms": 0,
+  "spec": "24:deploy@10",
+  "t_launch": 1797223845.8040624,
+  "t_end": 1797223886.1258953,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 24 programmed (try 1, boot epoch 41)\n\nrejoin sent at 1797223886125 ms"
+ },
+ {
+  "board": 29,
+  "action": "resume",
+  "round": 12,
+  "offset_ms": 0,
+  "spec": "29:resume@12",
+  "t_launch": 1797223886.1260076,
+  "t_end": 1797223905.92038,
+  "rc": 0,
+  "attempts": 3,
+  "out": "board 29 core 0 resumed at 1797223905912 ms\n"
+ }
+]

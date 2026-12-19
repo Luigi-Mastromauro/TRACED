@@ -1,0 +1,1 @@
+Decoded with a newer pc/logrx.py (P2i fields) than the firmware of this run: rounds 1-4 could not be decoded and the round-5 fields after the per-packet checksum counter are wrong. Valid from this run: the cumulative per-packet checksum counter at round 5 (0 bad packets on all 20 boards, verification of BSP patch 8). Raw LOG lines in raw_logs.bin.

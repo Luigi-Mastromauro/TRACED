@@ -1,0 +1,32 @@
+17:36:43 parameters for every run: neg_exclude=4, phase3_audit=1, phase3_pair_challenge=1, slow_factor=2500
+17:36:43 plan: 2 honest + 20 phase-2 runs (5 per type: under, onoff4, liar, replay), seeds from 1, 30 work rounds
+17:40:14 honest seed 1: measurements/20261217_173643_p4, coordinators [13, 15, 18, 17], honest excluded none, attackers none
+17:43:44 honest seed 2: measurements/20261217_174014_p4, coordinators [19, 17, 18, 16], honest excluded none, attackers none
+17:47:15 phase2:under seed 1: measurements/20261217_174344_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'under', 14), (24, 'under', 14), (25, 'under', 14), (31, 'under', 14)]
+17:50:45 phase2:under seed 2: measurements/20261217_174715_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'under', 14), (22, 'under', 14), (24, 'under', 14), (33, 'under', 14)]
+17:54:16 phase2:under seed 3: measurements/20261217_175045_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'under', 14), (25, 'under', 14), (30, 'under', 14), (34, 'under', 14)]
+17:57:46 phase2:under seed 4: measurements/20261217_175416_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'under', 14), (22, 'under', 14), (27, 'under', 14), (34, 'under', 14)]
+18:01:16 phase2:under seed 5: measurements/20261217_175746_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'under', 14), (28, 'under', 14), (29, 'under', 14), (31, 'under', 14)]
+18:04:47 phase2:onoff4 seed 1: measurements/20261217_180117_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'onoff4', 11), (24, 'onoff4', 11), (25, 'onoff4', 11), (31, 'onoff4', 11)]
+18:08:17 phase2:onoff4 seed 2: measurements/20261217_180447_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'onoff4', 11), (22, 'onoff4', 11), (24, 'onoff4', 11), (33, 'onoff4', 11)]
+18:11:48 phase2:onoff4 seed 3: measurements/20261217_180817_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'onoff4', 11), (25, 'onoff4', 11), (30, 'onoff4', 11), (34, 'onoff4', 11)]
+18:15:18 phase2:onoff4 seed 4: measurements/20261217_181148_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'onoff4', 11), (22, 'onoff4', 11), (27, 'onoff4', 11), (34, 'onoff4', 11)]
+18:18:49 phase2:onoff4 seed 5: measurements/20261217_181518_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'onoff4', 11), (28, 'onoff4', 11), (29, 'onoff4', 11), (31, 'onoff4', 11)]
+18:22:19 phase2:liar seed 1: measurements/20261217_181849_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'liar', 19), (24, 'liar', 19), (25, 'liar', 19), (31, 'liar', 19)]
+18:25:50 phase2:liar seed 2: measurements/20261217_182219_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'liar', 19), (22, 'liar', 19), (24, 'liar', 19), (33, 'liar', 19)]
+18:29:20 phase2:liar seed 3: measurements/20261217_182550_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'liar', 19), (25, 'liar', 19), (30, 'liar', 19), (34, 'liar', 19)]
+18:32:51 phase2:liar seed 4: measurements/20261217_182920_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'liar', 19), (22, 'liar', 19), (27, 'liar', 19), (34, 'liar', 19)]
+18:36:21 phase2:liar seed 5: measurements/20261217_183251_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'liar', 19), (28, 'liar', 19), (29, 'liar', 19), (31, 'liar', 19)]
+18:39:51 phase2:replay seed 1: measurements/20261217_183621_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'replay', None), (24, 'replay', None), (25, 'replay', None), (31, 'replay', None)]
+18:43:22 phase2:replay seed 2: measurements/20261217_183952_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'replay', None), (22, 'replay', None), (24, 'replay', None), (33, 'replay', None)]
+18:46:52 phase2:replay seed 3: measurements/20261217_184322_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'replay', None), (25, 'replay', None), (30, 'replay', None), (34, 'replay', None)]
+18:50:23 phase2:replay seed 4: measurements/20261217_184652_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'replay', None), (22, 'replay', None), (27, 'replay', None), (34, 'replay', None)]
+18:53:53 phase2:replay seed 5: measurements/20261217_185023_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'replay', None), (28, 'replay', None), (29, 'replay', None), (31, 'replay', None)]
+18:53:53 SUMMARY
+18:53:53 honest runs 2: honest workers excluded (false positives) 0
+18:53:53 liar: 20 attackers, excluded 20; SELF-REPORTs 80, lies caught 80; min trust 0.887..0.887
+18:53:53 onoff4: 20 attackers, excluded 20; rounds with attack 4..4; negatives in a row max 4..4; bad rounds in a row max 4..4; negatives in any 10 max 4..4; bad rounds in any 10 max 4..4; min trust 0.448..0.448; wrong tasks accepted 0
+18:53:53 replay: 20 attackers, excluded 0; copies sent 11060 (of this run 11060, left from an earlier run 0, dropped by the run check), not sent 0; dropped by round window 2800, duplicate 8260, anti-replay window 0; negative rounds 0; min trust 0.941..0.941
+18:53:53 under: 20 attackers, excluded 20; rounds with attack 4..4; negatives in a row max 2..2; bad rounds in a row max 0..0; negatives in any 10 max 4..4; bad rounds in any 10 max 0..0; min trust 0.621..0.621; wrong tasks accepted 0
+18:53:53 phase runs: honest workers excluded 0 (by an attacking coordinator, on-off or slanderer, 0, otherwise 0)
+18:53:53 saved in /home/lmastrom/TRACED_PLUS/measurements/20261217_173643_p6_phase2

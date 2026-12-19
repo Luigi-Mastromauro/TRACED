@@ -1,0 +1,10 @@
+kind,seed,folder,board,copies_sent,copies_from_earlier_run,copies_of_this_run,dropped_round,dropped_duplicate,dropped_replay,this_run_minus_dropped
+phase2:mixed,1,measurements/20261215_213328_p4_attack,29,640,43,597,155,443,0,-1
+phase2:mixed,2,measurements/20261215_213659_p4_attack,33,354,38,316,80,236,0,0
+phase2:mixed,3,measurements/20261215_214029_p4_attack,28,553,0,553,140,413,0,0
+phase2:mixed,4,measurements/20261215_214400_p4_attack,27,660,66,594,154,441,0,-1
+phase2:mixed,5,measurements/20261215_214730_p4_attack,31,379,0,379,101,278,0,0
+phase2:mixed,6,measurements/20261215_215101_p4_attack,24,660,64,596,154,441,0,1
+phase2:mixed,8,measurements/20261215_215802_p4_attack,22,618,65,553,140,413,0,0
+phase2:mixed,9,measurements/20261215_220132_p4_attack,31,354,38,316,80,236,0,0
+phase2:mixed,10,measurements/20261215_220502_p4_attack,32,316,0,316,80,236,0,0

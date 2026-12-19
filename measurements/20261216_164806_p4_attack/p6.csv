@@ -1,0 +1,5 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,rounds_attacked,tasks_accepted_on_attackers_results,elected_coordinator,selfreports,lies_caught,negative_rounds,min_trust
+17,liar,strong,4,8,17,18,10,,False,4,4,4,0.887
+22,liar,medium,4,8,17,18,10,,False,4,4,4,0.887
+27,liar,medium,4,8,17,16,10,,False,4,4,4,0.887
+34,liar,weak,4,8,17,16,10,,False,4,4,4,0.887

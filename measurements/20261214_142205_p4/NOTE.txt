@@ -1,0 +1,1 @@
+P5k test: 9 SYNC failed at round 17 (rows of round 16: the 7 stopped boards declared FAILED, trust - 0.5 -> 0, and excluded in the same round; the row said only 'excluded', the other coordinators did not apply the penalty). Fixed (bit 7 of the row status = FAILED in this round). Superseded by 20261214_144133_p4.

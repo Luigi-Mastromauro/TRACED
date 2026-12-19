@@ -1,0 +1,5 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,rounds_attacked,tasks_accepted_on_attackers_results,elected_coordinator,honest_baseline_round,honest_baseline_duplicate,honest_baseline_replay,copies_from_earlier_run,copies_of_this_run,copies_sent,copies_not_sent,dropped_round,dropped_duplicate,dropped_replay,negative_rounds,min_trust
+17,replay,strong,790,6,,,30,,False,0.0,9.0,0.0,0,790,790,0,200,590,0,0,0.941
+25,replay,medium,553,6,,,30,,False,0.0,9.0,0.0,0,553,553,0,140,413,0,0,0.941
+30,replay,medium,553,6,,,30,,False,0.0,9.0,0.0,0,553,553,0,140,413,0,0,0.941
+34,replay,weak,316,6,,,30,,False,0.0,9.0,0.0,0,316,316,0,80,236,0,0,0.941

@@ -1,0 +1,3 @@
+board,status,n_pub,own_id,pk_matches_pc,board_signature_valid_on_pc
+13,OK,22,13,True,True
+15,OK,22,15,True,True

@@ -1,0 +1,439 @@
+{
+ "_doc": "TRACED+ parameters (decision 8e): every value the boards use comes from here, sent in PARAMS. Natural units; fractions are sent x1000 (pc/params.py). Spec sec. 16 is missing from the PDF: this list is rebuilt from the whole spec; 'src' = where the value comes from.",
+ "run": {
+  "data_seed": 20261210,
+  "log_port": 41001,
+  "pc_ip": "10.0.0.254",
+  "pc_mac": "a0:36:9f:85:27:b8"
+ },
+ "params": {
+  "round_ms": {
+   "v": 5000,
+   "src": "spec 10 (paper)"
+  },
+  "slot_ms": {
+   "v": 200,
+   "src": "decision 7h"
+  },
+  "timeout_ms": {
+   "v": 500,
+   "src": "decision 7b (paper)"
+  },
+  "hb_ms": {
+   "v": 1000,
+   "src": "decision 7c"
+  },
+  "hb_tolerance_ms": {
+   "v": 250,
+   "src": "decision 7c"
+  },
+  "hb_missed_fail": {
+   "v": 3,
+   "src": "spec 12.1"
+  },
+  "check_every_hb": {
+   "v": 5,
+   "src": "decision 7d"
+  },
+  "admission_ms": {
+   "v": 15000,
+   "src": "decision 7e"
+  },
+  "max_round_jump": {
+   "v": 3,
+   "src": "decision 8h"
+  },
+  "max_round_behind": {
+   "v": 1,
+   "src": "point 8 implementation"
+  },
+  "control_copies": {
+   "v": 2,
+   "src": "decision 8k"
+  },
+  "boot_rounds": {
+   "v": 5,
+   "src": "spec 9"
+  },
+  "n_coordinators": {
+   "v": 4,
+   "src": "spec 13.1"
+  },
+  "adm_challengers": {
+   "v": 10,
+   "src": "spec 9.2"
+  },
+  "adm_pass_valid": {
+   "v": 8,
+   "src": "spec 9.2 (8 of 10)"
+  },
+  "tasks_strong": {
+   "v": 8,
+   "src": "spec 10.1"
+  },
+  "tasks_medium": {
+   "v": 5,
+   "src": "spec 10.1"
+  },
+  "tasks_weak": {
+   "v": 2,
+   "src": "spec 10.1"
+  },
+  "hidden_challenges": {
+   "v": 1,
+   "src": "spec 10.1"
+  },
+  "redundancy": {
+   "v": 2,
+   "src": "spec 11.1"
+  },
+  "max_data_age_rounds": {
+   "v": 2,
+   "src": "spec 10.1 step 9"
+  },
+  "size_hash": {
+   "v": 131072,
+   "src": "decision 7a"
+  },
+  "size_sort": {
+   "v": 16384,
+   "src": "decision 7a"
+  },
+  "size_matvec": {
+   "v": 250,
+   "src": "decision 7a"
+  },
+  "size_range": {
+   "v": 65536,
+   "src": "decision 7a"
+  },
+  "size_sequence": {
+   "v": 10000,
+   "src": "decision 7a"
+  },
+  "cap_cpu_ref_bytes": {
+   "v": 65536,
+   "src": "decision 7f"
+  },
+  "cap_transfer_bytes": {
+   "v": 65536,
+   "src": "decision 7f"
+  },
+  "cap_weight_cpu": {
+   "v": 0.5,
+   "src": "spec 7"
+  },
+  "cap_round_decimals": {
+   "v": 2,
+   "src": "decision 7i"
+  },
+  "alpha": {
+   "v": 0.3,
+   "src": "spec 12.1"
+  },
+  "reward_first": {
+   "v": 0.1,
+   "src": "spec 12.1"
+  },
+  "reward_step": {
+   "v": 0.01,
+   "src": "spec 12.1"
+  },
+  "reward_max": {
+   "v": 0.2,
+   "src": "spec 12.1"
+  },
+  "penalty": {
+   "v": 0.2,
+   "src": "spec 12.1"
+  },
+  "trust_init": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "candidate_trust": {
+   "v": 0.75,
+   "src": "spec 9.4"
+  },
+  "candidate_capability": {
+   "v": 0.7,
+   "src": "spec 9.4 revised by decision P2f-2 (author, C): strong and medium boards are coordinator candidates, strong first by the ordering (capability, trust, ID), medium only as fallback; 0.70 leaves 0.05 below the measured medium 0.75 (runs 20261213_133417_p2, 20261213_133521_p2_attack)"
+  },
+  "promotion_trust": {
+   "v": 0.9,
+   "src": "spec 12.1"
+  },
+  "promotion_rounds": {
+   "v": 2,
+   "src": "spec 12.1"
+  },
+  "demotion_trust": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "bad_round_b": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "bad_rounds_exclude": {
+   "v": 5,
+   "src": "spec 12.1 (in a row)"
+  },
+  "hb_fail_penalty": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "refusal_fraction": {
+   "v": 0.2,
+   "src": "spec 10.4"
+  },
+  "refusal_window_rounds": {
+   "v": 10,
+   "src": "spec 10.4"
+  },
+  "phase3_window": {
+   "v": 0,
+   "src": "spec 15.3 (0 = off; on = 5 bad rounds in the last 10)"
+  },
+  "phase3_window_n": {
+   "v": 10,
+   "src": "spec 15.3"
+  },
+  "phase3_audit": {
+   "v": 0,
+   "src": "spec 15.3 (0 = off)"
+  },
+  "phase3_pair_challenge": {
+   "v": 0,
+   "src": "spec 15.3 (0 = off)"
+  },
+  "penalty_per_negative": {
+   "v": 0,
+   "src": "spec 12.2 alternative (0 = one penalty per round)"
+  },
+  "announce_ms": {
+   "v": 3000,
+   "src": "decision P1c"
+  },
+  "adm_slot_ms": {
+   "v": 1000,
+   "src": "decision P1a"
+  },
+  "adm_guard_ms": {
+   "v": 100,
+   "src": "decision P1a rule 2: at the start of a slot only the own challenge is processed"
+  },
+  "adm_judge_deadline_ms": {
+   "v": 13000,
+   "src": "decision P1a: JUDGEMENT sent at the latest this long after the first admission slot"
+  },
+  "echo_bytes": {
+   "v": 1024,
+   "src": "decision P1b"
+  },
+  "ts_rate_tolerance": {
+   "v": 0.001,
+   "src": "decision P1b"
+  },
+  "selfreport_tolerance": {
+   "v": 0.5,
+   "src": "decision P1b"
+  },
+  "selfreport_ref_hz": {
+   "v": 166666671,
+   "src": "run 20261210_184814_chaltest13-36_weak (clock of the reference times)"
+  },
+  "ref_us_hash": {
+   "v": 50000,
+   "src": "run 20261210_184814_chaltest13-36_weak, median send->answer"
+  },
+  "ref_us_sequence": {
+   "v": 35400,
+   "src": "same run"
+  },
+  "ref_us_range": {
+   "v": 32400,
+   "src": "same run"
+  },
+  "ref_us_matvec": {
+   "v": 27900,
+   "src": "same run"
+  },
+  "p2_echo_bytes": {
+   "v": 32,
+   "src": "decision P2b: ECHO before each compute challenge, same size as a compute result (32 B), so the two answers cost the same on the wire"
+  },
+  "xfer_pkt_bytes": {
+   "v": 1400,
+   "src": "decision 7f (64 KB = 47 packets of 1400 B)"
+  },
+  "xfer_turns": {
+   "v": 4,
+   "src": "decision P2c"
+  },
+  "xfer_turn_ms": {
+   "v": 300,
+   "src": "decision P2c"
+  },
+  "p2_outcome_ms": {
+   "v": 2000,
+   "src": "decisions P2a/P2i/P2 deadline: deadline to collect the JUDGEMENTs of round r, ms after the start of round r+1 (collection closes earlier when all have arrived); proofs are checked after it, then the outcome. Author chose 2000 = about 2x the worst measured last JUDGEMENT (966 ms under attack; honest 535-597 ms; runs 20261212_154739_p2 .. 20261212_161607_p2_attack); the factor 2 is a chosen margin, not a measurement"
+  },
+  "ref_cpu_us_hash": {
+   "v": 34264,
+   "src": "decision P2e: run 20261210_183204_gen_weak36, weak, generation + compute, HASH 131072"
+  },
+  "ref_cpu_us_sort": {
+   "v": 59039,
+   "src": "same run, SORT 16384"
+  },
+  "ref_cpu_us_matvec": {
+   "v": 12241,
+   "src": "same run, MATVEC 250"
+  },
+  "ref_cpu_us_range": {
+   "v": 16791,
+   "src": "same run, RANGE 65536"
+  },
+  "ref_cpu_us_sequence": {
+   "v": 19668,
+   "src": "same run, SEQUENCE 10000"
+  },
+  "p2_echo_wait_ms": {
+   "v": 100,
+   "src": "decision P2f-1 implementation: the judge sends the compute challenge when the ECHO answer arrives, or after this wait if it does not (that sample then has no network time)"
+  },
+  "xfer_parts": {
+   "v": 3,
+   "src": "decision P2h: each transfer turn is split into this many parts; a board sends only in its own part, chosen so that it never sends while it receives (3 parts: some send rings have odd length)"
+  },
+  "cap_strong_min": {
+   "v": 0.875,
+   "src": "decision P2f-2 (author): strong if capability >= 0.875, midway between measured strong 1.00 and medium 0.75; used by P3b (non-elected strong boards one per cluster) and the 8/5/2 tasks"
+  },
+  "cap_medium_min": {
+   "v": 0.46,
+   "src": "decision P2f-2 (author): medium if capability >= 0.46, midway between measured medium 0.75 and weak 0.17; weak below (8/5/2 tasks)"
+  },
+  "op_rounds": {
+   "v": 30,
+   "src": "test length: work rounds after the election (rounds 6..15), then the boards stop; not a protocol value (block P4 runs)"
+  },
+  "peer_challenge_ms": {
+   "v": 2000,
+   "src": "decision P4-3a: PEER_CHALLENGE sent this many ms after the start of a work round (work over: assignment <= 85 ms, answers within ~220 ms measured; worker CHECK at 3 s)"
+  },
+  "sync_deadline_ms": {
+   "v": 2000,
+   "src": "decision P4-3c: SYNCs of round r are checked this many ms after the start of round r+1; a SYNC not arrived by then is missing (negative). Chosen, not measured"
+  },
+  "candidate_clean_rounds": {
+   "v": 10,
+   "src": "decision P4-3d: a promotion candidate has had no negative outcome in the last this many rounds (measured: the liar 27 kept trust > 0.9 after being caught)"
+  },
+  "draw_seed": {
+   "v": 1,
+   "src": "decisions P5a / P5a-2 (author): seed of the public draw, ticket = SHA-256('DRAW' | draw_seed u32 | ID u16), lowest first among boards of the same class and trust; set by run_p2.py for every run (random, or --draw-seed N to repeat a run); not a protocol constant"
+  },
+  "role_hooks": {
+   "v": 0,
+   "src": "decision P5a (author): test hooks by role, byte k-1 = hook of the coordinator of cluster k elected at round 5 (run_p2.py --attack C<k>:<hook>); 0 = none; not a protocol value"
+  },
+  "el_max_tries": {
+   "v": 8,
+   "src": "decision P5k + dev choice 7 confirmed by the author 2026-12-14: at most this many repeated elections (each = 1 more all-against-all round, 2 rounds); 8 is a margin over the 5 measured with 10 of 20 boards stopped (run 20261214_144133_p4), not a measurement"
+  },
+  "late_cpu_tol": {
+   "v": 0.05,
+   "src": "author 2026-12-14 (A): a coordinator refuses a late board's admission if the CPU_norm sent by the answering coordinator differs from its own measure by more than 0.05; measured difference between honest coordinators 0.000 in 9 of 9 comparisons (medium board 35, runs 20261214_153719_p4, 154001_p4, 154243_p4); 0.05 blocks any lie that changes the class (medium -> strong needs ~+0.19 of CPU) with margin for classes not measured; to review in P6"
+  }
+ },
+ "classes": {
+  "strong": {
+   "cpu_div": 2,
+   "eth": 1000,
+   "src": "decision 5c"
+  },
+  "medium": {
+   "cpu_div": 4,
+   "eth": 100,
+   "src": "decision 5c"
+  },
+  "weak": {
+   "cpu_div": 8,
+   "eth": 10,
+   "src": "decision 5c"
+  }
+ },
+ "boards": {
+  "_doc": "development assignment, fixed (decisions 8f, 8f-conf, 1b-rev2)",
+  "protocol": [
+   13,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "late_join": [
+   35
+  ],
+  "spare": [
+   36
+  ],
+  "class_of": {
+   "strong": [
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "medium": [
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "weak": [
+    31,
+    32,
+    33,
+    34
+   ],
+   "late_join_class": {
+    "35": "medium"
+   }
+  },
+  "attack_of": {},
+  "role_hooks": {}
+ },
+ "open": {
+  "_doc": "parameters the spec leaves to decide: not sent until decided (no invented values)",
+  "single_worker_sample_rate": "spec 11.4",
+  "node_states": "spec 8 (3 states proposed)",
+  "failure_method": "spec 14.6",
+  "attacker_details": "spec 15.4"
+ }
+}

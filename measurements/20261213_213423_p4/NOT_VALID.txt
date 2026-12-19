@@ -1,0 +1,1 @@
+Run of the P5 step-3 firmware decoded with a PC decoder that did not know LOG ext ver 7 (160 worker lines rejected, report aborted). The raw LOG decodes fully with the fixed decoder (340/340). Superseded by the next run.

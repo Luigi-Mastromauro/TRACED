@@ -1,0 +1,1 @@
+Run did not start: board 20 not answering before PARAMS (boards 20, 29, 30 found running without our firmware, NWCTRL 0 = powered off and on at an unknown moment). Not a measurement.

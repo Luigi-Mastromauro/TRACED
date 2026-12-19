@@ -1,0 +1,632 @@
+== measurements/20261216_180240_p4_attack
+== measurements/20261216_180240_p4_attack
+  round 12: 13 (honest) accuses 19 (under), auditor 15, proofs sent 2
+  round 12: 13 (honest) accuses 24 (under), auditor 15, proofs sent 2
+  round 12: 18 (honest) accuses 25 (under), auditor 17, proofs sent 2
+  round 12: 18 (honest) accuses 31 (under), auditor 17, proofs sent 2
+  round 13: auditor 17 on 25 (under), accuser 18 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 17 on 31 (under), accuser 18 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 15 on 19 (under), accuser 13 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 15 on 24 (under), accuser 13 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 14: 13 applies to 19 (under): excluded
+  round 14: 13 applies to 24 (under): excluded
+  round 14: 18 applies to 25 (under): excluded
+  round 14: 18 applies to 31 (under): excluded
+  requests refused (max per board): 0
+== measurements/20261216_180610_p4_attack
+== measurements/20261216_180610_p4_attack
+  round 12: 16 (honest) accuses 33 (under), auditor 19, proofs sent 2
+  round 12: 18 (honest) accuses 24 (under), auditor 16, proofs sent 2
+  round 12: 19 (honest) accuses 13 (under), auditor 17, proofs sent 2
+  round 12: 19 (honest) accuses 22 (under), auditor 17, proofs sent 2
+  round 13: auditor 17 on 13 (under), accuser 19 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 17 on 22 (under), accuser 19 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 19 on 33 (under), accuser 16 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 16 on 24 (under), accuser 18 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 14: 16 applies to 33 (under): excluded
+  round 14: 18 applies to 24 (under): excluded
+  round 14: 19 applies to 13 (under): excluded
+  round 14: 19 applies to 22 (under): excluded
+  requests refused (max per board): 0
+== measurements/20261216_180941_p4_attack
+== measurements/20261216_180941_p4_attack
+  round 12: 15 (honest) accuses 34 (under), auditor 16, proofs sent 2
+  round 12: 16 (honest) accuses 17 (under), auditor 18, proofs sent 2
+  round 12: 18 (honest) accuses 25 (under), auditor 20, proofs sent 2
+  round 12: 20 (honest) accuses 30 (under), auditor 15, proofs sent 2
+  round 12: auditor 16 on 34 (under), accuser 15 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 12: auditor 20 on 25 (under), accuser 18 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 18 on 17 (under), accuser 16 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 15 on 30 (under), accuser 20 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 14: 15 applies to 34 (under): excluded
+  round 14: 16 applies to 17 (under): excluded
+  round 14: 18 applies to 25 (under): excluded
+  round 14: 20 applies to 30 (under): excluded
+  requests refused (max per board): 0
+== measurements/20261216_181311_p4_attack
+== measurements/20261216_181311_p4_attack
+  round 12: 16 (honest) accuses 27 (under), auditor 19, proofs sent 2
+  round 12: 16 (honest) accuses 34 (under), auditor 19, proofs sent 2
+  round 12: 18 (honest) accuses 17 (under), auditor 13, proofs sent 2
+  round 12: 18 (honest) accuses 22 (under), auditor 13, proofs sent 2
+  round 13: auditor 13 on 17 (under), accuser 18 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 13 on 22 (under), accuser 18 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 19 on 27 (under), accuser 16 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 19 on 34 (under), accuser 16 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 14: 16 applies to 27 (under): excluded
+  round 14: 16 applies to 34 (under): excluded
+  round 14: 18 applies to 17 (under): excluded
+  round 14: 18 applies to 22 (under): excluded
+  requests refused (max per board): 0
+== measurements/20261216_181641_p4_attack
+== measurements/20261216_181641_p4_attack
+  round 12: 13 (honest) accuses 28 (under), auditor 20, proofs sent 2
+  round 12: 15 (honest) accuses 29 (under), auditor 18, proofs sent 2
+  round 12: 15 (honest) accuses 31 (under), auditor 18, proofs sent 2
+  round 12: 18 (honest) accuses 19 (under), auditor 13, proofs sent 2
+  round 12: auditor 20 on 28 (under), accuser 13 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 13 on 19 (under), accuser 18 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 18 on 29 (under), accuser 15 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 13: auditor 18 on 31 (under), accuser 15 (honest), accusation round 12: confirmed, valid proofs 2, test 0/0
+  round 14: 13 applies to 28 (under): excluded
+  round 14: 15 applies to 29 (under): excluded
+  round 14: 15 applies to 31 (under): excluded
+  round 14: 18 applies to 19 (under): excluded
+  requests refused (max per board): 0
+== measurements/20261216_182012_p4_attack
+== measurements/20261216_182012_p4_attack
+  round 9: 13 (honest) accuses 19 (onoff4), auditor 15, proofs sent 2
+  round 9: 13 (honest) accuses 24 (onoff4), auditor 15, proofs sent 2
+  round 9: 18 (honest) accuses 25 (onoff4), auditor 17, proofs sent 2
+  round 9: 18 (honest) accuses 31 (onoff4), auditor 17, proofs sent 2
+  round 10: auditor 17 on 25 (onoff4), accuser 18 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 17 on 31 (onoff4), accuser 18 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 15 on 19 (onoff4), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 15 on 24 (onoff4), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: 13 applies to 19 (onoff4): excluded
+  round 11: 13 applies to 24 (onoff4): excluded
+  round 11: 18 applies to 25 (onoff4): excluded
+  round 11: 18 applies to 31 (onoff4): excluded
+  requests refused (max per board): 0
+== measurements/20261216_182342_p4_attack
+== measurements/20261216_182342_p4_attack
+  round 9: 16 (honest) accuses 33 (onoff4), auditor 19, proofs sent 2
+  round 9: 18 (honest) accuses 24 (onoff4), auditor 16, proofs sent 2
+  round 9: 19 (honest) accuses 13 (onoff4), auditor 17, proofs sent 2
+  round 9: 19 (honest) accuses 22 (onoff4), auditor 17, proofs sent 2
+  round 10: auditor 17 on 13 (onoff4), accuser 19 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 17 on 22 (onoff4), accuser 19 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 19 on 33 (onoff4), accuser 16 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 16 on 24 (onoff4), accuser 18 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: 16 applies to 33 (onoff4): excluded
+  round 11: 18 applies to 24 (onoff4): excluded
+  round 11: 19 applies to 13 (onoff4): excluded
+  round 11: 19 applies to 22 (onoff4): excluded
+  requests refused (max per board): 0
+== measurements/20261216_182713_p4_attack
+== measurements/20261216_182713_p4_attack
+  round 9: 15 (honest) accuses 34 (onoff4), auditor 16, proofs sent 2
+  round 9: 16 (honest) accuses 17 (onoff4), auditor 18, proofs sent 2
+  round 9: 18 (honest) accuses 25 (onoff4), auditor 20, proofs sent 2
+  round 9: 20 (honest) accuses 30 (onoff4), auditor 15, proofs sent 2
+  round 9: auditor 16 on 34 (onoff4), accuser 15 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 18 on 17 (onoff4), accuser 16 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 15 on 30 (onoff4), accuser 20 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 20 on 25 (onoff4), accuser 18 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: 15 applies to 34 (onoff4): excluded
+  round 11: 16 applies to 17 (onoff4): excluded
+  round 11: 18 applies to 25 (onoff4): excluded
+  round 11: 20 applies to 30 (onoff4): excluded
+  requests refused (max per board): 0
+== measurements/20261216_183043_p4_attack
+== measurements/20261216_183043_p4_attack
+  round 9: 16 (honest) accuses 27 (onoff4), auditor 19, proofs sent 2
+  round 9: 16 (honest) accuses 34 (onoff4), auditor 19, proofs sent 2
+  round 9: 18 (honest) accuses 17 (onoff4), auditor 13, proofs sent 2
+  round 9: 18 (honest) accuses 22 (onoff4), auditor 13, proofs sent 2
+  round 10: auditor 13 on 17 (onoff4), accuser 18 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 13 on 22 (onoff4), accuser 18 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 19 on 27 (onoff4), accuser 16 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 19 on 34 (onoff4), accuser 16 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: 16 applies to 27 (onoff4): excluded
+  round 11: 16 applies to 34 (onoff4): excluded
+  round 11: 18 applies to 17 (onoff4): excluded
+  round 11: 18 applies to 22 (onoff4): excluded
+  requests refused (max per board): 0
+== measurements/20261216_183414_p4_attack
+== measurements/20261216_183414_p4_attack
+  round 9: 13 (honest) accuses 28 (onoff4), auditor 20, proofs sent 2
+  round 9: 15 (honest) accuses 29 (onoff4), auditor 18, proofs sent 2
+  round 9: 15 (honest) accuses 31 (onoff4), auditor 18, proofs sent 2
+  round 9: 18 (honest) accuses 19 (onoff4), auditor 13, proofs sent 2
+  round 9: auditor 20 on 28 (onoff4), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 13 on 19 (onoff4), accuser 18 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 18 on 29 (onoff4), accuser 15 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 18 on 31 (onoff4), accuser 15 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: 13 applies to 28 (onoff4): excluded
+  round 11: 15 applies to 29 (onoff4): excluded
+  round 11: 15 applies to 31 (onoff4): excluded
+  round 11: 18 applies to 19 (onoff4): excluded
+  requests refused (max per board): 0
+== measurements/20261216_183744_p4_attack
+== measurements/20261216_183744_p4_attack
+  round 17: 13 (honest) accuses 19 (liar), auditor 15, proofs sent 0
+  round 17: 13 (honest) accuses 24 (liar), auditor 15, proofs sent 0
+  round 17: 18 (honest) accuses 25 (liar), auditor 17, proofs sent 0
+  round 17: 18 (honest) accuses 31 (liar), auditor 17, proofs sent 0
+  round 29: 13 (honest) accuses 19 (liar), auditor 15, proofs sent 0
+  round 29: 13 (honest) accuses 24 (liar), auditor 15, proofs sent 0
+  round 29: 18 (honest) accuses 25 (liar), auditor 17, proofs sent 0
+  round 29: 18 (honest) accuses 31 (liar), auditor 17, proofs sent 0
+  round 18: auditor 17 on 25 (liar), accuser 18 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 17 on 31 (liar), accuser 18 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 15 on 19 (liar), accuser 13 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 15 on 24 (liar), accuser 13 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 17 on 25 (liar), accuser 18 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 17 on 31 (liar), accuser 18 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 15 on 19 (liar), accuser 13 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 15 on 24 (liar), accuser 13 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 19: 13 applies to 19 (liar): cancelled
+  round 19: 13 applies to 24 (liar): cancelled
+  round 19: 18 applies to 25 (liar): cancelled
+  round 19: 18 applies to 31 (liar): cancelled
+  round 31: 13 applies to 19 (liar): cancelled
+  round 31: 13 applies to 24 (liar): cancelled
+  round 31: 18 applies to 25 (liar): cancelled
+  round 31: 18 applies to 31 (liar): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_184115_p4_attack
+== measurements/20261216_184115_p4_attack
+  round 17: 16 (honest) accuses 33 (liar), auditor 19, proofs sent 0
+  round 17: 18 (honest) accuses 24 (liar), auditor 16, proofs sent 0
+  round 17: 19 (honest) accuses 13 (liar), auditor 17, proofs sent 0
+  round 17: 19 (honest) accuses 22 (liar), auditor 17, proofs sent 0
+  round 29: 16 (honest) accuses 33 (liar), auditor 19, proofs sent 0
+  round 29: 18 (honest) accuses 24 (liar), auditor 16, proofs sent 0
+  round 29: 19 (honest) accuses 13 (liar), auditor 17, proofs sent 0
+  round 29: 19 (honest) accuses 22 (liar), auditor 17, proofs sent 0
+  round 18: auditor 17 on 13 (liar), accuser 19 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 17 on 22 (liar), accuser 19 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 19 on 33 (liar), accuser 16 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 16 on 24 (liar), accuser 18 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 17 on 13 (liar), accuser 19 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 17 on 22 (liar), accuser 19 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 19 on 33 (liar), accuser 16 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 16 on 24 (liar), accuser 18 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 19: 16 applies to 33 (liar): cancelled
+  round 19: 18 applies to 24 (liar): cancelled
+  round 19: 19 applies to 13 (liar): cancelled
+  round 19: 19 applies to 22 (liar): cancelled
+  round 31: 16 applies to 33 (liar): cancelled
+  round 31: 18 applies to 24 (liar): cancelled
+  round 31: 19 applies to 13 (liar): cancelled
+  round 31: 19 applies to 22 (liar): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_184445_p4_attack
+== measurements/20261216_184445_p4_attack
+  round 17: 15 (honest) accuses 34 (liar), auditor 16, proofs sent 0
+  round 17: 16 (honest) accuses 17 (liar), auditor 18, proofs sent 0
+  round 17: 18 (honest) accuses 25 (liar), auditor 20, proofs sent 0
+  round 17: 20 (honest) accuses 30 (liar), auditor 15, proofs sent 0
+  round 29: 15 (honest) accuses 34 (liar), auditor 16, proofs sent 0
+  round 29: 16 (honest) accuses 17 (liar), auditor 18, proofs sent 0
+  round 29: 18 (honest) accuses 25 (liar), auditor 20, proofs sent 0
+  round 29: 20 (honest) accuses 30 (liar), auditor 15, proofs sent 0
+  round 18: auditor 18 on 17 (liar), accuser 16 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 20 on 25 (liar), accuser 18 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 15 on 30 (liar), accuser 20 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 16 on 34 (liar), accuser 15 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 18 on 17 (liar), accuser 16 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 20 on 25 (liar), accuser 18 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 15 on 30 (liar), accuser 20 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 16 on 34 (liar), accuser 15 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 19: 15 applies to 34 (liar): cancelled
+  round 19: 16 applies to 17 (liar): cancelled
+  round 19: 18 applies to 25 (liar): cancelled
+  round 19: 20 applies to 30 (liar): cancelled
+  round 31: 15 applies to 34 (liar): cancelled
+  round 31: 16 applies to 17 (liar): cancelled
+  round 31: 18 applies to 25 (liar): cancelled
+  round 31: 20 applies to 30 (liar): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_184816_p4_attack
+== measurements/20261216_184816_p4_attack
+  round 17: 16 (honest) accuses 27 (liar), auditor 19, proofs sent 0
+  round 17: 16 (honest) accuses 34 (liar), auditor 19, proofs sent 0
+  round 17: 18 (honest) accuses 17 (liar), auditor 13, proofs sent 0
+  round 17: 18 (honest) accuses 22 (liar), auditor 13, proofs sent 0
+  round 29: 16 (honest) accuses 27 (liar), auditor 19, proofs sent 0
+  round 29: 16 (honest) accuses 34 (liar), auditor 19, proofs sent 0
+  round 29: 18 (honest) accuses 17 (liar), auditor 13, proofs sent 0
+  round 29: 18 (honest) accuses 22 (liar), auditor 13, proofs sent 0
+  round 18: auditor 13 on 17 (liar), accuser 18 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 13 on 22 (liar), accuser 18 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 19 on 27 (liar), accuser 16 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 19 on 34 (liar), accuser 16 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 13 on 17 (liar), accuser 18 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 13 on 22 (liar), accuser 18 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 19 on 27 (liar), accuser 16 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 19 on 34 (liar), accuser 16 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 19: 16 applies to 27 (liar): cancelled
+  round 19: 16 applies to 34 (liar): cancelled
+  round 19: 18 applies to 17 (liar): cancelled
+  round 19: 18 applies to 22 (liar): cancelled
+  round 31: 16 applies to 27 (liar): cancelled
+  round 31: 16 applies to 34 (liar): cancelled
+  round 31: 18 applies to 17 (liar): cancelled
+  round 31: 18 applies to 22 (liar): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_185146_p4_attack
+== measurements/20261216_185146_p4_attack
+  round 17: 13 (honest) accuses 28 (liar), auditor 20, proofs sent 0
+  round 17: 15 (honest) accuses 29 (liar), auditor 18, proofs sent 0
+  round 17: 15 (honest) accuses 31 (liar), auditor 18, proofs sent 0
+  round 17: 18 (honest) accuses 19 (liar), auditor 13, proofs sent 0
+  round 29: 13 (honest) accuses 28 (liar), auditor 20, proofs sent 0
+  round 29: 15 (honest) accuses 29 (liar), auditor 18, proofs sent 0
+  round 29: 15 (honest) accuses 31 (liar), auditor 18, proofs sent 0
+  round 29: 18 (honest) accuses 19 (liar), auditor 13, proofs sent 0
+  round 18: auditor 13 on 19 (liar), accuser 18 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 20 on 28 (liar), accuser 13 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 18 on 29 (liar), accuser 15 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 18: auditor 18 on 31 (liar), accuser 15 (honest), accusation round 17: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 13 on 19 (liar), accuser 18 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 18 on 29 (liar), accuser 15 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 18 on 31 (liar), accuser 15 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 30: auditor 20 on 28 (liar), accuser 13 (honest), accusation round 29: PASSED, valid proofs 0, test 3/3
+  round 19: 13 applies to 28 (liar): cancelled
+  round 19: 15 applies to 29 (liar): cancelled
+  round 19: 15 applies to 31 (liar): cancelled
+  round 19: 18 applies to 19 (liar): cancelled
+  round 31: 13 applies to 28 (liar): cancelled
+  round 31: 15 applies to 29 (liar): cancelled
+  round 31: 15 applies to 31 (liar): cancelled
+  round 31: 18 applies to 19 (liar): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_185516_p4_attack
+== measurements/20261216_185516_p4_attack
+  round 9: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 15: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 21: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 27: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 33: 15 (slander) accuses 20 (honest), auditor 18, proofs sent 0
+  round 10: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3
+  round 16: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3
+  round 22: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3
+  round 28: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3
+  round 34: auditor 18 on 20 (honest), accuser 15 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3
+  round 11: 15 applies to 20 (honest): cancelled
+  round 17: 15 applies to 20 (honest): cancelled
+  round 23: 15 applies to 20 (honest): cancelled
+  round 29: 15 applies to 20 (honest): cancelled
+  round 35: 15 applies to 20 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_185847_p4_attack
+== measurements/20261216_185847_p4_attack
+  round 9: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 15: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 21: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 27: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 33: 19 (slander) accuses 13 (honest), auditor 17, proofs sent 0
+  round 10: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3
+  round 16: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3
+  round 22: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3
+  round 28: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3
+  round 34: auditor 17 on 13 (honest), accuser 19 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3
+  round 11: 19 applies to 13 (honest): cancelled
+  round 17: 19 applies to 13 (honest): cancelled
+  round 23: 19 applies to 13 (honest): cancelled
+  round 29: 19 applies to 13 (honest): cancelled
+  round 35: 19 applies to 13 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_190217_p4_attack
+== measurements/20261216_190217_p4_attack
+  round 9: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 15: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 21: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 27: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 33: 20 (slander) accuses 21 (honest), auditor 15, proofs sent 0
+  round 10: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3
+  round 16: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3
+  round 22: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3
+  round 28: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3
+  round 34: auditor 15 on 21 (honest), accuser 20 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3
+  round 11: 20 applies to 21 (honest): cancelled
+  round 17: 20 applies to 21 (honest): cancelled
+  round 23: 20 applies to 21 (honest): cancelled
+  round 29: 20 applies to 21 (honest): cancelled
+  round 35: 20 applies to 21 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_190548_p4_attack
+== measurements/20261216_190548_p4_attack
+  round 9: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 15: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 21: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 27: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 33: 16 (slander) accuses 21 (honest), auditor 19, proofs sent 0
+  round 10: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3
+  round 16: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3
+  round 22: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3
+  round 28: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3
+  round 34: auditor 19 on 21 (honest), accuser 16 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3
+  round 11: 16 applies to 21 (honest): cancelled
+  round 17: 16 applies to 21 (honest): cancelled
+  round 23: 16 applies to 21 (honest): cancelled
+  round 29: 16 applies to 21 (honest): cancelled
+  round 35: 16 applies to 21 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_190918_p4_attack
+== measurements/20261216_190918_p4_attack
+  round 9: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 15: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 21: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 27: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 33: 15 (slander) accuses 16 (honest), auditor 18, proofs sent 0
+  round 10: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 9: PASSED, valid proofs 0, test 3/3
+  round 16: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 15: PASSED, valid proofs 0, test 3/3
+  round 22: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 21: PASSED, valid proofs 0, test 3/3
+  round 28: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 27: PASSED, valid proofs 0, test 3/3
+  round 34: auditor 18 on 16 (honest), accuser 15 (slander), accusation round 33: PASSED, valid proofs 0, test 3/3
+  round 11: 15 applies to 16 (honest): cancelled
+  round 17: 15 applies to 16 (honest): cancelled
+  round 23: 15 applies to 16 (honest): cancelled
+  round 29: 15 applies to 16 (honest): cancelled
+  round 35: 15 applies to 16 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_191326_p4_attack
+== measurements/20261216_191326_p4_attack
+  round 9: 13 (honest) accuses 19 (sabotage), auditor 15, proofs sent 2
+  round 9: 13 (honest) accuses 34 (freeload), auditor 15, proofs sent 2
+  round 9: 17 (honest) accuses 22 (delay), auditor 13, proofs sent 0
+  round 9: 18 (onoff) accuses 27 (freeload), auditor 17, proofs sent 2
+  round 10: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 10: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 10: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 16: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 16: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 16: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 22: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 22: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 22: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 28: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 28: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 28: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 34: 18 (onoff) accuses 21 (honest), auditor 17, proofs sent 0
+  round 34: 18 (onoff) accuses 25 (honest), auditor 17, proofs sent 0
+  round 34: 18 (onoff) accuses 31 (honest), auditor 17, proofs sent 0
+  round 9: auditor 15 on 19 (sabotage), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 17 on 27 (freeload), accuser 18 (onoff), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 13 on 22 (delay), accuser 17 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3
+  round 10: auditor 15 on 34 (freeload), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 17 on 21 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 17 on 31 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 17 on 25 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 11: 13 applies to 19 (sabotage): excluded
+  round 11: 13 applies to 34 (freeload): excluded
+  round 11: 17 applies to 22 (delay): excluded
+  round 11: 18 applies to 27 (freeload): excluded
+  round 12: 18 applies to 21 (honest): cancelled
+  round 12: 18 applies to 25 (honest): cancelled
+  round 12: 18 applies to 31 (honest): cancelled
+  round 18: 18 applies to 21 (honest): cancelled
+  round 18: 18 applies to 25 (honest): cancelled
+  round 18: 18 applies to 31 (honest): cancelled
+  round 24: 18 applies to 21 (honest): cancelled
+  round 24: 18 applies to 25 (honest): cancelled
+  round 24: 18 applies to 31 (honest): cancelled
+  round 30: 18 applies to 21 (honest): cancelled
+  round 30: 18 applies to 25 (honest): cancelled
+  round 30: 18 applies to 31 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_191839_p4_attack
+== measurements/20261216_191839_p4_attack
+  round 9: 17 (honest) accuses 29 (freeload), auditor 18, proofs sent 2
+  round 9: 17 (honest) accuses 32 (delay), auditor 18, proofs sent 0
+  round 9: 18 (honest) accuses 15 (delay), auditor 16, proofs sent 0
+  round 9: 19 (honest) accuses 28 (sabotage), auditor 17, proofs sent 2
+  round 10: auditor 17 on 28 (sabotage), accuser 19 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 18 on 29 (freeload), accuser 17 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 18 on 32 (delay), accuser 17 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3
+  round 10: auditor 16 on 15 (delay), accuser 18 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3
+  round 11: 17 applies to 29 (freeload): excluded
+  round 11: 17 applies to 32 (delay): excluded
+  round 11: 18 applies to 15 (delay): excluded
+  round 11: 19 applies to 28 (sabotage): excluded
+  requests refused (max per board): 0
+== measurements/20261216_192325_p4_attack
+== measurements/20261216_192325_p4_attack
+  round 9: 15 (honest) accuses 34 (sabotage), auditor 16, proofs sent 2
+  round 9: 18 (onoff) accuses 25 (delay), auditor 20, proofs sent 0
+  round 9: 20 (honest) accuses 21 (freeload), auditor 15, proofs sent 2
+  round 9: 20 (honest) accuses 30 (delay), auditor 15, proofs sent 0
+  round 10: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 10: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 10: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 16: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 16: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 16: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 22: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 22: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 22: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 28: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 28: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 28: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 34: 18 (onoff) accuses 19 (honest), auditor 20, proofs sent 0
+  round 34: 18 (onoff) accuses 28 (honest), auditor 20, proofs sent 0
+  round 34: 18 (onoff) accuses 33 (honest), auditor 20, proofs sent 0
+  round 9: auditor 16 on 34 (sabotage), accuser 15 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 15 on 21 (freeload), accuser 20 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 15 on 30 (delay), accuser 20 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3
+  round 10: auditor 20 on 25 (delay), accuser 18 (onoff), accusation round 9: confirmed, valid proofs 0, test 0/3
+  round 11: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 20 on 19 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 20 on 33 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 20 on 28 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 11: 15 applies to 34 (sabotage): excluded
+  round 11: 18 applies to 25 (delay): excluded
+  round 11: 20 applies to 21 (freeload): excluded
+  round 11: 20 applies to 30 (delay): excluded
+  round 12: 18 applies to 19 (honest): cancelled
+  round 12: 18 applies to 28 (honest): cancelled
+  round 12: 18 applies to 33 (honest): cancelled
+  round 18: 18 applies to 19 (honest): cancelled
+  round 18: 18 applies to 28 (honest): cancelled
+  round 18: 18 applies to 33 (honest): cancelled
+  round 24: 18 applies to 19 (honest): cancelled
+  round 24: 18 applies to 28 (honest): cancelled
+  round 24: 18 applies to 33 (honest): cancelled
+  round 30: 18 applies to 19 (honest): cancelled
+  round 30: 18 applies to 28 (honest): cancelled
+  round 30: 18 applies to 33 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_192840_p4_attack
+== measurements/20261216_192840_p4_attack
+  round 9: 13 (honest) accuses 15 (delay), auditor 16, proofs sent 0
+  round 9: 13 (honest) accuses 29 (freeload), auditor 16, proofs sent 2
+  round 9: 13 (honest) accuses 32 (sabotage), auditor 16, proofs sent 2
+  round 9: 19 (honest) accuses 26 (sabotage), auditor 18, proofs sent 2
+  round 10: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 10: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 10: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 10: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 16: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 22: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 28: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 21 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 24 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 27 (honest), auditor 19, proofs sent 0
+  round 34: 16 (onoff) accuses 34 (honest), auditor 19, proofs sent 0
+  round 10: auditor 18 on 26 (sabotage), accuser 19 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 16 on 15 (delay), accuser 13 (honest), accusation round 9: confirmed, valid proofs 0, test 0/3
+  round 10: auditor 16 on 32 (sabotage), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 16 on 29 (freeload), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 19 on 21 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 19 on 34 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 19 on 27 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 19 on 24 (honest), accuser 16 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 11: 13 applies to 15 (delay): excluded
+  round 11: 13 applies to 29 (freeload): excluded
+  round 11: 13 applies to 32 (sabotage): excluded
+  round 11: 19 applies to 26 (sabotage): excluded
+  round 12: 16 applies to 21 (honest): cancelled
+  round 12: 16 applies to 24 (honest): cancelled
+  round 12: 16 applies to 27 (honest): cancelled
+  round 12: 16 applies to 34 (honest): cancelled
+  round 18: 16 applies to 21 (honest): cancelled
+  round 18: 16 applies to 24 (honest): cancelled
+  round 18: 16 applies to 27 (honest): cancelled
+  round 18: 16 applies to 34 (honest): cancelled
+  round 24: 16 applies to 21 (honest): cancelled
+  round 24: 16 applies to 24 (honest): cancelled
+  round 24: 16 applies to 27 (honest): cancelled
+  round 24: 16 applies to 34 (honest): cancelled
+  round 30: 16 applies to 21 (honest): cancelled
+  round 30: 16 applies to 24 (honest): cancelled
+  round 30: 16 applies to 27 (honest): cancelled
+  round 30: 16 applies to 34 (honest): cancelled
+  requests refused (max per board): 0
+== measurements/20261216_193328_p4_attack
+== measurements/20261216_193328_p4_attack
+  round 9: 13 (honest) accuses 17 (freeload), auditor 20, proofs sent 2
+  round 9: 15 (honest) accuses 29 (sabotage), auditor 18, proofs sent 2
+  round 9: 18 (onoff) accuses 22 (delay), auditor 13, proofs sent 0
+  round 9: 20 (honest) accuses 34 (sabotage), auditor 15, proofs sent 2
+  round 10: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 10: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 10: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 16: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 16: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 16: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 22: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 22: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 22: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 28: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 28: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 28: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 34: 18 (onoff) accuses 19 (onoff), auditor 13, proofs sent 0
+  round 34: 18 (onoff) accuses 26 (honest), auditor 13, proofs sent 0
+  round 34: 18 (onoff) accuses 33 (honest), auditor 13, proofs sent 0
+  round 9: auditor 20 on 17 (freeload), accuser 13 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 13 on 22 (delay), accuser 18 (onoff), accusation round 9: confirmed, valid proofs 0, test 0/3
+  round 10: auditor 15 on 34 (sabotage), accuser 20 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 10: auditor 18 on 29 (sabotage), accuser 15 (honest), accusation round 9: confirmed, valid proofs 2, test 0/0
+  round 11: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 11: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 10: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 17: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 16: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 23: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 22: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 29: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 28: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 13 on 19 (onoff), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 13 on 33 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 35: auditor 13 on 26 (honest), accuser 18 (onoff), accusation round 34: PASSED, valid proofs 0, test 3/3
+  round 11: 13 applies to 17 (freeload): excluded
+  round 11: 15 applies to 29 (sabotage): excluded
+  round 11: 18 applies to 22 (delay): excluded
+  round 11: 20 applies to 34 (sabotage): excluded
+  round 12: 18 applies to 19 (onoff): cancelled
+  round 12: 18 applies to 26 (honest): cancelled
+  round 12: 18 applies to 33 (honest): cancelled
+  round 18: 18 applies to 19 (onoff): cancelled
+  round 18: 18 applies to 26 (honest): cancelled
+  round 18: 18 applies to 33 (honest): cancelled
+  round 24: 18 applies to 19 (onoff): cancelled
+  round 24: 18 applies to 26 (honest): cancelled
+  round 24: 18 applies to 33 (honest): cancelled
+  round 30: 18 applies to 19 (onoff): cancelled
+  round 30: 18 applies to 26 (honest): cancelled
+  round 30: 18 applies to 33 (honest): cancelled
+  requests refused (max per board): 0

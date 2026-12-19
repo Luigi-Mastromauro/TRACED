@@ -1,0 +1,14 @@
+[
+ {
+  "board": 17,
+  "action": "stop",
+  "round": 9,
+  "offset_ms": 1000,
+  "spec": "17:stop@9+1000",
+  "t_launch": 1797224808.7600486,
+  "t_end": 1797224809.0862987,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 17 core 0 stopped at 1797224809086 ms\n"
+ }
+]

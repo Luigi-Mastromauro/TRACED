@@ -1,0 +1,4 @@
+interval_ms,sent,received,lost,send_late_min_us,send_late_mean_us,send_late_max_us,arrival_dev_min_us,arrival_dev_median_us,arrival_dev_p99_us,arrival_dev_max_us,drift_ppm_B_vs_A,duration_s
+100,300,1538,-1238,0.00,68.81,3291.38,1555.81,55718.85,4453366.83,5225192.69,-74353.328,29.9
+500,60,59,1,0.00,196.42,3149.29,1009.38,2377.03,53153.33,53153.33,266.959,29.5
+1000,120,120,0,0.00,276.95,6914.55,1365.87,2019.18,100189.25,102921.71,-289.459,119.0

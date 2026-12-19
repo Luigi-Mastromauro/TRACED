@@ -1,0 +1,26 @@
+15:55:30 parameters for every run: neg_exclude=4
+15:55:30 plan: 2 honest + 15 phase-2 runs (5 per type: under, onoff4, liar), seeds from 1, 30 work rounds
+15:59:00 honest seed 1: measurements/20261216_155530_p4, coordinators [13, 15, 18, 17], honest excluded none, attackers none
+16:02:31 honest seed 2: measurements/20261216_155900_p4, coordinators [19, 17, 18, 16], honest excluded none, attackers none
+16:06:01 phase2:under seed 1: measurements/20261216_160231_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'under', 12), (24, 'under', 12), (25, 'under', 12), (31, 'under', 12)]
+16:09:32 phase2:under seed 2: measurements/20261216_160601_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'under', 12), (22, 'under', 12), (24, 'under', 12), (33, 'under', 12)]
+16:13:02 phase2:under seed 3: measurements/20261216_160932_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'under', 12), (25, 'under', 12), (30, 'under', 12), (34, 'under', 12)]
+16:16:33 phase2:under seed 4: measurements/20261216_161302_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'under', 12), (22, 'under', 12), (27, 'under', 12), (34, 'under', 12)]
+16:20:03 phase2:under seed 5: measurements/20261216_161633_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'under', 12), (28, 'under', 12), (29, 'under', 12), (31, 'under', 12)]
+16:23:33 phase2:onoff4 seed 1: measurements/20261216_162003_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'onoff4', 9), (24, 'onoff4', 9), (25, 'onoff4', 9), (31, 'onoff4', 9)]
+16:27:04 phase2:onoff4 seed 2: measurements/20261216_162333_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'onoff4', 9), (22, 'onoff4', 9), (24, 'onoff4', 9), (33, 'onoff4', 9)]
+16:30:34 phase2:onoff4 seed 3: measurements/20261216_162704_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'onoff4', 9), (25, 'onoff4', 9), (30, 'onoff4', 9), (34, 'onoff4', 9)]
+16:34:05 phase2:onoff4 seed 4: measurements/20261216_163034_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'onoff4', 9), (22, 'onoff4', 9), (27, 'onoff4', 9), (34, 'onoff4', 9)]
+16:37:35 phase2:onoff4 seed 5: measurements/20261216_163405_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'onoff4', 9), (28, 'onoff4', 9), (29, 'onoff4', 9), (31, 'onoff4', 9)]
+16:41:06 phase2:liar seed 1: measurements/20261216_163735_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(19, 'liar', 17), (24, 'liar', 17), (25, 'liar', 17), (31, 'liar', 17)]
+16:44:36 phase2:liar seed 2: measurements/20261216_164106_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'liar', 17), (22, 'liar', 17), (24, 'liar', 17), (33, 'liar', 17)]
+16:48:06 phase2:liar seed 3: measurements/20261216_164436_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'liar', 17), (25, 'liar', 17), (30, 'liar', 17), (34, 'liar', 17)]
+16:51:37 phase2:liar seed 4: measurements/20261216_164806_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(17, 'liar', 17), (22, 'liar', 17), (27, 'liar', 17), (34, 'liar', 17)]
+16:55:07 phase2:liar seed 5: measurements/20261216_165137_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(19, 'liar', 17), (28, 'liar', 17), (29, 'liar', 17), (31, 'liar', 17)]
+16:55:07 SUMMARY
+16:55:07 honest runs 2: honest workers excluded (false positives) 0
+16:55:07 liar: 20 attackers, excluded 20; SELF-REPORTs 80, lies caught 80; min trust 0.887..0.887
+16:55:07 onoff4: 20 attackers, excluded 20; rounds with attack 4..4; negatives in a row max 4..4; bad rounds in a row max 2..2; negatives in any 10 max 4..4; bad rounds in any 10 max 2..2; min trust 0.534..0.534; wrong tasks accepted 0
+16:55:07 under: 20 attackers, excluded 20; rounds with attack 4..4; negatives in a row max 2..2; bad rounds in a row max 0..0; negatives in any 10 max 4..4; bad rounds in any 10 max 0..0; min trust 0.626..0.626; wrong tasks accepted 0
+16:55:07 phase runs: honest workers excluded 0 (by an attacking coordinator, on-off or slanderer, 0, otherwise 0)
+16:55:07 saved in /home/lmastrom/TRACED_PLUS/measurements/20261216_155530_p6_phase2

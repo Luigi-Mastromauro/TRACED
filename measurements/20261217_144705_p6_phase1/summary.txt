@@ -1,0 +1,14 @@
+14:47:05 parameters for every run: neg_exclude=4, phase3_audit=1, phase3_pair_challenge=1, slow_factor=2500
+14:47:05 plan: 0 honest + 1 phase-1 runs, seeds from 5, 30 work rounds
+14:47:06 silent before the run: [29] -> deployed again
+14:47:38   board 29 programmed (try 2, boot epoch 86)
+14:53:06 phase1 seed 5: measurements/20261217_144831_p4_attack, coordinators [13, 20, 15, 18], honest excluded none, attackers [(17, 'freeload', 11), (18, 'onoff', None), (19, 'onoff', None), (22, 'delay', 11), (29, 'sabotage', 11), (34, 'sabotage', 11)]
+14:53:06 SUMMARY
+14:53:06 honest runs 0: honest workers excluded (false positives) 0
+14:53:06 delay: 1 draws, excluded 1, rounds attacked until the exclusion [6] (mean 6), tasks accepted on attackers' results 0, elected coordinator 0
+14:53:06 freeload: 1 draws, excluded 1, rounds attacked until the exclusion [6] (mean 6), tasks accepted on attackers' results 0, elected coordinator 0
+14:53:06 on-off: 2 draws; became coordinator {'elected': 1, 'promoted': 0, 'never': 1}; rounds attacking as coordinator [29]; demoted 0 of 1 that attacked
+14:53:06 sabotage: 2 draws, excluded 2, rounds attacked until the exclusion [6, 6] (mean 6), tasks accepted on attackers' results 0, elected coordinator 0
+14:53:06 phase runs: honest workers excluded 0 (by an attacking coordinator, on-off or slanderer, 0, otherwise 0)
+14:53:06 second ID: 1 asks, banned by [19] boards
+14:53:06 saved in /home/lmastrom/TRACED_PLUS/measurements/20261217_144705_p6_phase1

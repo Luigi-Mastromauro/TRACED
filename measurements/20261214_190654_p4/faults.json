@@ -1,0 +1,26 @@
+[
+ {
+  "board": 34,
+  "action": "phyoff",
+  "round": 14,
+  "offset_ms": 0,
+  "spec": "34:phyoff@14",
+  "t_launch": 1797300522.9001763,
+  "t_end": 1797300523.2092743,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 34 PHY off addr 0 reg0 0x1140 -> 0x1940 reg17 0x0040 at 1797300523209 ms\n"
+ },
+ {
+  "board": 34,
+  "action": "phyon",
+  "round": 16,
+  "offset_ms": 0,
+  "spec": "34:phyon@16",
+  "t_launch": 1797300532.8223054,
+  "t_end": 1797300533.1410723,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 34 PHY on addr 0 reg0 0x1940 -> 0x1140 reg17 0x0040 at 1797300533140 ms\n"
+ }
+]

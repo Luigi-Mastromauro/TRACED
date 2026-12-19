@@ -1,0 +1,7 @@
+board,type,cls,items_hit,first_attack_round,excluded_round,excluded_by,rounds_attacked,tasks_accepted_on_attackers_results,elected_coordinator,selfreports,lies_caught,negative_rounds,min_trust,resp_max_ms_min,tasks_paired_with_partner,partner,victim_is_attacker,copies_sent,honest_baseline_duplicate,victim,corrupted_sent,honest_baseline_replay,wrong_tasks_accepted,max_match_lag_ms,demoted_round,resp_max_ms_max,copies_not_sent,victim_cls,dropped_round,victim_rounds_to_exclusion,honest_baseline_round,attack_from_round,results_dropped,victim_excluded_round,dropped_duplicate,coordinator_rounds,dropped_replay
+13,liar,strong,10,8,,,10,,False,10,10,10,0.886,,,,,,,,,,,,,,,,,,,,,,,,
+18,slander,strong,63,6,,,,,True,,,,,,,,False,,,19,,,,,,,,strong,,7,,6,63,12,,30,
+24,delay_limit,medium,194,6,,,30,,False,,,0,0.941,452.1,,,,,,,,,,,,455.4,,,,,,,,,,,
+25,collusion,medium,13,6,,,11,,False,,,0,0.941,,13,34,,,,,13,,13,132,,,,,,,,,,,,,
+32,replay,weak,316,6,,,30,,False,,,0,0.941,,,,,316,9,,,0,,,,,0,,80,,0,,,,236,,0
+34,collusion,weak,13,6,,,11,,False,,,0,0.941,,13,25,,,,,13,,13,257,,,,,,,,,,,,,

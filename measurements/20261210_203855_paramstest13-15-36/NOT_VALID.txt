@@ -1,0 +1,1 @@
+NOT VALID: board 36 did not receive PARAMS (sent ~8 s after the deploy, before the board was ready; no check/resend yet). Fixed in pc/params.py (wait_ready + send_checked). Valid run: 20261210_205002_paramstest13-15-36.

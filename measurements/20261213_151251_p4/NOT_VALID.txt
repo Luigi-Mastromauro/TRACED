@@ -1,0 +1,1 @@
+Firmware bug: every work item marked late at once (timeout check with a timestamp older than the send). Rounds 0-5 and the election are valid; work rounds NOT valid. PC report crashed (KeyError) before writing summary.txt.

@@ -1,0 +1,260 @@
+{
+ "_doc": "TRACED+ parameters (decision 8e): every value the boards use comes from here, sent in PARAMS. Natural units; fractions are sent x1000 (pc/params.py). Spec sec. 16 is missing from the PDF: this list is rebuilt from the whole spec; 'src' = where the value comes from.",
+ "run": {
+  "data_seed": 20261210,
+  "log_port": 41001,
+  "pc_ip": "10.0.0.254",
+  "pc_mac": "a0:36:9f:85:27:b8"
+ },
+ "params": {
+  "round_ms": {
+   "v": 5000,
+   "src": "spec 10 (paper)"
+  },
+  "slot_ms": {
+   "v": 200,
+   "src": "decision 7h"
+  },
+  "timeout_ms": {
+   "v": 500,
+   "src": "decision 7b (paper)"
+  },
+  "hb_ms": {
+   "v": 1000,
+   "src": "decision 7c"
+  },
+  "hb_tolerance_ms": {
+   "v": 250,
+   "src": "decision 7c"
+  },
+  "hb_missed_fail": {
+   "v": 3,
+   "src": "spec 12.1"
+  },
+  "check_every_hb": {
+   "v": 5,
+   "src": "decision 7d"
+  },
+  "admission_ms": {
+   "v": 15000,
+   "src": "decision 7e"
+  },
+  "max_round_jump": {
+   "v": 3,
+   "src": "decision 8h"
+  },
+  "max_round_behind": {
+   "v": 1,
+   "src": "point 8 implementation"
+  },
+  "control_copies": {
+   "v": 2,
+   "src": "decision 8k"
+  },
+  "boot_rounds": {
+   "v": 5,
+   "src": "spec 9"
+  },
+  "n_coordinators": {
+   "v": 4,
+   "src": "spec 13.1"
+  },
+  "adm_challengers": {
+   "v": 10,
+   "src": "spec 9.2"
+  },
+  "adm_pass_valid": {
+   "v": 8,
+   "src": "spec 9.2 (8 of 10)"
+  },
+  "tasks_strong": {
+   "v": 8,
+   "src": "spec 10.1"
+  },
+  "tasks_medium": {
+   "v": 5,
+   "src": "spec 10.1"
+  },
+  "tasks_weak": {
+   "v": 2,
+   "src": "spec 10.1"
+  },
+  "hidden_challenges": {
+   "v": 1,
+   "src": "spec 10.1"
+  },
+  "redundancy": {
+   "v": 2,
+   "src": "spec 11.1"
+  },
+  "max_data_age_rounds": {
+   "v": 2,
+   "src": "spec 10.1 step 9"
+  },
+  "size_hash": {
+   "v": 131072,
+   "src": "decision 7a"
+  },
+  "size_sort": {
+   "v": 16384,
+   "src": "decision 7a"
+  },
+  "size_matvec": {
+   "v": 250,
+   "src": "decision 7a"
+  },
+  "size_range": {
+   "v": 65536,
+   "src": "decision 7a"
+  },
+  "size_sequence": {
+   "v": 10000,
+   "src": "decision 7a"
+  },
+  "cap_cpu_ref_bytes": {
+   "v": 65536,
+   "src": "decision 7f"
+  },
+  "cap_transfer_bytes": {
+   "v": 65536,
+   "src": "decision 7f"
+  },
+  "cap_weight_cpu": {
+   "v": 0.5,
+   "src": "spec 7"
+  },
+  "cap_round_decimals": {
+   "v": 2,
+   "src": "decision 7i"
+  },
+  "alpha": {
+   "v": 0.3,
+   "src": "spec 12.1"
+  },
+  "reward_first": {
+   "v": 0.1,
+   "src": "spec 12.1"
+  },
+  "reward_step": {
+   "v": 0.01,
+   "src": "spec 12.1"
+  },
+  "reward_max": {
+   "v": 0.2,
+   "src": "spec 12.1"
+  },
+  "penalty": {
+   "v": 0.2,
+   "src": "spec 12.1"
+  },
+  "trust_init": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "candidate_trust": {
+   "v": 0.75,
+   "src": "spec 9.4"
+  },
+  "candidate_capability": {
+   "v": 0.75,
+   "src": "spec 9.4"
+  },
+  "promotion_trust": {
+   "v": 0.9,
+   "src": "spec 12.1"
+  },
+  "promotion_rounds": {
+   "v": 2,
+   "src": "spec 12.1"
+  },
+  "demotion_trust": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "bad_round_b": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "bad_rounds_exclude": {
+   "v": 5,
+   "src": "spec 12.1 (in a row)"
+  },
+  "hb_fail_penalty": {
+   "v": 0.5,
+   "src": "spec 12.1"
+  },
+  "refusal_fraction": {
+   "v": 0.2,
+   "src": "spec 10.4"
+  },
+  "refusal_window_rounds": {
+   "v": 10,
+   "src": "spec 10.4"
+  },
+  "phase3_window": {
+   "v": 0,
+   "src": "spec 15.3 (0 = off; on = 5 bad rounds in the last 10)"
+  },
+  "phase3_window_n": {
+   "v": 10,
+   "src": "spec 15.3"
+  },
+  "phase3_audit": {
+   "v": 0,
+   "src": "spec 15.3 (0 = off)"
+  },
+  "phase3_pair_challenge": {
+   "v": 0,
+   "src": "spec 15.3 (0 = off)"
+  },
+  "penalty_per_negative": {
+   "v": 0,
+   "src": "spec 12.2 alternative (0 = one penalty per round)"
+  }
+ },
+ "classes": {
+  "strong": {
+   "cpu_div": 2,
+   "eth": 1000,
+   "src": "decision 5c"
+  },
+  "medium": {
+   "cpu_div": 4,
+   "eth": 100,
+   "src": "decision 5c"
+  },
+  "weak": {
+   "cpu_div": 8,
+   "eth": 10,
+   "src": "decision 5c"
+  }
+ },
+ "boards": {
+  "protocol": [
+   13,
+   15,
+   36
+  ],
+  "late_join": [],
+  "spare": [],
+  "class_of": {
+   "strong": [
+    13
+   ],
+   "medium": [
+    15
+   ],
+   "weak": [
+    36
+   ]
+  },
+  "attack_of": {}
+ },
+ "open": {
+  "_doc": "parameters the spec leaves to decide: not sent until decided (no invented values)",
+  "single_worker_sample_rate": "spec 11.4",
+  "node_states": "spec 8 (3 states proposed)",
+  "failure_method": "spec 14.6",
+  "attacker_details": "spec 15.4"
+ }
+}

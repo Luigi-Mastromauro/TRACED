@@ -1,0 +1,14 @@
+# PRIVATE keys of the boards: never commit (only the public keys are published)
+keys/*
+!keys/public.json
+!keys/README.txt
+*.seed
+blob_*.bin
+# environment, build outputs, runtime state
+env/
+.Xil/
+firmware/ws/
+firmware/build.log
+state/
+__pycache__/
+*.pyc

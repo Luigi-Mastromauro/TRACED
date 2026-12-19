@@ -1,0 +1,1 @@
+NOT VALID: PARAMS was sent without checking that the boards were ready after the deploy and without a check/resend; the "same PARAMS again" case expected a duplicate but START (newer nonce) came in between, so replay is the right answer. Valid run: 20261210_205002_paramstest13-15-36.

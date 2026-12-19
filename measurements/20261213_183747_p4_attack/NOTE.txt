@@ -1,0 +1,6 @@
+P4-3 attack run 1 on the firmware of 18:29. Demotion works (17 -> worker, 18 coordinator from round 12,
+applied by 20/20 boards; lying judge 15 without effect), but the promoted 18 started from a stale copy
+of the table: it did not know 28 and 33 had been excluded (gave them work again in rounds 12-13), and the
+announcement rows were one round old (round 11 lost). Its SYNCs then failed (workers, row) and it was
+judged negative in rounds 13-15. Fixed in the next firmware: SYNCs of the last round also go to the
+promoted coordinator, which waits for them before its first WORKs; unlisted cluster members = excluded.

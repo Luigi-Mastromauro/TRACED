@@ -1,0 +1,5 @@
+# PC side (head node), Python 3.6.9; the firmware is built with Xilinx SDK 2018.3 (xsct)
+PyNaCl==1.4.0
+cffi==1.15.1
+pycparser==2.21
+six==1.17.0

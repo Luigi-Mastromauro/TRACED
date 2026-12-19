@@ -1,0 +1,26 @@
+[
+ {
+  "board": 26,
+  "action": "deploy",
+  "round": 22,
+  "offset_ms": 0,
+  "spec": "26:deploy@22",
+  "t_launch": 1797295718.9544172,
+  "t_end": 1797295763.8252137,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 26 programmed (try 1, boot epoch 57)\n\nrejoin sent at 1797295763825 ms"
+ },
+ {
+  "board": 27,
+  "action": "deploy",
+  "round": 30,
+  "offset_ms": 0,
+  "spec": "27:deploy@30",
+  "t_launch": 1797295758.9284313,
+  "t_end": 1797295803.8154,
+  "rc": 0,
+  "attempts": 1,
+  "out": "board 27 programmed (try 1, boot epoch 52)\n\nrejoin sent at 1797295803815 ms"
+ }
+]

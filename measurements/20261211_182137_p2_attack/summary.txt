@@ -1,0 +1,58 @@
+run 6b1ca1a1
+admission: 
+trust per round (outcome +/-), as seen by the first board:
+  13 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  15 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  16 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  17 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  18 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  19 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  20 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  21 strong att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  22 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  24 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  25 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  26 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  27 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  28 medium att 5: -0.590 -0.593 -0.535 -0.435 -0.304
+  29 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  30 medium att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  31 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  32 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  33 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+  34 weak   att 0: +0.650 +0.755 +0.829 +0.880 +0.916
+strong challenge / ECHO / CPU (ms, median; max challenge): HASH 14.5/3.9/10.5; 32.7, SORT 20.6/3.9/16.7; 25.2, MATVEC 8.8/3.9/4.9; 27.0, RANGE 10.2/3.9/6.2; 27.8, SEQUENCE 10.7/3.9/6.8; 13.8
+medium challenge / ECHO / CPU (ms, median; max challenge): HASH 31.8/7.9/23.8; 152.4, SORT 43.5/7.8/35.5; 164.8, MATVEC 20.6/7.8/12.7; 141.9, RANGE 22.7/7.9/14.5; 142.6, SEQUENCE 24.2/7.9/15.6; 155.2
+weak   challenge / ECHO / CPU (ms, median; max challenge): HASH 65.1/16.0/48.7; 295.0, SORT 89.7/16.0/73.3; 337.9, MATVEC 43.1/16.1/25.7; 304.1, RANGE 49.1/16.2/30.8; 297.1, SEQUENCE 50.0/16.0/34.0; 294.8
+verdicts of all judges: {'ok': 1789, 'wrong': 95}
+transfers not measured (broken): 2
+transfer medium -> medium: 63, median 94.7 Mbit/s (min 94.4, max 95.0)
+transfer medium -> strong: 64, median 94.7 Mbit/s (min 94.6, max 94.8)
+transfer medium -> weak  : 33, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer strong -> medium: 65, median 94.8 Mbit/s (min 94.4, max 94.8)
+transfer strong -> strong: 61, median 944.9 Mbit/s (min 775.1, max 946.7)
+transfer strong -> weak  : 32, median 9.5 Mbit/s (min 9.4, max 9.5)
+transfer weak   -> medium: 32, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> strong: 33, median 9.5 Mbit/s (min 9.5, max 9.5)
+transfer weak   -> weak  : 15, median 9.5 Mbit/s (min 9.4, max 9.5)
+capability 13 strong: 1.00 (CPU ratio 0.305, bandwidth 94.8 Mbit/s)
+capability 15 strong: 0.95 (CPU ratio 0.336, bandwidth 94.8 Mbit/s)
+capability 16 strong: 0.95 (CPU ratio 0.336, bandwidth 94.8 Mbit/s)
+capability 17 strong: 0.99 (CPU ratio 0.312, bandwidth 94.8 Mbit/s)
+capability 18 strong: 0.95 (CPU ratio 0.343, bandwidth 94.8 Mbit/s)
+capability 19 strong: 0.94 (CPU ratio 0.344, bandwidth 94.8 Mbit/s)
+capability 20 strong: 0.95 (CPU ratio 0.337, bandwidth 94.8 Mbit/s)
+capability 21 strong: 0.95 (CPU ratio 0.336, bandwidth 94.8 Mbit/s)
+capability 22 medium: 0.70 (CPU ratio 0.746, bandwidth 94.7 Mbit/s)
+capability 24 medium: 0.69 (CPU ratio 0.791, bandwidth 94.7 Mbit/s)
+capability 25 medium: 0.69 (CPU ratio 0.788, bandwidth 94.7 Mbit/s)
+capability 26 medium: 0.69 (CPU ratio 0.791, bandwidth 94.7 Mbit/s)
+capability 27 medium: 0.69 (CPU ratio 0.792, bandwidth 94.7 Mbit/s)
+capability 28 medium: 0.50 (CPU ratio 0.000, bandwidth 94.7 Mbit/s)
+capability 29 medium: 0.72 (CPU ratio 0.703, bandwidth 94.7 Mbit/s)
+capability 30 medium: 0.69 (CPU ratio 0.792, bandwidth 94.7 Mbit/s)
+capability 31 weak  : 0.14 (CPU ratio 1.729, bandwidth 9.5 Mbit/s)
+capability 32 weak  : 0.14 (CPU ratio 1.688, bandwidth 9.5 Mbit/s)
+capability 33 weak  : 0.14 (CPU ratio 1.683, bandwidth 9.5 Mbit/s)
+capability 34 weak  : 0.14 (CPU ratio 1.684, bandwidth 9.5 Mbit/s)
+late JUDGEMENTs 0, unjudged 0, proofs checked 2400, tx failures 0, queue drops 0, max own processing 337.5 ms

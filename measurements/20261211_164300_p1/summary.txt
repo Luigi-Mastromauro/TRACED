@@ -1,0 +1,51 @@
+run 6b1c8a84
+participant list hash: d238d331fe4dcfdd (1 different)
+params hash in LOG = PC: True
+board 13 strong attack 0: [('ADMITTED', 9.0)]
+board 15 strong attack 0: [('ADMITTED', 10.0)]
+board 16 strong attack 0: [('ADMITTED', 9.0)]
+board 17 strong attack 0: [('ADMITTED', 10.0)]
+board 18 strong attack 0: [('ADMITTED', 10.0)]
+board 19 strong attack 0: [('ADMITTED', 9.0)]
+board 20 strong attack 0: [('ADMITTED', 10.0)]
+board 21 strong attack 0: [('ADMITTED', 10.0)]
+board 22 medium attack 0: [('ADMITTED', 10.0)]
+board 24 medium attack 0: [('ADMITTED', 10.0)]
+board 25 medium attack 0: [('ADMITTED', 10.0)]
+board 26 medium attack 0: [('ADMITTED', 10.0)]
+board 27 medium attack 0: [('ADMITTED', 10.0)]
+board 28 medium attack 0: [('ADMITTED', 10.0)]
+board 29 medium attack 0: [('ADMITTED', 10.0)]
+board 30 medium attack 0: [('ADMITTED', 10.0)]
+board 31 weak   attack 0: [('ADMITTED', 10.0)]
+board 32 weak   attack 0: [('ADMITTED', 10.0)]
+board 33 weak   attack 0: [('ADMITTED', 10.0)]
+board 34 weak   attack 0: [('ADMITTED', 10.0)]
+strong: backlog done 13500-13502 ms, JUDGEMENT at 13501-13509 ms, own answer processing max 16.5 ms, unjudged 0, bad challenger 0, queue drops 0
+medium: backlog done 13501-13505 ms, JUDGEMENT at 13517-13533 ms, own answer processing max 49.0 ms, unjudged 0, bad challenger 0, queue drops 0
+weak  : backlog done 13504-13510 ms, JUDGEMENT at 13667-13674 ms, own answer processing max 82.8 ms, unjudged 0, bad challenger 0, queue drops 0
+sends that found the Tx ring full: {13: 1, 15: 2, 17: 2, 18: 1, 19: 2, 20: 5, 21: 4, 26: 1}; failed after 50 ms: 0; longest wait 0.0 ms
+driver Tx errors (BD alloc / pbuf slot busy / to hw): {}
+strong answers (ms, median / max): HASH 12.4/16.4, SEQUENCE 8.7/12.5, RANGE 8.0/15.4, MATVEC 6.9/12.3, ECHO 4.1/9.0, TIMESTAMP 3.8/7.7, SELF-REPORT 3.8/6.6
+medium answers (ms, median / max): HASH 26.8/49.0, SEQUENCE 18.7/47.0, RANGE 17.5/28.6, MATVEC 16.8/48.0, ECHO 9.6/22.9, TIMESTAMP 9.8/33.6, SELF-REPORT 7.9/29.0
+weak   answers (ms, median / max): HASH 58.2/83.1, SEQUENCE 40.5/52.7, RANGE 37.6/67.3, MATVEC 33.1/37.1, ECHO 35.0/65.9, TIMESTAMP 33.4/68.4, SELF-REPORT 23.4/59.0
+board 13: TIMESTAMP rate error 0..103 ppm, SELF-REPORT measured/expected 0.97..0.99
+board 15: TIMESTAMP rate error -24..79 ppm, SELF-REPORT measured/expected 0.97..0.99
+board 16: TIMESTAMP rate error -42..61 ppm, SELF-REPORT measured/expected 0.94..0.99
+board 17: TIMESTAMP rate error 0..102 ppm, SELF-REPORT measured/expected 0.95..1.00
+board 18: TIMESTAMP rate error -14..89 ppm, SELF-REPORT measured/expected 0.97..1.00
+board 19: TIMESTAMP rate error -7..95 ppm, SELF-REPORT measured/expected 0.98..1.00
+board 20: TIMESTAMP rate error -30..73 ppm, SELF-REPORT measured/expected 0.98..1.02
+board 21: TIMESTAMP rate error -100..2 ppm, SELF-REPORT measured/expected 0.99..1.01
+board 22: TIMESTAMP rate error -98..5 ppm, SELF-REPORT measured/expected 1.01..1.04
+board 24: TIMESTAMP rate error -96..6 ppm, SELF-REPORT measured/expected 1.00..1.01
+board 25: TIMESTAMP rate error -99..1 ppm, SELF-REPORT measured/expected 0.99..1.07
+board 26: TIMESTAMP rate error -100..2 ppm, SELF-REPORT measured/expected 1.08..1.10
+board 27: TIMESTAMP rate error -98..4 ppm, SELF-REPORT measured/expected 1.14..1.15
+board 28: TIMESTAMP rate error -102..0 ppm, SELF-REPORT measured/expected 1.05..1.10
+board 29: TIMESTAMP rate error -100..3 ppm, SELF-REPORT measured/expected 1.24..1.26
+board 30: TIMESTAMP rate error -101..1 ppm, SELF-REPORT measured/expected 1.02..1.09
+board 31: TIMESTAMP rate error -97..5 ppm, SELF-REPORT measured/expected 1.11..1.16
+board 32: TIMESTAMP rate error -102..1 ppm, SELF-REPORT measured/expected 1.12..1.19
+board 33: TIMESTAMP rate error -99..4 ppm, SELF-REPORT measured/expected 1.23..1.29
+board 34: TIMESTAMP rate error -96..7 ppm, SELF-REPORT measured/expected 1.09..1.19

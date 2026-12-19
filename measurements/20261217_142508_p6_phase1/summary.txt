@@ -1,0 +1,8 @@
+14:25:08 parameters for every run: neg_exclude=4, phase3_audit=1, phase3_pair_challenge=1, slow_factor=2500
+14:25:08 plan: 0 honest + 5 phase-1 runs, seeds from 1, 30 work rounds
+14:29:56 phase1 seed 1: measurements/20261217_142546_p4_attack, coordinators [13, 15, 18, 17], honest excluded none, attackers [(16, 'onoff', None), (18, 'onoff', None), (19, 'sabotage', 11), (22, 'delay', 11), (27, 'freeload', 11), (34, 'freeload', 11)]
+14:34:44 phase1 seed 2: measurements/20261217_143035_p4_attack, coordinators [19, 17, 18, 16], honest excluded none, attackers [(13, 'onoff', None), (15, 'delay', 11), (21, 'onoff', None), (28, 'sabotage', 11), (29, 'freeload', 11), (32, 'delay', 11)]
+14:39:31 phase1 seed 3: measurements/20261217_143524_p4_attack, coordinators [18, 20, 15, 16], honest excluded none, attackers [(17, 'onoff', None), (18, 'onoff', None), (21, 'freeload', 11), (25, 'delay', 11), (30, 'delay', 11), (34, 'sabotage', 11)]
+14:44:19 phase1 seed 4: measurements/20261217_144010_p4_attack, coordinators [13, 16, 19, 18], honest excluded none, attackers [(15, 'delay', 11), (16, 'onoff', None), (17, 'onoff', None), (26, 'sabotage', 11), (29, 'freeload', 11), (32, 'sabotage', 11)]
+14:44:59 run --draw-seed 5 --attack-seed 5 --op-rounds 30 --param neg_exclude=4 --param phase3_audit=1 --param phase3_pair_challenge=1 --param slow_factor=2500 --p6 1 failed (attempt 1): ['deploy of the second-ID board failed']
+14:45:28 run --draw-seed 5 --attack-seed 5 --op-rounds 30 --param neg_exclude=4 --param phase3_audit=1 --param phase3_pair_challenge=1 --param slow_factor=2500 --p6 1 failed (attempt 2): ['deploy of the second-ID board failed']
